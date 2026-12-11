@@ -1,0 +1,55 @@
+{
+  "title": "Une Étude en Rouge",
+  "seoSlug": "une-etude-en-rouge",
+  "scenes": [
+    {
+      "sceneId": "scene-1",
+      "text": "Le Dr John Watson venait de rentrer à Londres après avoir servi comme médecin militaire dans des contrées lointaines. Il était fatigué, sa jambe le faisait souffrir à cause d'une vieille blessure, et il s'appuyait sur une canne en marchant dans les rues animées. Londres était froide et grise, et Watson n'avait pas beaucoup d'argent. Il devait trouver un endroit abordable pour vivre, mais chaque chambre qu'il visitait était trop chère. Un après-midi brumeux, il s'assit seul dans un café, se demandant quoi faire ensuite. Il lui manquait un but, il lui manquait de se sentir utile. Il ne savait pas encore que sa vie allait changer de la manière la plus extraordinaire."
+    },
+    {
+      "sceneId": "scene-2",
+      "text": "Le lendemain, Watson rencontra un vieil ami nommé Stamford dans une librairie. Stamford vit que Watson avait l'air abattu et lui demanda ce qui n'allait pas. Lorsque Watson expliqua qu'il avait besoin d'une chambre mais ne pouvait pas se la permettre seul, les yeux de Stamford s'illuminèrent. Il connaissait quelqu'un dans la même situation. Un jeune homme qui travaillait dans le laboratoire de chimie de l'hôpital cherchait aussi quelqu'un avec qui partager un logement. Son nom était Sherlock Holmes. Stamford avertit Watson que Holmes était un personnage plutôt inhabituel, mais cela ne fit qu'attiser la curiosité de Watson. Ils partirent immédiatement pour le rencontrer."
+    },
+    {
+      "sceneId": "scene-3",
+      "text": "Ils trouvèrent Holmes dans le laboratoire de l'hôpital, penché sur une table couverte de bouteilles en verre, de tubes à essai et d'instruments étranges. C'était un jeune homme grand et mince avec des yeux gris perçants qui semblaient tout voir d'un coup. Lorsque Stamford présenta Watson, Holmes leva les yeux et sourit. Avant que Watson ne puisse dire un mot sur lui-même, Holmes dit : 'Vous avez été en Afghanistan, je vois.' La mâchoire de Watson tomba. Comment Holmes pouvait-il savoir cela ? Holmes expliqua : 'Votre bronzage indique un climat chaud, votre bras bouge raide, ce qui suggère une blessure, et votre allure militaire est indéniable.' Watson était stupéfait. Il n'avait jamais rencontré quelqu'un comme lui auparavant."
+    },
+    {
+      "sceneId": "scene-4",
+      "text": "Les deux jeunes hommes allèrent voir les chambres au 221B Baker Street cet après-midi même. L'appartement était parfait : deux chambres à l'étage, un grand salon en bas avec de grandes fenêtres donnant sur la rue et une cheminée accueillante. Leur logeuse, Mme Hudson, était une femme bienveillante qui leur apporta du thé et des biscuits. Holmes était ravi, et Watson aussi. Ils se serrèrent la main et décidèrent d'emménager ensemble. Alors que Watson déballait ses affaires ce soir-là, il regarda autour de la pièce confortable avec ses fauteuils et ses étagères et ressentit quelque chose qu'il n'avait pas ressenti depuis longtemps. Il se sentait chez lui."
+    },
+    {
+      "sceneId": "scene-5",
+      "text": "Dans les jours qui suivirent, Watson découvrit que vivre avec Sherlock Holmes n'était jamais ennuyeux. Holmes jouait du violon à des heures improbables, gardait des produits chimiques étranges sur la table de la cuisine et recevait des visites de toutes sortes de personnes singulières. Certains jours, il ne parlait pas pendant des heures, perdu dans ses pensées. D'autres jours, il bondissait de sa chaise avec excitation en lisant un article de journal. Watson commença à tenir un carnet, notant toutes les choses surprenantes qu'il observait chez son colocataire. Holmes, remarqua-t-il, pouvait deviner la profession d'une personne rien qu'en regardant ses mains. Il pouvait identifier les types de cendres de tabac et connaissait les rues de Londres mieux que quiconque."
+    },
+    {
+      "sceneId": "scene-6",
+      "text": "Un matin, une lettre arriva qui fit bondir Holmes de joie. L'inspecteur Lestrade de Scotland Yard demandait son aide. Une précieuse bague en rubis avait été volée dans la chambre d'hôtel d'un diplomate en visite. La bague était un trésor de famille, irremplaçable et inestimable. La police avait cherché partout mais n'avait trouvé aucun indice. Lestrade était désespéré. Holmes lut la lettre deux fois, puis attrapa son manteau et son chapeau. Il se tourna vers Watson avec des yeux pétillants et demanda : 'Voulez-vous venir avec moi ?' Watson n'hésita pas une seconde. Ensemble, ils se précipitèrent dans le matin londonien pour commencer leur toute première aventure."
+    },
+    {
+      "sceneId": "scene-7",
+      "text": "Holmes et Watson rencontrèrent l'inspecteur Lestrade au grand hôtel Langham. Lestrade était un homme maigre aux traits aigus qui avait l'air plutôt embarrassé de demander de l'aide. Il les conduisit à la suite du diplomate au troisième étage. La chambre semblait parfaitement en ordre. Lestrade dit que la porte avait été verrouillée de l'intérieur et les fenêtres avaient été fermées toute la nuit. Il semblait impossible que quelqu'un ait pu entrer. Tandis que Lestrade se grattait la tête, Holmes se mit à genoux et commença à examiner le tapis avec sa loupe. Il étudia le rebord de la fenêtre, renifla l'air et inspecta un vase de fleurs près du lit. Watson regardait avec fascination, carnet en main."
+    },
+    {
+      "sceneId": "scene-8",
+      "text": "Après vingt minutes, Holmes se releva avec une expression satisfaite. Il indiqua trois choses que tout le monde avait manquées. Premièrement, il y avait de minuscules éraflures à l'intérieur du loquet de la fenêtre, invisibles à moins d'utiliser une loupe, montrant qu'elle avait été ouverte et refermée. Deuxièmement, il y avait une légère tache de boue sur le rebord de la fenêtre qui correspondait à l'argile rouge que l'on ne trouve que dans une partie de Londres, près des docks. Troisièmement, les fleurs dans le vase étaient fraîches, ce qui signifiait que quelqu'un était récemment entré dans la chambre pour les remplacer. Lestrade regarda avec stupéfaction. Watson écrivait furieusement dans son carnet. Holmes savait déjà qui avait pris la bague."
+    },
+    {
+      "sceneId": "scene-9",
+      "text": "Holmes héla un fiacre et tous trois traversèrent Londres en direction des docks. Holmes expliqua son raisonnement en chemin. Le voleur avait grimpé jusqu'à la fenêtre de l'extérieur, ce qui signifiait qu'il connaissait bien le bâtiment. L'argile rouge des docks sur le rebord de la fenêtre réduisait la recherche aux travailleurs des quais voisins. Et les fleurs fraîches signifiaient que le livreur de fleurs de l'hôtel était entré ce matin-là, peut-être pour repérer la chambre. Aux docks, Holmes trouva la boutique du fournisseur de fleurs et parla avec le propriétaire. Oui, un jeune livreur avait récemment posé beaucoup de questions sur les chambres de l'hôtel. Holmes hocha la tête. Le tableau devenait clair."
+    },
+    {
+      "sceneId": "scene-10",
+      "text": "Holmes retrouva le livreur, un garçon nommé Tommy qui n'avait que quatorze ans. Ils le trouvèrent assis près de la rivière, l'air misérable. Quand Holmes lui demanda doucement à propos de la bague, Tommy éclata en sanglots. Il avoua qu'il l'avait prise, mais pas pour lui-même. Sa grand-mère était très malade, et la famille devait de l'argent au médecin. Tommy avait vu la bague scintillante et, dans un moment de désespoir, l'avait prise en pensant pouvoir la vendre pour payer les médicaments de sa grand-mère. Il avait caché la bague sous une brique lâche près de chez lui mais avait été trop effrayé et honteux pour la vendre. Watson ressentit une vague de sympathie pour le garçon."
+    },
+    {
+      "sceneId": "scene-11",
+      "text": "Holmes récupéra la bague en rubis sous la brique lâche, exactement là où Tommy avait dit qu'elle serait. Lestrade voulait arrêter le garçon immédiatement, mais Holmes leva la main. Il demanda l'avis de Watson. Watson dit que Tommy n'était pas un criminel dans l'âme, juste un garçon effrayé essayant d'aider sa grand-mère malade. Holmes était d'accord. Il parla en privé avec le diplomate, qui était si soulagé de récupérer la bague de famille qu'il non seulement pardonna à Tommy mais offrit de payer les médicaments de la grand-mère. Lestrade grogna, mais même lui admit que parfois la justice signifie plus que simplement suivre les règles. Tommy pleura de gratitude et promit de ne plus jamais voler."
+    },
+    {
+      "sceneId": "scene-12",
+      "text": "Ce soir-là, Holmes et Watson étaient assis près du feu au 221B Baker Street. Mme Hudson leur apporta le dîner, et Holmes joua une douce mélodie au violon. Watson ouvrit son carnet et commença à écrire tout ce qui s'était passé, depuis le moment où ils étaient arrivés à l'hôtel jusqu'à la fin miséricordieuse au bord de la rivière. Holmes sourit et dit qu'il n'avait jamais eu de compagnon auparavant, quelqu'un qui appréciait ses méthodes et partageait son sens de la justice. Watson répondit qu'il n'avait jamais eu d'ami comme Holmes, et il soupçonnait que la vie ne serait plus jamais ennuyeuse. Ils avaient raison. Ce n'était que le début de la plus célèbre amitié de toute l'histoire des détectives."
+    }
+  ],
+  "updatedAt": "2026-11-03T12:09:23.433Z"
+}

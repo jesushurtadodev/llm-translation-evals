@@ -1,0 +1,2302 @@
+{
+  "frozenAt": "2026-12-11T14:08:01+00:00",
+  "source": "https://audiorel-platform-production.up.railway.app/api/phoenix/stories/en?limit=1000",
+  "catalogSize": 674,
+  "rule": {
+    "minChars": 2000,
+    "maxChars": 8000,
+    "minScenes": 4,
+    "lowDialogue": 0.06,
+    "highDialogue": 0.17,
+    "ageGroups": {
+      "age-3-5": "3-5",
+      "age-6-8": "6-8",
+      "age-9-11": "9+",
+      "age-12-99": "9+"
+    },
+    "longestToo": [
+      "3-5",
+      "6-8"
+    ]
+  },
+  "targetLangs": [
+    "es",
+    "fr",
+    "de",
+    "ja",
+    "ar",
+    "hi"
+  ],
+  "eligible": [
+    {
+      "baseSlug": "a-horses-tale",
+      "age": "6-8",
+      "dialogue": "low",
+      "dialogueShare": 0.0,
+      "chars": 4883,
+      "scenes": 12,
+      "author": "Mark Twain"
+    },
+    {
+      "baseSlug": "a-study-in-scarlet",
+      "age": "6-8",
+      "dialogue": "low",
+      "dialogueShare": 0.0,
+      "chars": 7563,
+      "scenes": 12,
+      "author": "Arthur Conan Doyle"
+    },
+    {
+      "baseSlug": "alice-in-wonderland",
+      "age": "6-8",
+      "dialogue": "low",
+      "dialogueShare": 0.0,
+      "chars": 6569,
+      "scenes": 13,
+      "author": "Lewis Carroll"
+    },
+    {
+      "baseSlug": "anansi-and-the-sky-gods-stories",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.262,
+      "chars": 7146,
+      "scenes": 12,
+      "author": "Ashanti Folklore"
+    },
+    {
+      "baseSlug": "anne-of-avonlea",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.282,
+      "chars": 5507,
+      "scenes": 12,
+      "author": "Lucy Maud Montgomery"
+    },
+    {
+      "baseSlug": "anne-of-green-gables",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.178,
+      "chars": 5142,
+      "scenes": 12,
+      "author": "Lucy Maud Montgomery"
+    },
+    {
+      "baseSlug": "annie-oakley",
+      "age": "3-5",
+      "dialogue": "low",
+      "dialogueShare": 0.0,
+      "chars": 3882,
+      "scenes": 12,
+      "author": "American Folklore"
+    },
+    {
+      "baseSlug": "anubis-and-the-scales-of-truth",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.178,
+      "chars": 5259,
+      "scenes": 12,
+      "author": "Egyptian Mythology"
+    },
+    {
+      "baseSlug": "artemis-and-her-silver-bow",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.183,
+      "chars": 5761,
+      "scenes": 12,
+      "author": "Greek Mythology (Traditional)"
+    },
+    {
+      "baseSlug": "atalanta-the-swift-huntress",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.207,
+      "chars": 6868,
+      "scenes": 27,
+      "author": "Greek Mythology (Traditional)"
+    },
+    {
+      "baseSlug": "baby-moses-in-the-river",
+      "age": "6-8",
+      "dialogue": "low",
+      "dialogueShare": 0.015,
+      "chars": 5072,
+      "scenes": 12,
+      "author": "Bible Stories"
+    },
+    {
+      "baseSlug": "bastet-the-cat-goddess",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.182,
+      "chars": 4501,
+      "scenes": 12,
+      "author": "Egyptian Mythology"
+    },
+    {
+      "baseSlug": "beauty-and-the-beast",
+      "age": "6-8",
+      "dialogue": "low",
+      "dialogueShare": 0.056,
+      "chars": 5924,
+      "scenes": 12,
+      "author": "Jeanne-Marie Leprince de Beaumont"
+    },
+    {
+      "baseSlug": "becquer-the-gnome",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.224,
+      "chars": 6291,
+      "scenes": 12,
+      "author": "Gustavo Adolfo Bécquer"
+    },
+    {
+      "baseSlug": "becquer-the-green-eyes",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.202,
+      "chars": 6019,
+      "scenes": 12,
+      "author": "Gustavo Adolfo Bécquer"
+    },
+    {
+      "baseSlug": "becquer-the-white-doe",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.357,
+      "chars": 6377,
+      "scenes": 12,
+      "author": "Gustavo Adolfo Bécquer"
+    },
+    {
+      "baseSlug": "bluebeard",
+      "age": "9+",
+      "dialogue": "high",
+      "dialogueShare": 0.216,
+      "chars": 5132,
+      "scenes": 15,
+      "author": "Charles Perrault"
+    },
+    {
+      "baseSlug": "boitata",
+      "age": "3-5",
+      "dialogue": "low",
+      "dialogueShare": 0.0,
+      "chars": 4552,
+      "scenes": 12,
+      "author": "Brazilian Folk Tale (Traditional)"
+    },
+    {
+      "baseSlug": "boto-cor-de-rosa",
+      "age": "3-5",
+      "dialogue": "low",
+      "dialogueShare": 0.0,
+      "chars": 4085,
+      "scenes": 12,
+      "author": "Brazilian Folk Tale (Traditional)"
+    },
+    {
+      "baseSlug": "bumba-meu-boi",
+      "age": "3-5",
+      "dialogue": "low",
+      "dialogueShare": 0.0,
+      "chars": 4516,
+      "scenes": 12,
+      "author": "Brazilian Folk Tale (Traditional)"
+    },
+    {
+      "baseSlug": "caipora",
+      "age": "3-5",
+      "dialogue": "low",
+      "dialogueShare": 0.0,
+      "chars": 4759,
+      "scenes": 12,
+      "author": "Brazilian Folk Tale (Traditional)"
+    },
+    {
+      "baseSlug": "captain-stormalong",
+      "age": "3-5",
+      "dialogue": "low",
+      "dialogueShare": 0.0,
+      "chars": 3262,
+      "scenes": 12,
+      "author": "American Folklore"
+    },
+    {
+      "baseSlug": "cat-and-mouse-partners",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.187,
+      "chars": 6286,
+      "scenes": 12,
+      "author": "Adapted from Brothers Grimm"
+    },
+    {
+      "baseSlug": "clever-else",
+      "age": "6-8",
+      "dialogue": "low",
+      "dialogueShare": 0.0,
+      "chars": 7785,
+      "scenes": 12,
+      "author": "Brothers Grimm"
+    },
+    {
+      "baseSlug": "cuca",
+      "age": "3-5",
+      "dialogue": "low",
+      "dialogueShare": 0.0,
+      "chars": 4104,
+      "scenes": 12,
+      "author": "Brazilian Folk Tale (Traditional)"
+    },
+    {
+      "baseSlug": "curupira",
+      "age": "3-5",
+      "dialogue": "low",
+      "dialogueShare": 0.0,
+      "chars": 4054,
+      "scenes": 12,
+      "author": "Brazilian Folk Tale (Traditional)"
+    },
+    {
+      "baseSlug": "dame-crickets-story",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.675,
+      "chars": 3537,
+      "scenes": 12,
+      "author": "Abbie Phillips Walker"
+    },
+    {
+      "baseSlug": "daniel-in-the-lions-den",
+      "age": "6-8",
+      "dialogue": "low",
+      "dialogueShare": 0.036,
+      "chars": 4360,
+      "scenes": 12,
+      "author": "Bible Stories"
+    },
+    {
+      "baseSlug": "david-and-goliath",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.183,
+      "chars": 4161,
+      "scenes": 12,
+      "author": "Bible Stories"
+    },
+    {
+      "baseSlug": "david-copperfield",
+      "age": "6-8",
+      "dialogue": "low",
+      "dialogueShare": 0.058,
+      "chars": 6492,
+      "scenes": 12,
+      "author": "Charles Dickens"
+    },
+    {
+      "baseSlug": "don-quixote-cave-of-montesinos",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.358,
+      "chars": 4367,
+      "scenes": 12,
+      "author": "Miguel de Cervantes (adaptacion infantil)"
+    },
+    {
+      "baseSlug": "don-quixote-dulcinea",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.473,
+      "chars": 4676,
+      "scenes": 12,
+      "author": "Miguel de Cervantes (adaptacion infantil)"
+    },
+    {
+      "baseSlug": "don-quixote-enchanted-inn",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.238,
+      "chars": 4513,
+      "scenes": 12,
+      "author": "Miguel de Cervantes (adaptacion infantil)"
+    },
+    {
+      "baseSlug": "don-quixote-helmet-of-mambrino",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.303,
+      "chars": 4491,
+      "scenes": 12,
+      "author": "Miguel de Cervantes (adaptacion infantil)"
+    },
+    {
+      "baseSlug": "don-quixote-magic-potion",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.17,
+      "chars": 4036,
+      "scenes": 12,
+      "author": "Miguel de Cervantes (adaptacion infantil)"
+    },
+    {
+      "baseSlug": "don-quixote-puppet-show",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.216,
+      "chars": 4624,
+      "scenes": 12,
+      "author": "Miguel de Cervantes (adaptacion infantil)"
+    },
+    {
+      "baseSlug": "don-quixote-return-home",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.295,
+      "chars": 5503,
+      "scenes": 12,
+      "author": "Miguel de Cervantes (adaptacion infantil)"
+    },
+    {
+      "baseSlug": "don-quixote-rocinante",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.267,
+      "chars": 4673,
+      "scenes": 12,
+      "author": "Miguel de Cervantes (adaptacion infantil)"
+    },
+    {
+      "baseSlug": "don-quixote-sheep-army",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.267,
+      "chars": 4767,
+      "scenes": 12,
+      "author": "Miguel de Cervantes (adaptacion infantil)"
+    },
+    {
+      "baseSlug": "don-quixote-the-lions",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.402,
+      "chars": 4263,
+      "scenes": 12,
+      "author": "Miguel de Cervantes (adaptacion infantil)"
+    },
+    {
+      "baseSlug": "don-quixote-windmills",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.324,
+      "chars": 4183,
+      "scenes": 12,
+      "author": "Miguel de Cervantes (adaptacion infantil)"
+    },
+    {
+      "baseSlug": "donkeyskin",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.306,
+      "chars": 6068,
+      "scenes": 6,
+      "author": "Charles Perrault"
+    },
+    {
+      "baseSlug": "edith-and-the-bees",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.38,
+      "chars": 3793,
+      "scenes": 12,
+      "author": "Emilie Poulsson"
+    },
+    {
+      "baseSlug": "eeyore-loses-a-tail",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.283,
+      "chars": 3354,
+      "scenes": 10,
+      "author": "A.A. Milne"
+    },
+    {
+      "baseSlug": "el-dorado",
+      "age": "6-8",
+      "dialogue": "low",
+      "dialogueShare": 0.0,
+      "chars": 3717,
+      "scenes": 16,
+      "author": "Latin American Folk Tale (Traditional)"
+    },
+    {
+      "baseSlug": "elephant-child",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.366,
+      "chars": 3794,
+      "scenes": 10,
+      "author": "Rudyard Kipling"
+    },
+    {
+      "baseSlug": "emborg-and-the-animals",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.31,
+      "chars": 3891,
+      "scenes": 12,
+      "author": "Emilie Poulsson"
+    },
+    {
+      "baseSlug": "extracts-from-adams-diary",
+      "age": "9+",
+      "dialogue": "low",
+      "dialogueShare": 0.0,
+      "chars": 3995,
+      "scenes": 12,
+      "author": "Mark Twain"
+    },
+    {
+      "baseSlug": "fearless-giovanni",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.194,
+      "chars": 4434,
+      "scenes": 12,
+      "author": "Italian Folklore (Italo Calvino)"
+    },
+    {
+      "baseSlug": "finn-maccool-and-the-giants-causeway",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.189,
+      "chars": 4202,
+      "scenes": 12,
+      "author": "Celtic Mythology (Ulster Cycle)"
+    },
+    {
+      "baseSlug": "gullivers-travels-lilliput",
+      "age": "9+",
+      "dialogue": "high",
+      "dialogueShare": 0.34,
+      "chars": 5846,
+      "scenes": 15,
+      "author": "Jonathan Swift"
+    },
+    {
+      "baseSlug": "hamlet",
+      "age": "9+",
+      "dialogue": "high",
+      "dialogueShare": 0.224,
+      "chars": 3257,
+      "scenes": 12,
+      "author": "William Shakespeare"
+    },
+    {
+      "baseSlug": "hansel-and-gretel",
+      "age": "6-8",
+      "dialogue": "low",
+      "dialogueShare": 0.0,
+      "chars": 3806,
+      "scenes": 6,
+      "author": "Brothers Grimm"
+    },
+    {
+      "baseSlug": "hapi-and-the-gift-of-the-nile",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.226,
+      "chars": 4418,
+      "scenes": 12,
+      "author": "Egyptian Mythology"
+    },
+    {
+      "baseSlug": "happy-prince",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.391,
+      "chars": 3977,
+      "scenes": 10,
+      "author": "Oscar Wilde"
+    },
+    {
+      "baseSlug": "horatius-at-the-bridge",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.304,
+      "chars": 2876,
+      "scenes": 10,
+      "author": "Adaptación de la leyenda romana (Tito Livio)"
+    },
+    {
+      "baseSlug": "horus-and-the-battle-for-egypt",
+      "age": "6-8",
+      "dialogue": "low",
+      "dialogueShare": 0.0,
+      "chars": 6282,
+      "scenes": 12,
+      "author": "Egyptian Mythology"
+    },
+    {
+      "baseSlug": "how-odin-got-wisdom",
+      "age": "6-8",
+      "dialogue": "low",
+      "dialogueShare": 0.045,
+      "chars": 5209,
+      "scenes": 12,
+      "author": "Norse Mythology (Prose Edda, Snorri Sturluson)"
+    },
+    {
+      "baseSlug": "how-the-beans-came-up",
+      "age": "3-5",
+      "dialogue": "low",
+      "dialogueShare": 0.009,
+      "chars": 2492,
+      "scenes": 12,
+      "author": "Emilie Poulsson"
+    },
+    {
+      "baseSlug": "how-the-camel-got-his-hump",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.232,
+      "chars": 3372,
+      "scenes": 10,
+      "author": "Rudyard Kipling"
+    },
+    {
+      "baseSlug": "how-the-fairies-borrowed-the-moon",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.444,
+      "chars": 5175,
+      "scenes": 12,
+      "author": "Abbie Phillips Walker"
+    },
+    {
+      "baseSlug": "how-the-rhinoceros-got-his-skin",
+      "age": "3-5",
+      "dialogue": "low",
+      "dialogueShare": 0.021,
+      "chars": 3632,
+      "scenes": 10,
+      "author": "Rudyard Kipling"
+    },
+    {
+      "baseSlug": "how-the-whale-got-his-throat",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.278,
+      "chars": 4043,
+      "scenes": 10,
+      "author": "Rudyard Kipling"
+    },
+    {
+      "baseSlug": "how-west-wind-helped-dandelion",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.201,
+      "chars": 3197,
+      "scenes": 12,
+      "author": "Emilie Poulsson"
+    },
+    {
+      "baseSlug": "ice-out-now",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.309,
+      "chars": 3488,
+      "scenes": 12,
+      "author": "Jevalma (padre que usa herramientas educativas para explicar conceptos difíciles)"
+    },
+    {
+      "baseSlug": "isis-and-osiris",
+      "age": "6-8",
+      "dialogue": "low",
+      "dialogueShare": 0.0,
+      "chars": 6142,
+      "scenes": 12,
+      "author": "Egyptian Mythology"
+    },
+    {
+      "baseSlug": "jack-pumpkinhead-and-the-sawhorse",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.282,
+      "chars": 3362,
+      "scenes": 10,
+      "author": "L. Frank Baum"
+    },
+    {
+      "baseSlug": "jacobs-ladder",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.198,
+      "chars": 4636,
+      "scenes": 12,
+      "author": "Bible Stories"
+    },
+    {
+      "baseSlug": "jason-argonauts-golden-fleece",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.228,
+      "chars": 6075,
+      "scenes": 20,
+      "author": "Unknown"
+    },
+    {
+      "baseSlug": "jesus-calms-the-storm",
+      "age": "6-8",
+      "dialogue": "low",
+      "dialogueShare": 0.041,
+      "chars": 4725,
+      "scenes": 12,
+      "author": "Bible Stories"
+    },
+    {
+      "baseSlug": "jonah-and-the-whale",
+      "age": "6-8",
+      "dialogue": "low",
+      "dialogueShare": 0.008,
+      "chars": 5289,
+      "scenes": 12,
+      "author": "Bible Stories"
+    },
+    {
+      "baseSlug": "josephs-coat-of-many-colors",
+      "age": "6-8",
+      "dialogue": "low",
+      "dialogueShare": 0.058,
+      "chars": 5674,
+      "scenes": 12,
+      "author": "Bible Stories"
+    },
+    {
+      "baseSlug": "juan-sin-miedo",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.202,
+      "chars": 3314,
+      "scenes": 10,
+      "author": "Brothers Grimm"
+    },
+    {
+      "baseSlug": "kaguya-hime",
+      "age": "6-8",
+      "dialogue": "low",
+      "dialogueShare": 0.051,
+      "chars": 3250,
+      "scenes": 12,
+      "author": "Japanese Folklore"
+    },
+    {
+      "baseSlug": "keloglan",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.255,
+      "chars": 3714,
+      "scenes": 12,
+      "author": "Türk Halk Masalı (Traditional)"
+    },
+    {
+      "baseSlug": "king-lear-and-his-three-daughters",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.288,
+      "chars": 2197,
+      "scenes": 10,
+      "author": "William Shakespeare"
+    },
+    {
+      "baseSlug": "kintaro",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.222,
+      "chars": 2644,
+      "scenes": 10,
+      "author": "Japanese Folklore"
+    },
+    {
+      "baseSlug": "legend-of-guarana",
+      "age": "3-5",
+      "dialogue": "low",
+      "dialogueShare": 0.0,
+      "chars": 4804,
+      "scenes": 12,
+      "author": "Brazilian Folk Tale (Traditional)"
+    },
+    {
+      "baseSlug": "legend-of-sleepy-hollow",
+      "age": "9+",
+      "dialogue": "low",
+      "dialogueShare": 0.0,
+      "chars": 6024,
+      "scenes": 12,
+      "author": "Washington Irving"
+    },
+    {
+      "baseSlug": "little-red-riding-hood",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.25,
+      "chars": 2608,
+      "scenes": 6,
+      "author": "Brothers Grimm"
+    },
+    {
+      "baseSlug": "loki-and-the-dwarves-treasures",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.181,
+      "chars": 5170,
+      "scenes": 12,
+      "author": "Norse Mythology (Prose Edda, Snorri Sturluson)"
+    },
+    {
+      "baseSlug": "macbeth",
+      "age": "9+",
+      "dialogue": "high",
+      "dialogueShare": 0.209,
+      "chars": 3534,
+      "scenes": 12,
+      "author": "William Shakespeare"
+    },
+    {
+      "baseSlug": "magic-horse",
+      "age": "6-8",
+      "dialogue": "low",
+      "dialogueShare": 0.013,
+      "chars": 6792,
+      "scenes": 15,
+      "author": "Anonymous (One Thousand and One Nights)"
+    },
+    {
+      "baseSlug": "master-pfriem",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.244,
+      "chars": 3538,
+      "scenes": 12,
+      "author": "Brothers Grimm"
+    },
+    {
+      "baseSlug": "moses-and-the-burning-bush",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.208,
+      "chars": 4821,
+      "scenes": 12,
+      "author": "Bible Stories"
+    },
+    {
+      "baseSlug": "moses-and-the-red-sea",
+      "age": "6-8",
+      "dialogue": "low",
+      "dialogueShare": 0.0,
+      "chars": 3372,
+      "scenes": 12,
+      "author": "Bible Stories"
+    },
+    {
+      "baseSlug": "mother-hulda",
+      "age": "3-5",
+      "dialogue": "low",
+      "dialogueShare": 0.0,
+      "chars": 5478,
+      "scenes": 8,
+      "author": "Brothers Grimm"
+    },
+    {
+      "baseSlug": "mowglis-brothers",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.203,
+      "chars": 6787,
+      "scenes": 12,
+      "author": "Rudyard Kipling"
+    },
+    {
+      "baseSlug": "mr-bears-farewell-party",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.291,
+      "chars": 4977,
+      "scenes": 12,
+      "author": "Abbie Phillips Walker"
+    },
+    {
+      "baseSlug": "mrs-tiggy-winkle",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.191,
+      "chars": 3838,
+      "scenes": 6,
+      "author": "Beatrix Potter"
+    },
+    {
+      "baseSlug": "mulan",
+      "age": "6-8",
+      "dialogue": "low",
+      "dialogueShare": 0.0,
+      "chars": 4150,
+      "scenes": 12,
+      "author": "Chinese Legend (Ballad of Mulan, 6th Century)"
+    },
+    {
+      "baseSlug": "negrinho-do-pastoreio",
+      "age": "3-5",
+      "dialogue": "low",
+      "dialogueShare": 0.0,
+      "chars": 4484,
+      "scenes": 12,
+      "author": "Brazilian Folk Tale (Traditional)"
+    },
+    {
+      "baseSlug": "noahs-ark",
+      "age": "6-8",
+      "dialogue": "low",
+      "dialogueShare": 0.0,
+      "chars": 6292,
+      "scenes": 12,
+      "author": "Bible Stories"
+    },
+    {
+      "baseSlug": "odin-and-the-ravens",
+      "age": "6-8",
+      "dialogue": "low",
+      "dialogueShare": 0.05,
+      "chars": 4512,
+      "scenes": 12,
+      "author": "Norse Mythology (Prose Edda, Snorri Sturluson)"
+    },
+    {
+      "baseSlug": "odysseus-and-the-sirens",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.194,
+      "chars": 4652,
+      "scenes": 16,
+      "author": "Homer"
+    },
+    {
+      "baseSlug": "our-ladys-child",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.208,
+      "chars": 5276,
+      "scenes": 10,
+      "author": "Brothers Grimm"
+    },
+    {
+      "baseSlug": "ozma-and-the-little-wizard",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.172,
+      "chars": 3173,
+      "scenes": 10,
+      "author": "L. Frank Baum"
+    },
+    {
+      "baseSlug": "paul-bunyan",
+      "age": "3-5",
+      "dialogue": "low",
+      "dialogueShare": 0.037,
+      "chars": 3820,
+      "scenes": 12,
+      "author": "American Folklore"
+    },
+    {
+      "baseSlug": "peter-pan",
+      "age": "6-8",
+      "dialogue": "low",
+      "dialogueShare": 0.0,
+      "chars": 5854,
+      "scenes": 20,
+      "author": "J.M. Barrie"
+    },
+    {
+      "baseSlug": "phaethon-and-the-sun-chariot",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.24,
+      "chars": 4727,
+      "scenes": 12,
+      "author": "Ovid (Metamorphoses)"
+    },
+    {
+      "baseSlug": "pinocchio-becomes-real",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.175,
+      "chars": 3190,
+      "scenes": 12,
+      "author": "Carlo Collodi"
+    },
+    {
+      "baseSlug": "pinocchio-blue-fairy",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.301,
+      "chars": 2983,
+      "scenes": 12,
+      "author": "Carlo Collodi"
+    },
+    {
+      "baseSlug": "pinocchio-fox-and-cat",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.27,
+      "chars": 3148,
+      "scenes": 12,
+      "author": "Carlo Collodi"
+    },
+    {
+      "baseSlug": "pinocchio-growing-nose",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.383,
+      "chars": 3374,
+      "scenes": 12,
+      "author": "Carlo Collodi"
+    },
+    {
+      "baseSlug": "pinocchio-inside-the-whale",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.208,
+      "chars": 3118,
+      "scenes": 12,
+      "author": "Carlo Collodi"
+    },
+    {
+      "baseSlug": "pinocchio-talking-cricket",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.387,
+      "chars": 2942,
+      "scenes": 12,
+      "author": "Carlo Collodi"
+    },
+    {
+      "baseSlug": "puss-in-boots",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.212,
+      "chars": 5865,
+      "scenes": 6,
+      "author": "Charles Perrault"
+    },
+    {
+      "baseSlug": "queen-esther-saves-her-people",
+      "age": "6-8",
+      "dialogue": "low",
+      "dialogueShare": 0.0,
+      "chars": 3102,
+      "scenes": 12,
+      "author": "Bible Stories"
+    },
+    {
+      "baseSlug": "quetzalcoatl-and-the-maize",
+      "age": "6-8",
+      "dialogue": "low",
+      "dialogueShare": 0.046,
+      "chars": 4055,
+      "scenes": 12,
+      "author": "Latin American Folk Tale (Traditional)"
+    },
+    {
+      "baseSlug": "ra-and-the-sun-boat",
+      "age": "6-8",
+      "dialogue": "low",
+      "dialogueShare": 0.0,
+      "chars": 6081,
+      "scenes": 12,
+      "author": "Egyptian Mythology"
+    },
+    {
+      "baseSlug": "ragnarok",
+      "age": "6-8",
+      "dialogue": "low",
+      "dialogueShare": 0.0,
+      "chars": 4935,
+      "scenes": 12,
+      "author": "Norse Mythology (Prose Edda, Snorri Sturluson)"
+    },
+    {
+      "baseSlug": "rumpelstiltskin",
+      "age": "6-8",
+      "dialogue": "low",
+      "dialogueShare": 0.0,
+      "chars": 2836,
+      "scenes": 6,
+      "author": "Brothers Grimm"
+    },
+    {
+      "baseSlug": "saci-perere",
+      "age": "3-5",
+      "dialogue": "low",
+      "dialogueShare": 0.0,
+      "chars": 3798,
+      "scenes": 12,
+      "author": "Brazilian Folk Tale (Traditional)"
+    },
+    {
+      "baseSlug": "silver-blaze",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.221,
+      "chars": 3988,
+      "scenes": 12,
+      "author": "Arthur Conan Doyle"
+    },
+    {
+      "baseSlug": "sisyphus",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.293,
+      "chars": 5256,
+      "scenes": 20,
+      "author": "Greek Mythology"
+    },
+    {
+      "baseSlug": "straw-coal-and-bean",
+      "age": "3-5",
+      "dialogue": "low",
+      "dialogueShare": 0.0,
+      "chars": 2766,
+      "scenes": 8,
+      "author": "Brothers Grimm"
+    },
+    {
+      "baseSlug": "the-acorn-and-the-pumpkin",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.238,
+      "chars": 2105,
+      "scenes": 5,
+      "author": "Jean de La Fontaine"
+    },
+    {
+      "baseSlug": "the-adventure-of-the-blue-carbuncle",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.253,
+      "chars": 3965,
+      "scenes": 12,
+      "author": "Arthur Conan Doyle"
+    },
+    {
+      "baseSlug": "the-adventure-of-the-dancing-men",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.334,
+      "chars": 3922,
+      "scenes": 12,
+      "author": "Arthur Conan Doyle"
+    },
+    {
+      "baseSlug": "the-adventures-of-tom-sawyer",
+      "age": "6-8",
+      "dialogue": "low",
+      "dialogueShare": 0.0,
+      "chars": 6090,
+      "scenes": 12,
+      "author": "Mark Twain"
+    },
+    {
+      "baseSlug": "the-almond-tree",
+      "age": "9+",
+      "dialogue": "low",
+      "dialogueShare": 0.0,
+      "chars": 3710,
+      "scenes": 12,
+      "author": "Brothers Grimm"
+    },
+    {
+      "baseSlug": "the-animals-sick-of-the-plague",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.32,
+      "chars": 2183,
+      "scenes": 5,
+      "author": "Jean de La Fontaine"
+    },
+    {
+      "baseSlug": "the-battle-of-life",
+      "age": "6-8",
+      "dialogue": "low",
+      "dialogueShare": 0.0,
+      "chars": 4537,
+      "scenes": 12,
+      "author": "Charles Dickens"
+    },
+    {
+      "baseSlug": "the-bear-and-the-garden-lover",
+      "age": "6-8",
+      "dialogue": "low",
+      "dialogueShare": 0.041,
+      "chars": 2221,
+      "scenes": 5,
+      "author": "Jean de La Fontaine"
+    },
+    {
+      "baseSlug": "the-beginning-of-the-armadillos",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.197,
+      "chars": 3769,
+      "scenes": 10,
+      "author": "Rudyard Kipling"
+    },
+    {
+      "baseSlug": "the-binding-of-fenrir",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.208,
+      "chars": 4031,
+      "scenes": 16,
+      "author": "Norse Mythology (Prose Edda, Snorri Sturluson)"
+    },
+    {
+      "baseSlug": "the-birth-of-zeus",
+      "age": "6-8",
+      "dialogue": "low",
+      "dialogueShare": 0.022,
+      "chars": 7114,
+      "scenes": 20,
+      "author": "Greek Mythology"
+    },
+    {
+      "baseSlug": "the-birthday-of-the-infanta",
+      "age": "6-8",
+      "dialogue": "low",
+      "dialogueShare": 0.037,
+      "chars": 7074,
+      "scenes": 12,
+      "author": "Oscar Wilde"
+    },
+    {
+      "baseSlug": "the-blue-bird",
+      "age": "6-8",
+      "dialogue": "low",
+      "dialogueShare": 0.044,
+      "chars": 6586,
+      "scenes": 12,
+      "author": "Charles Perrault"
+    },
+    {
+      "baseSlug": "the-bremen-town-musicians",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.283,
+      "chars": 4708,
+      "scenes": 6,
+      "author": "Brothers Grimm"
+    },
+    {
+      "baseSlug": "the-canary-prince",
+      "age": "3-5",
+      "dialogue": "low",
+      "dialogueShare": 0.056,
+      "chars": 4286,
+      "scenes": 12,
+      "author": "Italian Folklore (Italo Calvino)"
+    },
+    {
+      "baseSlug": "the-cat-that-walked-by-himself",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.248,
+      "chars": 5584,
+      "scenes": 12,
+      "author": "Rudyard Kipling"
+    },
+    {
+      "baseSlug": "the-cat-the-weasel-and-the-rabbit",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.221,
+      "chars": 2054,
+      "scenes": 5,
+      "author": "Jean de La Fontaine"
+    },
+    {
+      "baseSlug": "the-children-of-lir",
+      "age": "6-8",
+      "dialogue": "low",
+      "dialogueShare": 0.033,
+      "chars": 5318,
+      "scenes": 12,
+      "author": "Celtic Mythology (Mythological Cycle)"
+    },
+    {
+      "baseSlug": "the-cowardly-lion-and-the-hungry-tiger",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.353,
+      "chars": 3359,
+      "scenes": 10,
+      "author": "L. Frank Baum"
+    },
+    {
+      "baseSlug": "the-crab-prince",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.181,
+      "chars": 4096,
+      "scenes": 12,
+      "author": "Italian Folklore (Italo Calvino)"
+    },
+    {
+      "baseSlug": "the-creation-of-the-world-egypt",
+      "age": "6-8",
+      "dialogue": "low",
+      "dialogueShare": 0.0,
+      "chars": 5854,
+      "scenes": 12,
+      "author": "Egyptian Mythology"
+    },
+    {
+      "baseSlug": "the-creation-of-the-world-norse",
+      "age": "6-8",
+      "dialogue": "low",
+      "dialogueShare": 0.0,
+      "chars": 5234,
+      "scenes": 12,
+      "author": "Norse Mythology (Traditional)"
+    },
+    {
+      "baseSlug": "the-cricket-on-the-hearth",
+      "age": "3-5",
+      "dialogue": "low",
+      "dialogueShare": 0.0,
+      "chars": 2039,
+      "scenes": 6,
+      "author": "Charles Dickens"
+    },
+    {
+      "baseSlug": "the-dagdas-magic-harp",
+      "age": "6-8",
+      "dialogue": "low",
+      "dialogueShare": 0.0,
+      "chars": 6462,
+      "scenes": 12,
+      "author": "Celtic Mythology (Irish Tradition)"
+    },
+    {
+      "baseSlug": "the-dairymaid-and-the-pot-of-milk",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.215,
+      "chars": 2041,
+      "scenes": 5,
+      "author": "Jean de La Fontaine"
+    },
+    {
+      "baseSlug": "the-devil-with-three-golden-hairs",
+      "age": "9+",
+      "dialogue": "low",
+      "dialogueShare": 0.0,
+      "chars": 6732,
+      "scenes": 12,
+      "author": "Brothers Grimm"
+    },
+    {
+      "baseSlug": "the-devoted-friend",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.251,
+      "chars": 6034,
+      "scenes": 12,
+      "author": "Oscar Wilde"
+    },
+    {
+      "baseSlug": "the-discontented-pendulum",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.305,
+      "chars": 3126,
+      "scenes": 12,
+      "author": "Emilie Poulsson"
+    },
+    {
+      "baseSlug": "the-donkey",
+      "age": "6-8",
+      "dialogue": "low",
+      "dialogueShare": 0.0,
+      "chars": 6350,
+      "scenes": 12,
+      "author": "Brothers Grimm"
+    },
+    {
+      "baseSlug": "the-donkey-master",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.329,
+      "chars": 6815,
+      "scenes": 12,
+      "author": "Brothers Grimm"
+    },
+    {
+      "baseSlug": "the-easter-story",
+      "age": "6-8",
+      "dialogue": "low",
+      "dialogueShare": 0.0,
+      "chars": 3906,
+      "scenes": 12,
+      "author": "Bible Stories"
+    },
+    {
+      "baseSlug": "the-fairies",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.238,
+      "chars": 4854,
+      "scenes": 6,
+      "author": "Charles Perrault"
+    },
+    {
+      "baseSlug": "the-fairies-and-the-dandelion",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.458,
+      "chars": 3836,
+      "scenes": 12,
+      "author": "Abbie Phillips Walker"
+    },
+    {
+      "baseSlug": "the-fairy-mound-and-the-stolen-child",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.177,
+      "chars": 5356,
+      "scenes": 12,
+      "author": "Celtic Mythology (Irish Fairy Tradition)"
+    },
+    {
+      "baseSlug": "the-fisherman-and-his-wife",
+      "age": "9+",
+      "dialogue": "low",
+      "dialogueShare": 0.0,
+      "chars": 6116,
+      "scenes": 8,
+      "author": "Brothers Grimm"
+    },
+    {
+      "baseSlug": "the-foolish-wishes",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.216,
+      "chars": 6081,
+      "scenes": 12,
+      "author": "Charles Perrault"
+    },
+    {
+      "baseSlug": "the-frog-prince",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.292,
+      "chars": 4891,
+      "scenes": 15,
+      "author": "Brothers Grimm"
+    },
+    {
+      "baseSlug": "the-gift-of-the-magi",
+      "age": "9+",
+      "dialogue": "high",
+      "dialogueShare": 0.182,
+      "chars": 3799,
+      "scenes": 10,
+      "author": "O. Henry"
+    },
+    {
+      "baseSlug": "the-goblins-feast",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.363,
+      "chars": 5009,
+      "scenes": 12,
+      "author": "Abbie Phillips Walker"
+    },
+    {
+      "baseSlug": "the-golden-apple-war",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.304,
+      "chars": 3731,
+      "scenes": 15,
+      "author": "Greek Mythology"
+    },
+    {
+      "baseSlug": "the-golden-egg",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.171,
+      "chars": 6229,
+      "scenes": 10,
+      "author": "Easter Folktales"
+    },
+    {
+      "baseSlug": "the-golden-goose",
+      "age": "3-5",
+      "dialogue": "low",
+      "dialogueShare": 0.0,
+      "chars": 3294,
+      "scenes": 7,
+      "author": "Brothers Grimm"
+    },
+    {
+      "baseSlug": "the-good-sea-monster",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.233,
+      "chars": 4452,
+      "scenes": 12,
+      "author": "Abbie Phillips Walker"
+    },
+    {
+      "baseSlug": "the-hare-and-the-tortoise",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.199,
+      "chars": 3649,
+      "scenes": 6,
+      "author": "Aesop"
+    },
+    {
+      "baseSlug": "the-judgment-of-solomon",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.269,
+      "chars": 4119,
+      "scenes": 12,
+      "author": "Bible Stories"
+    },
+    {
+      "baseSlug": "the-legend-of-iara",
+      "age": "9+",
+      "dialogue": "low",
+      "dialogueShare": 0.026,
+      "chars": 4861,
+      "scenes": 20,
+      "author": "Brazilian Folk Tale (Traditional)"
+    },
+    {
+      "baseSlug": "the-little-match-seller",
+      "age": "3-5",
+      "dialogue": "low",
+      "dialogueShare": 0.045,
+      "chars": 4049,
+      "scenes": 10,
+      "author": "Hans Christian Andersen"
+    },
+    {
+      "baseSlug": "the-little-mermaid",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.171,
+      "chars": 7521,
+      "scenes": 10,
+      "author": "Hans Christian Andersen"
+    },
+    {
+      "baseSlug": "the-little-prince",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.197,
+      "chars": 7966,
+      "scenes": 25,
+      "author": "Antoine de Saint-Exupéry"
+    },
+    {
+      "baseSlug": "the-loaves-and-fishes",
+      "age": "6-8",
+      "dialogue": "low",
+      "dialogueShare": 0.01,
+      "chars": 3791,
+      "scenes": 12,
+      "author": "Bible Stories"
+    },
+    {
+      "baseSlug": "the-loch-ness-monster",
+      "age": "6-8",
+      "dialogue": "low",
+      "dialogueShare": 0.025,
+      "chars": 6232,
+      "scenes": 12,
+      "author": "Traditional (Scottish legend)"
+    },
+    {
+      "baseSlug": "the-lost-sheep",
+      "age": "6-8",
+      "dialogue": "low",
+      "dialogueShare": 0.022,
+      "chars": 5260,
+      "scenes": 12,
+      "author": "Bible Stories"
+    },
+    {
+      "baseSlug": "the-lost-star",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.58,
+      "chars": 5818,
+      "scenes": 12,
+      "author": "Abbie Phillips Walker"
+    },
+    {
+      "baseSlug": "the-meeting-of-the-winds",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.386,
+      "chars": 3463,
+      "scenes": 12,
+      "author": "Emilie Poulsson"
+    },
+    {
+      "baseSlug": "the-million-pound-bank-note",
+      "age": "9+",
+      "dialogue": "high",
+      "dialogueShare": 0.262,
+      "chars": 7582,
+      "scenes": 12,
+      "author": "Mark Twain"
+    },
+    {
+      "baseSlug": "the-monster-cat",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.196,
+      "chars": 4241,
+      "scenes": 12,
+      "author": "Italian Folklore (Italo Calvino)"
+    },
+    {
+      "baseSlug": "the-mouse-the-bird-and-the-sausage",
+      "age": "6-8",
+      "dialogue": "low",
+      "dialogueShare": 0.0,
+      "chars": 2987,
+      "scenes": 6,
+      "author": "Brothers Grimm"
+    },
+    {
+      "baseSlug": "the-mouses-wedding",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.387,
+      "chars": 3471,
+      "scenes": 10,
+      "author": "Asian folk tale (from the Indian Panchatantra)"
+    },
+    {
+      "baseSlug": "the-night-before-christmas",
+      "age": "3-5",
+      "dialogue": "low",
+      "dialogueShare": 0.013,
+      "chars": 3882,
+      "scenes": 12,
+      "author": "Clement Clarke Moore"
+    },
+    {
+      "baseSlug": "the-old-house",
+      "age": "9+",
+      "dialogue": "high",
+      "dialogueShare": 0.223,
+      "chars": 4767,
+      "scenes": 12,
+      "author": "Hans Christian Andersen"
+    },
+    {
+      "baseSlug": "the-owl",
+      "age": "3-5",
+      "dialogue": "low",
+      "dialogueShare": 0.0,
+      "chars": 2009,
+      "scenes": 12,
+      "author": "Brothers Grimm"
+    },
+    {
+      "baseSlug": "the-parable-of-the-sower",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.286,
+      "chars": 4227,
+      "scenes": 12,
+      "author": "Bible Stories"
+    },
+    {
+      "baseSlug": "the-parable-of-the-talents",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.239,
+      "chars": 4234,
+      "scenes": 12,
+      "author": "Bible Stories"
+    },
+    {
+      "baseSlug": "the-phoenix-the-bird-of-fire-and-rebirth",
+      "age": "6-8",
+      "dialogue": "low",
+      "dialogueShare": 0.0,
+      "chars": 4078,
+      "scenes": 15,
+      "author": "Ancient Mythology"
+    },
+    {
+      "baseSlug": "the-pie-and-the-patty-pan",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.38,
+      "chars": 4139,
+      "scenes": 5,
+      "author": "Beatrix Potter"
+    },
+    {
+      "baseSlug": "the-pied-piper-of-hamelin",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.409,
+      "chars": 3815,
+      "scenes": 8,
+      "author": "Robert Browning"
+    },
+    {
+      "baseSlug": "the-pig-king",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.181,
+      "chars": 3799,
+      "scenes": 12,
+      "author": "Italian Folklore (Italo Calvino)"
+    },
+    {
+      "baseSlug": "the-power-of-fables",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.28,
+      "chars": 2121,
+      "scenes": 5,
+      "author": "Jean de La Fontaine"
+    },
+    {
+      "baseSlug": "the-prince-and-the-pauper",
+      "age": "6-8",
+      "dialogue": "low",
+      "dialogueShare": 0.0,
+      "chars": 5345,
+      "scenes": 12,
+      "author": "Mark Twain"
+    },
+    {
+      "baseSlug": "the-prince-and-the-sphinx",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.206,
+      "chars": 5260,
+      "scenes": 12,
+      "author": "Egyptian Mythology"
+    },
+    {
+      "baseSlug": "the-quest-for-mjolnir",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.272,
+      "chars": 6539,
+      "scenes": 24,
+      "author": "Norse Mythology (Prose Edda, Snorri Sturluson)"
+    },
+    {
+      "baseSlug": "the-rain-elves",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.317,
+      "chars": 4599,
+      "scenes": 11,
+      "author": "Abbie Phillips Walker"
+    },
+    {
+      "baseSlug": "the-red-headed-league",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.337,
+      "chars": 3865,
+      "scenes": 12,
+      "author": "Arthur Conan Doyle"
+    },
+    {
+      "baseSlug": "the-remarkable-rocket",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.232,
+      "chars": 4902,
+      "scenes": 20,
+      "author": "Oscar Wilde"
+    },
+    {
+      "baseSlug": "the-revenge-of-the-fireflies",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.35,
+      "chars": 4215,
+      "scenes": 10,
+      "author": "Abbie Phillips Walker"
+    },
+    {
+      "baseSlug": "the-riddle",
+      "age": "9+",
+      "dialogue": "low",
+      "dialogueShare": 0.015,
+      "chars": 2524,
+      "scenes": 13,
+      "author": "Brothers Grimm"
+    },
+    {
+      "baseSlug": "the-robber-bridegroom",
+      "age": "9+",
+      "dialogue": "high",
+      "dialogueShare": 0.171,
+      "chars": 4072,
+      "scenes": 12,
+      "author": "Brothers Grimm"
+    },
+    {
+      "baseSlug": "the-sandman",
+      "age": "3-5",
+      "dialogue": "low",
+      "dialogueShare": 0.012,
+      "chars": 4276,
+      "scenes": 20,
+      "author": "Hans Christian Andersen"
+    },
+    {
+      "baseSlug": "the-scarecrow-and-the-tin-woodman",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.258,
+      "chars": 3570,
+      "scenes": 10,
+      "author": "L. Frank Baum"
+    },
+    {
+      "baseSlug": "the-selfish-giant",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.181,
+      "chars": 6188,
+      "scenes": 7,
+      "author": "Oscar Wilde"
+    },
+    {
+      "baseSlug": "the-selkie-and-the-fisherman",
+      "age": "6-8",
+      "dialogue": "low",
+      "dialogueShare": 0.03,
+      "chars": 6006,
+      "scenes": 12,
+      "author": "Celtic Mythology (Scottish-Irish Tradition)"
+    },
+    {
+      "baseSlug": "the-shoes-that-were-danced-to-pieces",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.193,
+      "chars": 5111,
+      "scenes": 12,
+      "author": "Brothers Grimm"
+    },
+    {
+      "baseSlug": "the-six-who-went-far",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.221,
+      "chars": 5300,
+      "scenes": 12,
+      "author": "Brothers Grimm"
+    },
+    {
+      "baseSlug": "the-sleeping-apple",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.274,
+      "chars": 3349,
+      "scenes": 12,
+      "author": "Emilie Poulsson"
+    },
+    {
+      "baseSlug": "the-snow-queen",
+      "age": "9+",
+      "dialogue": "low",
+      "dialogueShare": 0.012,
+      "chars": 7547,
+      "scenes": 12,
+      "author": "Hans Christian Andersen"
+    },
+    {
+      "baseSlug": "the-steadfast-tin-soldier",
+      "age": "6-8",
+      "dialogue": "low",
+      "dialogueShare": 0.0,
+      "chars": 2646,
+      "scenes": 5,
+      "author": "Hans Christian Andersen"
+    },
+    {
+      "baseSlug": "the-story-of-achilles",
+      "age": "6-8",
+      "dialogue": "low",
+      "dialogueShare": 0.044,
+      "chars": 5202,
+      "scenes": 20,
+      "author": null
+    },
+    {
+      "baseSlug": "the-story-of-arachne",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.226,
+      "chars": 4496,
+      "scenes": 15,
+      "author": "Ovid (adapted)"
+    },
+    {
+      "baseSlug": "the-story-of-medusa-and-perseus-the-hero-and-the-mirror-shield",
+      "age": "6-8",
+      "dialogue": "low",
+      "dialogueShare": 0.047,
+      "chars": 3739,
+      "scenes": 15,
+      "author": "Greek Mythology"
+    },
+    {
+      "baseSlug": "the-story-of-night-and-day",
+      "age": "3-5",
+      "dialogue": "low",
+      "dialogueShare": 0.047,
+      "chars": 4106,
+      "scenes": 20,
+      "author": "Norse Mythology (Traditional)"
+    },
+    {
+      "baseSlug": "the-story-of-pegasus",
+      "age": "6-8",
+      "dialogue": "low",
+      "dialogueShare": 0.028,
+      "chars": 4077,
+      "scenes": 15,
+      "author": "Greek Mythology"
+    },
+    {
+      "baseSlug": "the-story-of-persephone-and-hades",
+      "age": "6-8",
+      "dialogue": "low",
+      "dialogueShare": 0.037,
+      "chars": 5908,
+      "scenes": 20,
+      "author": "Greek Mythology"
+    },
+    {
+      "baseSlug": "the-tailor-of-gloucester",
+      "age": "3-5",
+      "dialogue": "low",
+      "dialogueShare": 0.022,
+      "chars": 4298,
+      "scenes": 6,
+      "author": "Beatrix Potter"
+    },
+    {
+      "baseSlug": "the-tale-of-peter-rabbit",
+      "age": "3-5",
+      "dialogue": "low",
+      "dialogueShare": 0.053,
+      "chars": 3949,
+      "scenes": 6,
+      "author": "Beatrix Potter"
+    },
+    {
+      "baseSlug": "the-taming-of-the-shrew",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.226,
+      "chars": 3515,
+      "scenes": 12,
+      "author": "William Shakespeare"
+    },
+    {
+      "baseSlug": "the-ten-commandments",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.264,
+      "chars": 4882,
+      "scenes": 12,
+      "author": "Bible Stories"
+    },
+    {
+      "baseSlug": "the-three-billy-goats-gruff",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.259,
+      "chars": 4551,
+      "scenes": 12,
+      "author": "Asbjornsen & Moe"
+    },
+    {
+      "baseSlug": "the-three-little-pigs",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.274,
+      "chars": 3587,
+      "scenes": 10,
+      "author": "Traditional"
+    },
+    {
+      "baseSlug": "the-tree-poulsson",
+      "age": "3-5",
+      "dialogue": "low",
+      "dialogueShare": 0.054,
+      "chars": 2401,
+      "scenes": 12,
+      "author": "Emilie Poulsson"
+    },
+    {
+      "baseSlug": "the-two-friends",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.201,
+      "chars": 2008,
+      "scenes": 5,
+      "author": "Jean de La Fontaine"
+    },
+    {
+      "baseSlug": "the-vain-little-mouse",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.429,
+      "chars": 3251,
+      "scenes": 8,
+      "author": "Charles Perrault"
+    },
+    {
+      "baseSlug": "the-velveteen-rabbit",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.291,
+      "chars": 6807,
+      "scenes": 10,
+      "author": "Margery Williams"
+    },
+    {
+      "baseSlug": "the-war-prayer",
+      "age": "9+",
+      "dialogue": "high",
+      "dialogueShare": 0.456,
+      "chars": 7454,
+      "scenes": 12,
+      "author": "Mark Twain"
+    },
+    {
+      "baseSlug": "the-water-bloom",
+      "age": "3-5",
+      "dialogue": "low",
+      "dialogueShare": 0.023,
+      "chars": 2525,
+      "scenes": 12,
+      "author": "Emilie Poulsson"
+    },
+    {
+      "baseSlug": "the-water-of-life",
+      "age": "9+",
+      "dialogue": "low",
+      "dialogueShare": 0.002,
+      "chars": 6904,
+      "scenes": 15,
+      "author": "Brothers Grimm"
+    },
+    {
+      "baseSlug": "the-wedding-at-cana",
+      "age": "6-8",
+      "dialogue": "low",
+      "dialogueShare": 0.0,
+      "chars": 4887,
+      "scenes": 12,
+      "author": "Bible Stories"
+    },
+    {
+      "baseSlug": "the-white-snake",
+      "age": "3-5",
+      "dialogue": "low",
+      "dialogueShare": 0.043,
+      "chars": 2702,
+      "scenes": 11,
+      "author": "Brothers Grimm"
+    },
+    {
+      "baseSlug": "the-widows-offering",
+      "age": "6-8",
+      "dialogue": "low",
+      "dialogueShare": 0.058,
+      "chars": 4660,
+      "scenes": 12,
+      "author": "Bible Stories"
+    },
+    {
+      "baseSlug": "the-wise-old-gander",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.529,
+      "chars": 6702,
+      "scenes": 12,
+      "author": "Abbie Phillips Walker"
+    },
+    {
+      "baseSlug": "the-wishing-table-gold-ass-cudgel",
+      "age": "9+",
+      "dialogue": "low",
+      "dialogueShare": 0.019,
+      "chars": 7409,
+      "scenes": 14,
+      "author": "Brothers Grimm"
+    },
+    {
+      "baseSlug": "the-wolf-and-the-seven-young-kids",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.278,
+      "chars": 7041,
+      "scenes": 6,
+      "author": "Brothers Grimm"
+    },
+    {
+      "baseSlug": "the-wonderful-musician",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.218,
+      "chars": 4421,
+      "scenes": 8,
+      "author": "Brothers Grimm"
+    },
+    {
+      "baseSlug": "the-young-king",
+      "age": "9+",
+      "dialogue": "high",
+      "dialogueShare": 0.197,
+      "chars": 6806,
+      "scenes": 6,
+      "author": "Oscar Wilde"
+    },
+    {
+      "baseSlug": "theseus-and-the-minotaur-terror-in-the-labyrinth",
+      "age": "6-8",
+      "dialogue": "low",
+      "dialogueShare": 0.024,
+      "chars": 4490,
+      "scenes": 15,
+      "author": "Greek Mythology"
+    },
+    {
+      "baseSlug": "thoth-and-the-gift-of-writing",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.241,
+      "chars": 5427,
+      "scenes": 12,
+      "author": "Egyptian Mythology"
+    },
+    {
+      "baseSlug": "three-princes",
+      "age": "6-8",
+      "dialogue": "low",
+      "dialogueShare": 0.025,
+      "chars": 6895,
+      "scenes": 15,
+      "author": "Anonymous (One Thousand and One Nights)"
+    },
+    {
+      "baseSlug": "thumbelina",
+      "age": "3-5",
+      "dialogue": "low",
+      "dialogueShare": 0.0,
+      "chars": 2605,
+      "scenes": 12,
+      "author": "Hans Christian Andersen"
+    },
+    {
+      "baseSlug": "tiktok-and-the-nome-king",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.372,
+      "chars": 3447,
+      "scenes": 10,
+      "author": "L. Frank Baum"
+    },
+    {
+      "baseSlug": "tom-sawyer-detective",
+      "age": "9+",
+      "dialogue": "low",
+      "dialogueShare": 0.0,
+      "chars": 5607,
+      "scenes": 12,
+      "author": "Mark Twain"
+    },
+    {
+      "baseSlug": "two-bad-mice",
+      "age": "3-5",
+      "dialogue": "low",
+      "dialogueShare": 0.006,
+      "chars": 2928,
+      "scenes": 5,
+      "author": "Beatrix Potter"
+    },
+    {
+      "baseSlug": "vitoria-regia",
+      "age": "3-5",
+      "dialogue": "low",
+      "dialogueShare": 0.0,
+      "chars": 3970,
+      "scenes": 12,
+      "author": "Brazilian Folk Tale (Traditional)"
+    },
+    {
+      "baseSlug": "walking-on-water",
+      "age": "6-8",
+      "dialogue": "low",
+      "dialogueShare": 0.044,
+      "chars": 4911,
+      "scenes": 12,
+      "author": "Bible Stories"
+    },
+    {
+      "baseSlug": "what-the-clock-told-dolly",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.5,
+      "chars": 4140,
+      "scenes": 12,
+      "author": "Emilie Poulsson"
+    },
+    {
+      "baseSlug": "white-fang",
+      "age": "9+",
+      "dialogue": "low",
+      "dialogueShare": 0.003,
+      "chars": 7289,
+      "scenes": 20,
+      "author": "Jack London"
+    },
+    {
+      "baseSlug": "yamata-no-orochi",
+      "age": "9+",
+      "dialogue": "low",
+      "dialogueShare": 0.0,
+      "chars": 3569,
+      "scenes": 12,
+      "author": "Japanese Folklore"
+    },
+    {
+      "baseSlug": "yggdrasil-the-world-tree",
+      "age": "6-8",
+      "dialogue": "low",
+      "dialogueShare": 0.005,
+      "chars": 5437,
+      "scenes": 12,
+      "author": "Norse Mythology (Prose Edda, Snorri Sturluson)"
+    }
+  ],
+  "picked": [
+    {
+      "baseSlug": "annie-oakley",
+      "age": "3-5",
+      "dialogue": "low",
+      "dialogueShare": 0.0,
+      "chars": 3882,
+      "scenes": 12,
+      "author": "American Folklore"
+    },
+    {
+      "baseSlug": "mother-hulda",
+      "age": "3-5",
+      "dialogue": "low",
+      "dialogueShare": 0.0,
+      "chars": 5478,
+      "scenes": 8,
+      "author": "Brothers Grimm"
+    },
+    {
+      "baseSlug": "the-pie-and-the-patty-pan",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.38,
+      "chars": 4139,
+      "scenes": 5,
+      "author": "Beatrix Potter"
+    },
+    {
+      "baseSlug": "the-velveteen-rabbit",
+      "age": "3-5",
+      "dialogue": "high",
+      "dialogueShare": 0.291,
+      "chars": 6807,
+      "scenes": 10,
+      "author": "Margery Williams"
+    },
+    {
+      "baseSlug": "how-odin-got-wisdom",
+      "age": "6-8",
+      "dialogue": "low",
+      "dialogueShare": 0.045,
+      "chars": 5209,
+      "scenes": 12,
+      "author": "Norse Mythology (Prose Edda, Snorri Sturluson)"
+    },
+    {
+      "baseSlug": "a-study-in-scarlet",
+      "age": "6-8",
+      "dialogue": "low",
+      "dialogueShare": 0.0,
+      "chars": 7563,
+      "scenes": 12,
+      "author": "Arthur Conan Doyle"
+    },
+    {
+      "baseSlug": "odysseus-and-the-sirens",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.194,
+      "chars": 4652,
+      "scenes": 16,
+      "author": "Homer"
+    },
+    {
+      "baseSlug": "the-little-prince",
+      "age": "6-8",
+      "dialogue": "high",
+      "dialogueShare": 0.197,
+      "chars": 7966,
+      "scenes": 25,
+      "author": "Antoine de Saint-Exupéry"
+    },
+    {
+      "baseSlug": "legend-of-sleepy-hollow",
+      "age": "9+",
+      "dialogue": "low",
+      "dialogueShare": 0.0,
+      "chars": 6024,
+      "scenes": 12,
+      "author": "Washington Irving"
+    },
+    {
+      "baseSlug": "bluebeard",
+      "age": "9+",
+      "dialogue": "high",
+      "dialogueShare": 0.216,
+      "chars": 5132,
+      "scenes": 15,
+      "author": "Charles Perrault"
+    }
+  ]
+}

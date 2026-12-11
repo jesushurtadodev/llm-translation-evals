@@ -1,0 +1,82 @@
+{
+  "baseSlug": "a-study-in-scarlet",
+  "title": "A Study in Scarlet",
+  "synopsis": "Dr. Watson meets the brilliant detective Sherlock Holmes and together they solve their very first mystery at 221B Baker Street.",
+  "ageRange": "age-6-8",
+  "author": "Arthur Conan Doyle",
+  "scenes": [
+    {
+      "sceneId": "scene-1",
+      "sceneNumber": 1,
+      "text": "Dr. John Watson had just returned to London after serving as an army doctor in faraway lands. He was tired, his leg ached from an old injury, and he leaned on a cane as he walked through the busy streets. London was cold and grey, and Watson did not have much money. He needed to find an affordable place to live, but every room he looked at was too expensive. One foggy afternoon, he sat alone in a cafe, wondering what to do next. He missed having a purpose, missed feeling useful. Little did he know that his life was about to change in the most extraordinary way.",
+      "keyMoment": null
+    },
+    {
+      "sceneId": "scene-2",
+      "sceneNumber": 2,
+      "text": "The very next day, Watson ran into an old friend named Stamford at a bookshop. Stamford could see that Watson looked down on his luck and asked what was wrong. When Watson explained he needed a room but could not afford one alone, Stamford's eyes lit up. He knew someone in the very same situation. A young man who worked in the chemical laboratory at the hospital was also looking for someone to share rooms with. His name was Sherlock Holmes. Stamford warned Watson that Holmes was a rather unusual fellow, but that only made Watson more curious. They set off at once to meet him.",
+      "keyMoment": null
+    },
+    {
+      "sceneId": "scene-3",
+      "sceneNumber": 3,
+      "text": "They found Holmes in the hospital laboratory, bent over a table covered with glass bottles, test tubes, and strange instruments. He was a tall, thin young man with sharp grey eyes that seemed to see everything at once. When Stamford introduced Watson, Holmes looked up and smiled. Before Watson could say a single word about himself, Holmes said: You have been in Afghanistan, I see. Watson's jaw dropped. How could Holmes possibly know that? Holmes explained: your tan says a hot climate, your arm moves stiffly which suggests an injury, and your military bearing is unmistakable. Watson was amazed. He had never met anyone like this before.",
+      "keyMoment": null
+    },
+    {
+      "sceneId": "scene-4",
+      "sceneNumber": 4,
+      "text": "The two young men went to see the rooms at 221B Baker Street that very afternoon. The flat was perfect: two bedrooms upstairs, a large sitting room downstairs with big windows overlooking the street, and a cheerful fireplace. Their landlady, Mrs. Hudson, was a kindly woman who brought them tea and biscuits. Holmes was delighted, and so was Watson. They shook hands and agreed to move in together. As Watson unpacked his things that evening, he looked around the cozy room with its armchairs and bookshelves and felt something he had not felt in a long time. He felt like he was home.",
+      "keyMoment": null
+    },
+    {
+      "sceneId": "scene-5",
+      "sceneNumber": 5,
+      "text": "In the days that followed, Watson discovered that living with Sherlock Holmes was never boring. Holmes played the violin at odd hours, kept strange chemicals on the kitchen table, and received visits from all sorts of peculiar people. Some days he would not speak for hours, lost in thought. Other days he would leap from his chair with excitement over a newspaper article. Watson began keeping a notebook, writing down all the surprising things he observed about his flatmate. Holmes, he noticed, could tell a person's occupation just by looking at their hands. He could identify types of tobacco ash and knew the streets of London better than anyone alive.",
+      "keyMoment": null
+    },
+    {
+      "sceneId": "scene-6",
+      "sceneNumber": 6,
+      "text": "One morning, a letter arrived that made Holmes jump to his feet with glee. Inspector Lestrade from Scotland Yard was asking for his help. A precious ruby ring had been stolen from a visiting diplomat's hotel room. The ring was a family treasure, irreplaceable and priceless. The police had searched everywhere but found no clues. Lestrade was desperate. Holmes read the letter twice, then grabbed his coat and hat. He turned to Watson with sparkling eyes and asked: Would you like to come along? Watson did not hesitate for a second. Together, they rushed out into the London morning to begin their very first adventure.",
+      "keyMoment": null
+    },
+    {
+      "sceneId": "scene-7",
+      "sceneNumber": 7,
+      "text": "Holmes and Watson met Inspector Lestrade at the grand Langham Hotel. Lestrade was a wiry man with sharp features who looked rather embarrassed about needing help. He led them to the diplomat's suite on the third floor. The room looked perfectly tidy. Lestrade said the door had been locked from the inside and the windows had been shut all night. It seemed impossible that anyone could have entered. While Lestrade scratched his head, Holmes dropped to his knees and began examining the carpet with his magnifying glass. He studied the windowsill, sniffed the air, and inspected a vase of flowers by the bed. Watson watched in fascination, notebook in hand.",
+      "keyMoment": null
+    },
+    {
+      "sceneId": "scene-8",
+      "sceneNumber": 8,
+      "text": "After twenty minutes, Holmes stood up with a satisfied expression. He pointed out three things that everyone else had missed. First, there were tiny scratches on the inside of the window latch, invisible unless you used a magnifying glass, showing it had been opened and closed again. Second, there was a faint muddy smudge on the windowsill that matched the red clay found only in one part of London, near the docks. Third, the flowers in the vase were fresh, meaning someone had been in the room recently to replace them. Lestrade stared in amazement. Watson scribbled furiously in his notebook. Holmes already knew who had taken the ring.",
+      "keyMoment": null
+    },
+    {
+      "sceneId": "scene-9",
+      "sceneNumber": 9,
+      "text": "Holmes hailed a cab and the three of them raced across London to the docklands. Holmes explained his reasoning as they went. The thief had climbed up to the window from outside, which meant they knew the building well. The red dock clay on the windowsill narrowed the search to workers from the nearby wharves. And the fresh flowers meant the hotel's own flower delivery person had been inside that morning, perhaps scouting the room. At the docks, Holmes found the flower supplier's shop and spoke with the owner. Yes, a young delivery boy had recently asked many questions about the hotel's rooms. Holmes nodded. The picture was becoming clear.",
+      "keyMoment": null
+    },
+    {
+      "sceneId": "scene-10",
+      "sceneNumber": 10,
+      "text": "Holmes tracked down the delivery boy, a lad named Tommy who was only fourteen years old. They found him sitting by the river, looking miserable. When Holmes gently asked about the ring, Tommy burst into tears. He confessed that he had taken it, but not for himself. His grandmother was very ill, and the family owed money to the doctor. Tommy had seen the glittering ring and, in a moment of desperation, took it thinking he could sell it to pay for his grandmother's medicine. He had hidden the ring under a loose brick near his home but had been too frightened and ashamed to sell it. Watson felt a wave of sympathy for the boy.",
+      "keyMoment": null
+    },
+    {
+      "sceneId": "scene-11",
+      "sceneNumber": 11,
+      "text": "Holmes recovered the ruby ring from under the loose brick, exactly where Tommy said it would be. Lestrade wanted to arrest the boy immediately, but Holmes held up his hand. He asked Watson for his opinion. Watson said that Tommy was not a criminal at heart, just a frightened boy trying to help his sick grandmother. Holmes agreed. He spoke privately with the diplomat, who was so relieved to have his family ring back that he not only forgave Tommy but offered to pay for the grandmother's medicine. Lestrade grumbled, but even he admitted that sometimes justice means more than just following the rules. Tommy wept with gratitude and promised to never steal again.",
+      "keyMoment": null
+    },
+    {
+      "sceneId": "scene-12",
+      "sceneNumber": 12,
+      "text": "That evening, Holmes and Watson sat by the fire at 221B Baker Street. Mrs. Hudson brought them supper, and Holmes played a gentle melody on his violin. Watson opened his notebook and began to write down everything that had happened, from the moment they arrived at the hotel to the merciful ending by the river. Holmes smiled and said he had never had a companion before, someone who appreciated his methods and shared his sense of justice. Watson replied that he had never had a friend quite like Holmes, and he suspected life would never be dull again. They were right. This was just the beginning of the most famous friendship in all of detective history.",
+      "keyMoment": null
+    }
+  ],
+  "updatedAt": "2026-11-17T19:16:13.346Z"
+}

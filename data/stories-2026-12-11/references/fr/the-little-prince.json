@@ -1,0 +1,107 @@
+{
+  "title": "Le Petit Prince",
+  "seoSlug": "le-petit-prince",
+  "scenes": [
+    {
+      "sceneId": "scene-1",
+      "text": "Il y a six ans, mon avion s'est écrasé au cœur du Sahara. J'étais seul, entouré de mille milles de rien et de sable qui brillait comme de l'or sous le soleil. J'étais un homme de logique, un pilote avec un moteur cassé. Mais à la tombée de la nuit, le désert chuchotait des secrets qu'aucun adulte ne pouvait comprendre. Je ne réparais pas seulement un avion; j'attendais un miracle."
+    },
+    {
+      "sceneId": "scene-2",
+      "text": "À l'aube, une petite voix éthérée m'a réveillé. 'S'il vous plaît... dessine-moi un mouton', a-t-elle dit. J'ai sursauté comme si un éclair m'avait frappé. Là, debout sur les dunes, se tenait un petit garçon aux cheveux dorés et une écharpe dansant avec le vent. Il ne semblait ni perdu, ni affamé, ni effrayé. Il ne voulait ni carte ni eau; il voulait un dessin. Il voulait un morceau de mon imagination."
+    },
+    {
+      "sceneId": "scene-3",
+      "text": "J'ai dessiné trois moutons, mais aucun n'était le bon. L'un était trop malade, l'autre trop vieux. Frustré et pressé de réparer mon moteur, j'ai griffonné une boîte simple avec trois trous. 'Le mouton que tu veux est à l'intérieur', ai-je dit. À ma grande surprise, le visage de l'enfant s'est illuminé. 'C'est exactement comme je le voulais!', s'est-il exclamé. À ce moment-là, j'ai compris que pour lui, l'invisible était plus réel que le visible."
+    },
+    {
+      "sceneId": "scene-4",
+      "text": "J'ai vite appris que son foyer n'était pas un pays, mais une petite planète appelée Astéroïde B-612. C'était un monde si petit qu'un homme pouvait voir le coucher du soleil quarante-quatre fois en une seule journée en déplaçant simplement sa chaise. Un endroit où trois petits volcans lui arrivaient aux genoux et où l'espace était silencieux et pur. Pour les adultes, ce n'était qu'un numéro; pour lui, c'était tout."
+    },
+    {
+      "sceneId": "scene-5",
+      "text": "Mais même un petit paradis a ses ombres. Le Prince m'a parlé des Baobabs : des arbres monstrueux avec des racines comme des tentacules. Si on ne les arrache pas quand ils sont petits, ils grandissent jusqu'à percer le cœur de la planète et la détruire. 'C'est une question de discipline', m'a-t-il dit. Nous devons nettoyer les mauvaises herbes de notre âme chaque matin, avant qu'elles ne deviennent des géants."
+    },
+    {
+      "sceneId": "scene-6",
+      "text": "Pendant longtemps, il n'y avait que des fleurs simples sur le B-612. Mais un jour, une graine mystérieuse a germé. Le Prince l'a vue grandir avec émerveillement. Cette fleur n'était pas comme les autres; elle a pris son temps pour s'habiller dans l'obscurité, choisissant ses couleurs avec soin. Quand elle a enfin ouvert ses pétales à l'aube, elle était si belle que le Prince est tombé à genoux. 'Oh! Tu es si belle!', a-t-il murmuré."
+    },
+    {
+      "sceneId": "scene-7",
+      "text": "Mais la Rose était aussi difficile que belle. Elle exigeait un paravent pour le vent et un globe de verre pour la nuit. Elle se vantait de ses quatre épines comme si elles pouvaient la protéger des tigres. Le Prince passait ses journées à la servir, mais sa fierté commençait à peser sur son cœur. Il ne savait pas alors que ses colères n'étaient qu'un masque pour sa fragilité. 'J'étais trop jeune pour savoir comment l'aimer', avouerait-il plus tard."
+    },
+    {
+      "sceneId": "scene-8",
+      "text": "Un matin, le Prince a décidé qu'il était temps de partir. Il a nettoyé ses volcans et arraché les derniers bourgeons de baobab. En disant adieu à la Rose, elle ne s'est pas plainte. 'J'ai été sotte', a-t-elle dit doucement. 'Essaie d'être heureux'. Il n'a compris son silence que lorsqu'il a vu passer une volée d'oiseaux sauvages. Il s'est accroché à leurs fils dorés et les a laissés l'emporter vers le ciel infini, laissant derrière lui son petit monde... et son cœur."
+    },
+    {
+      "sceneId": "scene-9",
+      "text": "La première planète était habitée par un Roi qui croyait gouverner l'univers. Mais ses seuls sujets étaient les étoiles, et il ne donnait que des ordres qu'elles allaient déjà obéir. Le Prince a compris que pour certains, le pouvoir n'est qu'un déguisement. La véritable autorité doit se baser sur la raison, pas seulement sur une couronne."
+    },
+    {
+      "sceneId": "scene-10",
+      "text": "Sur la deuxième planète vivait un Vaniteux. Il ne voulait pas gouverner; il voulait être admiré. Pour lui, tous les autres n'étaient que des admirateurs. Le Prince a appris que les éloges sont vides quand il n'y a personne pour te voir vraiment. 'Les adultes sont décidément très étranges', pensa-t-il."
+    },
+    {
+      "sceneId": "scene-11",
+      "text": "La troisième planète était la plus triste. Elle appartenait à un Buveur qui buvait pour oublier qu'il avait honte de boire. Le Prince est parti le cœur serré, voyant comment les humains construisent souvent des cages avec leurs propres regrets."
+    },
+    {
+      "sceneId": "scene-12",
+      "text": "La quatrième appartenait à un Homme d'Affaires si occupé qu'il ne levait même pas les yeux. Il comptait les étoiles et disait les posséder. 'Je suis utile à ma rose', dit le Prince, 'mais toi, tu n'es pas utile aux étoiles'. La richesse, découvrit le Prince, est inutile si tu ne peux pas toucher ce que tu possèdes."
+    },
+    {
+      "sceneId": "scene-13",
+      "text": "La cinquième planète était la plus petite; elle ne contenait qu'un réverbère et un Allumeur. La planète tournait si vite que l'homme devait allumer et éteindre le réverbère chaque minute. 'C'est le seul qui ne me semble pas ridicule', pensa le Prince. 'Parce qu'il pense à autre chose qu'à lui-même'."
+    },
+    {
+      "sceneId": "scene-14",
+      "text": "La sixième planète était dix fois plus grande, habitée par un Géographe qui n'avait jamais vu ses propres montagnes. Il a dit au Prince que sa Rose était 'éphémère', destinée à disparaître. Terrifié pour sa fleur, le Prince a demandé une dernière recommandation. 'Visite la planète Terre', dit le Géographe. 'Elle a bonne réputation'."
+    },
+    {
+      "sceneId": "scene-15",
+      "text": "En atterrissant sur Terre, le Prince fut surpris de ne trouver personne. Il était dans le Sahara. La première créature qu'il rencontra fut un serpent, mince et doré comme un anneau de lune. 'On est un peu seul dans le désert', dit le Prince. Le serpent répondit : 'On est aussi seul parmi les hommes'."
+    },
+    {
+      "sceneId": "scene-16",
+      "text": "Cherchant à voir le monde entier, le Prince escalada une montagne pointue. Mais du sommet, il ne vit que des rochers et du sable sec. 'Bonjour!', cria-t-il. 'Bonjour... bonjour... bonjour...', répondit l'écho. Il crut que les hommes n'avaient pas d'imagination car ils ne faisaient que répéter ce qu'on leur disait. Ses volcans lui manquaient et il se sentit plus petit que jamais."
+    },
+    {
+      "sceneId": "scene-17",
+      "text": "Après avoir beaucoup marché, il trouva un jardin rempli de roses. Il resta figé. Toutes étaient exactement comme sa fleur. Il croyait que sa rose était unique, et maintenant il en trouvait cinq mille semblables dans un seul jardin. Accablé par la tristesse, il se coucha dans l'herbe et pleura."
+    },
+    {
+      "sceneId": "scene-18",
+      "text": "Quand il se sentait le plus seul, un Renard apparut. 'Viens jouer avec moi', invita le Prince. Mais le Renard dit : 'Je ne peux pas, je ne suis pas apprivoisé'. Il expliqua que 'apprivoiser' signifie 'créer des liens'. Sans liens, ils n'étaient qu'un enfant et un renard parmi des milliers. Avec des liens, ils seraient uniques l'un pour l'autre."
+    },
+    {
+      "sceneId": "scene-19",
+      "text": "Jour après jour, le Prince revenait. Il s'asseyait un peu plus près à chaque fois. Il apprit que l'amour demande de la patience et des 'rites'. Le Renard regarda les champs de blé : 'Le blé m'est inutile. Mais comme tes cheveux sont d'or, le blé me rappellera maintenant à toi. J'aimerai le son du vent dans le blé'."
+    },
+    {
+      "sceneId": "scene-20",
+      "text": "L'heure de partir arriva. Le Renard lui donna son secret : 'Adieu', dit le Renard. 'Voici mon secret : **On ne voit bien qu'avec le cœur; l'essentiel est invisible pour les yeux.**' Le Prince répéta les mots pour ne pas les oublier. Il comprit que le temps qu'il avait 'perdu' pour sa rose était ce qui la rendait si importante."
+    },
+    {
+      "sceneId": "scene-21",
+      "text": "Avant de partir, le Prince retourna au jardin de roses. 'Elles sont belles, mais elles sont vides', leur dit-il. 'Personne ne les a apprivoisées'. Il pensa à sa Rose sur le B-612. Elle était unique parce qu'il l'avait arrosée, protégée et écoutée. Il était maintenant responsable d'elle pour toujours."
+    },
+    {
+      "sceneId": "scene-22",
+      "text": "Le Pilote et le Prince marchaient depuis huit jours et l'eau était épuisée. 'Le désert est beau', dit le Prince, 'parce qu'il cache un puits quelque part'. Tandis que le Pilote portait l'enfant endormi sous la lune, il comprit que ce qui rend un paysage beau est quelque chose qu'on ne peut pas voir."
+    },
+    {
+      "sceneId": "scene-23",
+      "text": "À l'aube, ils le trouvèrent. Ce n'était pas un simple trou, mais un puits de village qui semblait les attendre. 'Nous nous sommes éveillés à ce puits et il chante', dit le Prince en buvant. Ce n'était pas seulement de l'eau; c'était un festin pour le cœur, né de l'effort et des étoiles."
+    },
+    {
+      "sceneId": "scene-24",
+      "text": "Le moment du retour arriva. 'Il semblera que je souffre... que je meurs', avertit le Prince au Pilote. 'Mais c'est juste parce que mon corps est trop lourd pour l'emporter à mon étoile. Ce n'est qu'une vieille écorce'. Il y eut un éclair jaune près de sa cheville. Il tomba doucement, comme tombe un arbre, sans faire même de bruit dans le sable."
+    },
+    {
+      "sceneId": "scene-25",
+      "text": "Le Pilote revint, mais il ne fut jamais le même. Maintenant, en regardant le ciel, les étoiles ressemblent à cinq cents millions de grelots qui rient avec la voix du Prince. Car quelque part, un enfant regarde en arrière. 'Regardez le ciel', nous dit-il. 'Et demandez-vous : le mouton a-t-il mangé la fleur ? Et vous verrez comment tout change'."
+    }
+  ],
+  "updatedAt": "2026-07-08T06:02:31.832Z"
+}

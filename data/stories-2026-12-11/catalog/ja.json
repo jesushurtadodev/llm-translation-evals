@@ -1,0 +1,3800 @@
+[
+  {
+    "id": "a-childs-dream-of-a-star-ja",
+    "baseSlug": "a-childs-dream-of-a-star",
+    "seoSlug": "a-childs-dream-of-a-star",
+    "title": "子どもの星の夢"
+  },
+  {
+    "id": "a-christmas-carol-ja",
+    "baseSlug": "a-christmas-carol",
+    "seoSlug": "a-christmas-carol",
+    "title": "クリスマス・キャロル"
+  },
+  {
+    "id": "a-dogs-tale-ja",
+    "baseSlug": "a-dogs-tale",
+    "seoSlug": "a-dogs-tale",
+    "title": "犬の物語"
+  },
+  {
+    "id": "a-horses-tale-ja",
+    "baseSlug": "a-horses-tale",
+    "seoSlug": "a-horses-tale",
+    "title": "馬の物語"
+  },
+  {
+    "id": "a-midsummer-nights-dream-ja",
+    "baseSlug": "a-midsummer-nights-dream",
+    "seoSlug": "a-midsummer-nights-dream",
+    "title": "夏の夜の夢"
+  },
+  {
+    "id": "a-raven-and-a-swan-ja",
+    "baseSlug": "a-raven-and-a-swan",
+    "seoSlug": "karasu-to-hakuchou",
+    "title": "カラスと白鳥"
+  },
+  {
+    "id": "a-scandal-in-bohemia-ja",
+    "baseSlug": "a-scandal-in-bohemia",
+    "seoSlug": "a-scandal-in-bohemia",
+    "title": "ボヘミアのスキャンダル"
+  },
+  {
+    "id": "a-study-in-scarlet-ja",
+    "baseSlug": "a-study-in-scarlet",
+    "seoSlug": "a-study-in-scarlet",
+    "title": "緋色の研究"
+  },
+  {
+    "id": "a-tale-of-two-cities-ja",
+    "baseSlug": "a-tale-of-two-cities",
+    "seoSlug": "a-tale-of-two-cities",
+    "title": "二つの都市の物語"
+  },
+  {
+    "id": "abraham-and-the-stars-ja",
+    "baseSlug": "abraham-and-the-stars",
+    "seoSlug": "abraham-and-the-stars",
+    "title": "アブラハムと星々: 偉大な旅"
+  },
+  {
+    "id": "adam-and-eve-in-the-garden-ja",
+    "baseSlug": "adam-and-eve-in-the-garden",
+    "seoSlug": "adam-and-eve-in-the-garden",
+    "title": "エデンの園のアダムとイブ"
+  },
+  {
+    "id": "aladdin-ja",
+    "baseSlug": "aladdin",
+    "seoSlug": "aladdin",
+    "title": "アラジンと魔法のランプ"
+  },
+  {
+    "id": "ali-baba-ja",
+    "baseSlug": "ali-baba",
+    "seoSlug": "ali-baba",
+    "title": "アリババと四十人の盗賊"
+  },
+  {
+    "id": "alice-in-wonderland-ja",
+    "baseSlug": "alice-in-wonderland",
+    "seoSlug": "fushigi-no-kuni-no-arisu-bouken",
+    "title": "不思議の国のアリス：夢の中の冒険"
+  },
+  {
+    "id": "anansi-and-the-sky-gods-stories-ja",
+    "baseSlug": "anansi-and-the-sky-gods-stories",
+    "seoSlug": "anansi-and-the-sky-gods-stories",
+    "title": "アナンシと天空の神の物語"
+  },
+  {
+    "id": "anne-of-avonlea-ja",
+    "baseSlug": "anne-of-avonlea",
+    "seoSlug": "anne-of-avonlea",
+    "title": "アヴォンリーのアン"
+  },
+  {
+    "id": "anne-of-green-gables-ja",
+    "baseSlug": "anne-of-green-gables",
+    "seoSlug": "anne-of-green-gables",
+    "title": "赤毛のアン"
+  },
+  {
+    "id": "annie-oakley-ja",
+    "baseSlug": "annie-oakley",
+    "seoSlug": "annie-oakley",
+    "title": "アニー・オークリー: 的を外さない少女"
+  },
+  {
+    "id": "anubis-and-the-scales-of-truth-ja",
+    "baseSlug": "anubis-and-the-scales-of-truth",
+    "seoSlug": "anubis-and-the-scales-of-truth",
+    "title": "アヌビスと真実の天秤"
+  },
+  {
+    "id": "apollo-and-daphne-ja",
+    "baseSlug": "apollo-and-daphne",
+    "seoSlug": "apollo-and-daphne",
+    "title": "アポロとダフネ"
+  },
+  {
+    "id": "around-the-world-in-eighty-days-ja",
+    "baseSlug": "around-the-world-in-eighty-days",
+    "seoSlug": "around-the-world-in-eighty-days",
+    "title": "80日間世界一周"
+  },
+  {
+    "id": "arpa-de-luna-ja",
+    "baseSlug": "arpa-de-luna",
+    "seoSlug": "tsuki-no-harp",
+    "title": "月のハープ"
+  },
+  {
+    "id": "artemis-and-her-silver-bow-ja",
+    "baseSlug": "artemis-and-her-silver-bow",
+    "seoSlug": "artemis-and-her-silver-bow",
+    "title": "アルテミスと銀の弓"
+  },
+  {
+    "id": "as-you-like-it-ja",
+    "baseSlug": "as-you-like-it",
+    "seoSlug": "oki-ni-mesu-mama",
+    "title": "お気に召すまま"
+  },
+  {
+    "id": "atalanta-the-swift-huntress-ja",
+    "baseSlug": "atalanta-the-swift-huntress",
+    "seoSlug": "atalanta-the-swift-huntress",
+    "title": "アタランタ: 速き狩人"
+  },
+  {
+    "id": "athena-and-poseidon-the-gift-for-athens-ja",
+    "baseSlug": "athena-and-poseidon-the-gift-for-athens",
+    "seoSlug": "athena-and-poseidon-the-gift-for-athens",
+    "title": "アテナとポセイドン：アテネへの贈り物"
+  },
+  {
+    "id": "baby-hermes-and-apollos-cattle-ja",
+    "baseSlug": "baby-hermes-and-apollos-cattle",
+    "seoSlug": "baby-hermes-and-apollos-cattle",
+    "title": "赤ちゃんヘルメスとアポロンの牛"
+  },
+  {
+    "id": "baby-moses-in-the-river-ja",
+    "baseSlug": "baby-moses-in-the-river",
+    "seoSlug": "baby-moses-in-the-river",
+    "title": "川の中の赤ちゃんモーセ"
+  },
+  {
+    "id": "baldur-the-beautiful-ja",
+    "baseSlug": "baldur-the-beautiful",
+    "seoSlug": "baldur-the-beautiful",
+    "title": "美しきバルドル"
+  },
+  {
+    "id": "bastet-the-cat-goddess-ja",
+    "baseSlug": "bastet-the-cat-goddess",
+    "seoSlug": "bastet-the-cat-goddess",
+    "title": "猫の女神バステト"
+  },
+  {
+    "id": "beauty-and-the-beast-ja",
+    "baseSlug": "beauty-and-the-beast",
+    "seoSlug": "beauty-and-the-beast",
+    "title": "美女と野獣"
+  },
+  {
+    "id": "becquer-master-perez-the-organist-ja",
+    "baseSlug": "becquer-master-perez-the-organist",
+    "seoSlug": "becquer-master-perez-the-organist",
+    "title": "オルガニスト、ペレス先生"
+  },
+  {
+    "id": "becquer-the-gnome-ja",
+    "baseSlug": "becquer-the-gnome",
+    "seoSlug": "becquer-the-gnome",
+    "title": "モンカヨのノーム"
+  },
+  {
+    "id": "becquer-the-green-eyes-ja",
+    "baseSlug": "becquer-the-green-eyes",
+    "seoSlug": "becquer-the-green-eyes",
+    "title": "泉の緑の瞳"
+  },
+  {
+    "id": "becquer-the-moonbeam-ja",
+    "baseSlug": "becquer-the-moonbeam",
+    "seoSlug": "becquer-the-moonbeam",
+    "title": "月の光"
+  },
+  {
+    "id": "becquer-the-moorish-cave-ja",
+    "baseSlug": "becquer-the-moorish-cave",
+    "seoSlug": "becquer-the-moorish-cave",
+    "title": "ムーアの王女の洞窟"
+  },
+  {
+    "id": "becquer-the-white-doe-ja",
+    "baseSlug": "becquer-the-white-doe",
+    "seoSlug": "becquer-the-white-doe",
+    "title": "白い鹿"
+  },
+  {
+    "id": "bellerophon-and-the-chimera-ja",
+    "baseSlug": "bellerophon-and-the-chimera",
+    "seoSlug": "bellerophon-and-the-chimera",
+    "title": "ベレロポンとキマイラ"
+  },
+  {
+    "id": "belling-the-cat-ja",
+    "baseSlug": "belling-the-cat",
+    "seoSlug": "neko-ni-suzu-wo-tsukeru",
+    "title": "猫に鈴をつける"
+  },
+  {
+    "id": "benjamin-bunny-ja",
+    "baseSlug": "benjamin-bunny",
+    "seoSlug": "benjamin-bunny",
+    "title": "ベンジャミン・バニーのお話"
+  },
+  {
+    "id": "bluebeard-ja",
+    "baseSlug": "bluebeard",
+    "seoSlug": "aohige",
+    "title": "青ひげ"
+  },
+  {
+    "id": "body-without-soul-ja",
+    "baseSlug": "body-without-soul",
+    "seoSlug": "body-without-soul",
+    "title": "魂を持たない体"
+  },
+  {
+    "id": "boitata-ja",
+    "baseSlug": "boitata",
+    "seoSlug": "boitata",
+    "title": "ボイタタ: 火の大蛇"
+  },
+  {
+    "id": "boto-cor-de-rosa-ja",
+    "baseSlug": "boto-cor-de-rosa",
+    "seoSlug": "boto-cor-de-rosa",
+    "title": "ボト・コルデローザ: ピンクの川イルカ"
+  },
+  {
+    "id": "brigid-and-the-eternal-flame-ja",
+    "baseSlug": "brigid-and-the-eternal-flame",
+    "seoSlug": "brigid-and-the-eternal-flame",
+    "title": "ブリジッドと永遠の炎"
+  },
+  {
+    "id": "buchettino-ja",
+    "baseSlug": "buchettino",
+    "seoSlug": "buchettino",
+    "title": "ブチェッティーノ"
+  },
+  {
+    "id": "bumba-meu-boi-ja",
+    "baseSlug": "bumba-meu-boi",
+    "seoSlug": "bumba-meu-boi",
+    "title": "ブンバ・メウ・ボイ: 生き返った牛"
+  },
+  {
+    "id": "bunbuku-chagama-ja",
+    "baseSlug": "bunbuku-chagama",
+    "seoSlug": "bunbuku-chagama",
+    "title": "幸運な茶釜"
+  },
+  {
+    "id": "caipora-ja",
+    "baseSlug": "caipora",
+    "seoSlug": "caipora",
+    "title": "カイポラ: 森の守護者"
+  },
+  {
+    "id": "campanas-lejanas-ja",
+    "baseSlug": "campanas-lejanas",
+    "seoSlug": "toi-kane",
+    "title": "遠い鐘"
+  },
+  {
+    "id": "captain-boldheart-ja",
+    "baseSlug": "captain-boldheart",
+    "seoSlug": "captain-boldheart",
+    "title": "ボールドハート船長"
+  },
+  {
+    "id": "captain-stormalong-ja",
+    "baseSlug": "captain-stormalong",
+    "seoSlug": "captain-stormalong",
+    "title": "ストームアロング船長: 巨人の船乗り"
+  },
+  {
+    "id": "cat-and-mouse-partners-ja",
+    "baseSlug": "cat-and-mouse-partners",
+    "seoSlug": "cat-and-mouse-partners",
+    "title": "猫とネズミ：甘いパートナーシップ"
+  },
+  {
+    "id": "cinderella-ja",
+    "baseSlug": "cinderella",
+    "seoSlug": "shinderera",
+    "title": "シンデレラ"
+  },
+  {
+    "id": "clarinete-al-anochecer-ja",
+    "baseSlug": "clarinete-al-anochecer",
+    "seoSlug": "tasogare-no-clarinet",
+    "title": "たそがれのクラリネット"
+  },
+  {
+    "id": "clever-else-ja",
+    "baseSlug": "clever-else",
+    "seoSlug": "clever-else",
+    "title": "賢いエルゼ"
+  },
+  {
+    "id": "cu-chulainn-the-hound-of-ulster-ja",
+    "baseSlug": "cu-chulainn-the-hound-of-ulster",
+    "seoSlug": "cu-chulainn-the-hound-of-ulster",
+    "title": "クー・フーリン: アルスターの番犬"
+  },
+  {
+    "id": "cuca-ja",
+    "baseSlug": "cuca",
+    "seoSlug": "cuca",
+    "title": "クカ: 誰も怖がらせられないワニ"
+  },
+  {
+    "id": "cuerdas-de-terciopelo-ja",
+    "baseSlug": "cuerdas-de-terciopelo",
+    "seoSlug": "birodo-no-gen",
+    "title": "ビロードの弦"
+  },
+  {
+    "id": "curupira-ja",
+    "baseSlug": "curupira",
+    "seoSlug": "curupira",
+    "title": "クルピラ: 森の守護者"
+  },
+  {
+    "id": "dame-crickets-story-ja",
+    "baseSlug": "dame-crickets-story",
+    "seoSlug": "dame-crickets-story",
+    "title": "コオロギおばさんのお話"
+  },
+  {
+    "id": "daniel-in-the-lions-den-ja",
+    "baseSlug": "daniel-in-the-lions-den",
+    "seoSlug": "daniel-in-the-lions-den",
+    "title": "ダニエルとライオンの穴"
+  },
+  {
+    "id": "david-and-goliath-ja",
+    "baseSlug": "david-and-goliath",
+    "seoSlug": "david-and-goliath",
+    "title": "ダビデとゴリアテ"
+  },
+  {
+    "id": "david-copperfield-ja",
+    "baseSlug": "david-copperfield",
+    "seoSlug": "david-copperfield",
+    "title": "デイビッド・コパーフィールド"
+  },
+  {
+    "id": "david-the-shepherd-boy-ja",
+    "baseSlug": "david-the-shepherd-boy",
+    "seoSlug": "david-the-shepherd-boy",
+    "title": "羊飼いの少年ダビデと彼のハープ"
+  },
+  {
+    "id": "don-quixote-cave-of-montesinos-ja",
+    "baseSlug": "don-quixote-cave-of-montesinos",
+    "seoSlug": "don-quixote-cave-of-montesinos",
+    "title": "ドン・キホーテとモンテシノスの洞窟"
+  },
+  {
+    "id": "don-quixote-clavileno-ja",
+    "baseSlug": "don-quixote-clavileno",
+    "seoSlug": "don-quixote-clavileno",
+    "title": "ドン・キホーテとクラビレーニョの飛行"
+  },
+  {
+    "id": "don-quixote-dulcinea-ja",
+    "baseSlug": "don-quixote-dulcinea",
+    "seoSlug": "don-quixote-dulcinea",
+    "title": "ドン・キホーテとプリンセス・ダルシネア"
+  },
+  {
+    "id": "don-quixote-enchanted-inn-ja",
+    "baseSlug": "don-quixote-enchanted-inn",
+    "seoSlug": "don-quixote-enchanted-inn",
+    "title": "ドン・キホーテと魔法の宿屋"
+  },
+  {
+    "id": "don-quixote-helmet-of-mambrino-ja",
+    "baseSlug": "don-quixote-helmet-of-mambrino",
+    "seoSlug": "don-quixote-helmet-of-mambrino",
+    "title": "ドン・キホーテとマムブリーノの兜"
+  },
+  {
+    "id": "don-quixote-magic-potion-ja",
+    "baseSlug": "don-quixote-magic-potion",
+    "seoSlug": "don-quixote-magic-potion",
+    "title": "ドン・キホーテと魔法の薬"
+  },
+  {
+    "id": "don-quixote-puppet-show-ja",
+    "baseSlug": "don-quixote-puppet-show",
+    "seoSlug": "don-quixote-puppet-show",
+    "title": "ドン・キホーテとマエストロ・ペドロの人形劇"
+  },
+  {
+    "id": "don-quixote-return-home-ja",
+    "baseSlug": "don-quixote-return-home",
+    "seoSlug": "don-quixote-return-home",
+    "title": "ドン・キホーテ、家に帰る"
+  },
+  {
+    "id": "don-quixote-rocinante-ja",
+    "baseSlug": "don-quixote-rocinante",
+    "seoSlug": "don-quixote-rocinante",
+    "title": "ドン・キホーテとロシナンテ"
+  },
+  {
+    "id": "don-quixote-sancho-panza-ja",
+    "baseSlug": "don-quixote-sancho-panza",
+    "seoSlug": "don-quixote-sancho-panza",
+    "title": "ドン・キホーテとサンチョ・パンサ"
+  },
+  {
+    "id": "don-quixote-sheep-army-ja",
+    "baseSlug": "don-quixote-sheep-army",
+    "seoSlug": "don-quixote-sheep-army",
+    "title": "ドン・キホーテと羊の大軍"
+  },
+  {
+    "id": "don-quixote-the-fulling-mills-ja",
+    "baseSlug": "don-quixote-the-fulling-mills",
+    "seoSlug": "don-quixote-the-fulling-mills",
+    "title": "ドン・キホーテと不思議な夜の音"
+  },
+  {
+    "id": "don-quixote-the-lions-ja",
+    "baseSlug": "don-quixote-the-lions",
+    "seoSlug": "don-quixote-the-lions",
+    "title": "ドン・キホーテとライオンたち"
+  },
+  {
+    "id": "don-quixote-windmills-ja",
+    "baseSlug": "don-quixote-windmills",
+    "seoSlug": "don-quixote-windmills",
+    "title": "ドン・キホーテと風車"
+  },
+  {
+    "id": "donkeyskin-ja",
+    "baseSlug": "donkeyskin",
+    "seoSlug": "donkeyskin",
+    "title": "ロバの皮"
+  },
+  {
+    "id": "echo-and-narcissus-story-greek-mythology-ja",
+    "baseSlug": "echo-and-narcissus-story-greek-mythology",
+    "seoSlug": "eko-to-narukissosu-no-monogatari",
+    "title": "エコーとナルキッソスの物語: 執着と失われた声の物語"
+  },
+  {
+    "id": "edith-and-the-bees-ja",
+    "baseSlug": "edith-and-the-bees",
+    "seoSlug": "edith-and-the-bees",
+    "title": "エディスとハチたち"
+  },
+  {
+    "id": "eeyore-loses-a-tail-ja",
+    "baseSlug": "eeyore-loses-a-tail",
+    "seoSlug": "eeyore-loses-a-tail",
+    "title": "イーヨーのしっぽをなくしてプーが見つける"
+  },
+  {
+    "id": "el-dorado-ja",
+    "baseSlug": "el-dorado",
+    "seoSlug": "el-dorado",
+    "title": "エル・ドラド: グアタビタの黄金の男"
+  },
+  {
+    "id": "el-kancil-y-los-cocodrilos-ja",
+    "baseSlug": "el-kancil-y-los-cocodrilos",
+    "seoSlug": "el-kancil-y-los-cocodrilos",
+    "title": "カンチル、ワニたちとボンクの橋"
+  },
+  {
+    "id": "elephant-child-ja",
+    "baseSlug": "elephant-child",
+    "seoSlug": "zou-no-kodomo",
+    "title": "象の子供"
+  },
+  {
+    "id": "elijah-and-the-chariot-of-fire-ja",
+    "baseSlug": "elijah-and-the-chariot-of-fire",
+    "seoSlug": "elijah-and-the-chariot-of-fire",
+    "title": "エリヤと炎の戦車"
+  },
+  {
+    "id": "emborg-and-the-animals-ja",
+    "baseSlug": "emborg-and-the-animals",
+    "seoSlug": "emborg-and-the-animals",
+    "title": "エンボーグと動物たち"
+  },
+  {
+    "id": "emily-of-new-moon-ja",
+    "baseSlug": "emily-of-new-moon",
+    "seoSlug": "emily-of-new-moon",
+    "title": "新月のエミリー"
+  },
+  {
+    "id": "eros-and-psyche-ja",
+    "baseSlug": "eros-and-psyche",
+    "seoSlug": "eros-and-psyche",
+    "title": "エロスとプシュケの物語：愛の伝説"
+  },
+  {
+    "id": "estrellas-de-cristal-ja",
+    "baseSlug": "estrellas-de-cristal",
+    "seoSlug": "suisho-no-hoshi",
+    "title": "水晶の星"
+  },
+  {
+    "id": "extracts-from-adams-diary-ja",
+    "baseSlug": "extracts-from-adams-diary",
+    "seoSlug": "extracts-from-adams-diary",
+    "title": "アダムの日記からの抜粋"
+  },
+  {
+    "id": "faithful-johannes-ja",
+    "baseSlug": "faithful-johannes",
+    "seoSlug": "faithful-johannes",
+    "title": "忠実なヨハネス"
+  },
+  {
+    "id": "fearless-giovanni-ja",
+    "baseSlug": "fearless-giovanni",
+    "seoSlug": "fearless-giovanni",
+    "title": "こわがらないジョバンニ"
+  },
+  {
+    "id": "finn-maccool-and-the-giants-causeway-ja",
+    "baseSlug": "finn-maccool-and-the-giants-causeway",
+    "seoSlug": "finn-maccool-and-the-giants-causeway",
+    "title": "フィン・マックールとジャイアント・コーズウェイ"
+  },
+  {
+    "id": "fisherman-genie-ja",
+    "baseSlug": "fisherman-genie",
+    "seoSlug": "fisherman-genie",
+    "title": "漁師と魔神"
+  },
+  {
+    "id": "fitchers-bird-ja",
+    "baseSlug": "fitchers-bird",
+    "seoSlug": "fitchers-bird",
+    "title": "フィッチャーの鳥"
+  },
+  {
+    "id": "five-children-and-it-ja",
+    "baseSlug": "five-children-and-it",
+    "seoSlug": "five-children-and",
+    "title": "五人の子供とそれ"
+  },
+  {
+    "id": "five-weeks-in-a-balloon-ja",
+    "baseSlug": "five-weeks-in-a-balloon",
+    "seoSlug": "five-weeks-in-a-balloon",
+    "title": "気球での五週間"
+  },
+  {
+    "id": "flauta-del-bosque-ja",
+    "baseSlug": "flauta-del-bosque",
+    "seoSlug": "mori-no-fue",
+    "title": "森の笛"
+  },
+  {
+    "id": "frau-trude-ja",
+    "baseSlug": "frau-trude",
+    "seoSlug": "frau-trude",
+    "title": "フラウ・トルーデ"
+  },
+  {
+    "id": "freya-and-the-brisingamen-ja",
+    "baseSlug": "freya-and-the-brisingamen",
+    "seoSlug": "freya-and-the-brisingamen",
+    "title": "フレイヤとブリーシンガメンの首飾り"
+  },
+  {
+    "id": "from-the-earth-to-the-moon-ja",
+    "baseSlug": "from-the-earth-to-the-moon",
+    "seoSlug": "from-the-earth-to-the-moon",
+    "title": "地球から月へ"
+  },
+  {
+    "id": "george-washington-cherry-tree-ja",
+    "baseSlug": "george-washington-cherry-tree",
+    "seoSlug": "george-washington-cherry-tree",
+    "title": "ジョージ・ワシントンと桜の木"
+  },
+  {
+    "id": "goldilocks-ja",
+    "baseSlug": "goldilocks",
+    "seoSlug": "goldilocks",
+    "title": "金髪の少女と三匹のくま"
+  },
+  {
+    "id": "great-expectations-ja",
+    "baseSlug": "great-expectations",
+    "seoSlug": "great-expectations",
+    "title": "大いなる期待"
+  },
+  {
+    "id": "griselda-ja",
+    "baseSlug": "griselda",
+    "seoSlug": "griselda",
+    "title": "グリセルダ"
+  },
+  {
+    "id": "gullivers-travels-lilliput-ja",
+    "baseSlug": "gullivers-travels-lilliput",
+    "seoSlug": "gullivers-travels-lilliput",
+    "title": "ガリバーの冒険: リリパットの大男"
+  },
+  {
+    "id": "hamlet-ja",
+    "baseSlug": "hamlet",
+    "seoSlug": "hamlet",
+    "title": "デンマークの王子ハムレット"
+  },
+  {
+    "id": "henzeru-to-gureteru-mori-no-bouken",
+    "baseSlug": "hansel-and-gretel",
+    "seoSlug": "henzeru-to-gureteru-mori-no-bouken",
+    "title": "ヘンゼルとグレーテル：帰り道の冒険"
+  },
+  {
+    "id": "hapi-and-the-gift-of-the-nile-ja",
+    "baseSlug": "hapi-and-the-gift-of-the-nile",
+    "seoSlug": "hapi-and-the-gift-of-the-nile",
+    "title": "ハピとナイルの贈り物"
+  },
+  {
+    "id": "happy-prince-ja",
+    "baseSlug": "happy-prince",
+    "seoSlug": "happy-prince",
+    "title": "しあわせな王子"
+  },
+  {
+    "id": "horatius-at-the-bridge-ja",
+    "baseSlug": "horatius-at-the-bridge",
+    "seoSlug": "horatius-at-the-bridge",
+    "title": "橋の上のホラティウス"
+  },
+  {
+    "id": "horus-and-the-battle-for-egypt-ja",
+    "baseSlug": "horus-and-the-battle-for-egypt",
+    "seoSlug": "horus-and-the-battle-for-egypt",
+    "title": "ホルスとエジプトの戦い"
+  },
+  {
+    "id": "how-odin-got-wisdom-ja",
+    "baseSlug": "how-odin-got-wisdom",
+    "seoSlug": "how-odin-got-wisdom",
+    "title": "オーディンの知恵の物語"
+  },
+  {
+    "id": "how-the-beans-came-up-ja",
+    "baseSlug": "how-the-beans-came-up",
+    "seoSlug": "how-the-beans-came-up",
+    "title": "豆が芽を出すまで"
+  },
+  {
+    "id": "how-the-buttercup-grew-yellow-ja",
+    "baseSlug": "how-the-buttercup-grew-yellow",
+    "seoSlug": "how-the-buttercup-grew-yellow",
+    "title": "バターカップが黄色になったわけ"
+  },
+  {
+    "id": "how-the-camel-got-his-hump-ja",
+    "baseSlug": "how-the-camel-got-his-hump",
+    "seoSlug": "how-the-camel-got-his-hump",
+    "title": "ラクダがコブをもらったわけ"
+  },
+  {
+    "id": "how-the-fairies-borrowed-the-moon-ja",
+    "baseSlug": "how-the-fairies-borrowed-the-moon",
+    "seoSlug": "how-the-fairies-borrowed-the-moon",
+    "title": "妖精たちが月を借りたお話"
+  },
+  {
+    "id": "how-the-leopard-got-his-spots-ja",
+    "baseSlug": "how-the-leopard-got-his-spots",
+    "seoSlug": "how-the-leopard-got-his-spots",
+    "title": "ヒョウがどうして斑点を持つようになったか"
+  },
+  {
+    "id": "how-the-rhinoceros-got-his-skin-ja",
+    "baseSlug": "how-the-rhinoceros-got-his-skin",
+    "seoSlug": "how-the-rhinoceros-got-his-skin",
+    "title": "サイの皮がしわしわになったわけ"
+  },
+  {
+    "id": "how-the-whale-got-his-throat-ja",
+    "baseSlug": "how-the-whale-got-his-throat",
+    "seoSlug": "how-the-whale-got-his-throat",
+    "title": "クジラがのどを手に入れたお話"
+  },
+  {
+    "id": "how-west-wind-helped-dandelion-ja",
+    "baseSlug": "how-west-wind-helped-dandelion",
+    "seoSlug": "how-west-wind-helped-dandelion",
+    "title": "西風とたんぽぽの物語"
+  },
+  {
+    "id": "icarus-the-boy-who-touched-the-sun-ja",
+    "baseSlug": "icarus-the-boy-who-touched-the-sun",
+    "seoSlug": "ikarosu-taiyo-ni-fureta-shonen",
+    "title": "イカロス：太陽に触れた少年"
+  },
+  {
+    "id": "ice-out-now-ja",
+    "baseSlug": "ice-out-now",
+    "seoSlug": "ice-out-now",
+    "title": "今こそ氷を溶かそう"
+  },
+  {
+    "id": "in-search-of-the-castaways-ja",
+    "baseSlug": "in-search-of-the-castaways",
+    "seoSlug": "in-search-of-the-castaways",
+    "title": "キャスタウェイを探して"
+  },
+  {
+    "id": "iron-hans-ja",
+    "baseSlug": "iron-hans",
+    "seoSlug": "iron-hans",
+    "title": "鉄のハンス"
+  },
+  {
+    "id": "isis-and-osiris-ja",
+    "baseSlug": "isis-and-osiris",
+    "seoSlug": "isis-and-osiris",
+    "title": "イシスとオシリス"
+  },
+  {
+    "id": "issun-boshi-ja",
+    "baseSlug": "issun-boshi",
+    "seoSlug": "issun-boshi",
+    "title": "一寸法師"
+  },
+  {
+    "id": "jack-and-the-beanstalk-ja",
+    "baseSlug": "jack-and-the-beanstalk",
+    "seoSlug": "jack-and-the-beanstalk",
+    "title": "ジャックと豆の木"
+  },
+  {
+    "id": "jack-pumpkinhead-and-the-sawhorse-ja",
+    "baseSlug": "jack-pumpkinhead-and-the-sawhorse",
+    "seoSlug": "jack-pumpkinhead-and-the-sawhorse",
+    "title": "ジャック・パンプキンヘッドとソーホース"
+  },
+  {
+    "id": "jacob-and-esau-ja",
+    "baseSlug": "jacob-and-esau",
+    "seoSlug": "jacob-and-esau",
+    "title": "ヤコブとエサウ: 双子の兄弟"
+  },
+  {
+    "id": "jacobs-ladder-ja",
+    "baseSlug": "jacobs-ladder",
+    "seoSlug": "jacobs-ladder",
+    "title": "ヤコブのはしご：天国への夢"
+  },
+  {
+    "id": "jason-argonauts-golden-fleece-ja",
+    "baseSlug": "jason-argonauts-golden-fleece",
+    "seoSlug": "iason-to-arugonautai-kin-youmou-sagashite",
+    "title": "ジェイソンとアルゴナウタイ: 黄金の羊毛の冒険"
+  },
+  {
+    "id": "jemima-puddle-duck-ja",
+    "baseSlug": "jemima-puddle-duck",
+    "seoSlug": "jemima-puddle-duck",
+    "title": "ジェマイマ・パドルダックのお話"
+  },
+  {
+    "id": "jesus-and-the-children-ja",
+    "baseSlug": "jesus-and-the-children",
+    "seoSlug": "jesus-and-the-children",
+    "title": "イエスと子どもたち"
+  },
+  {
+    "id": "jesus-calms-the-storm-ja",
+    "baseSlug": "jesus-calms-the-storm",
+    "seoSlug": "jesus-calms-the-storm",
+    "title": "イエスが嵐を静める"
+  },
+  {
+    "id": "jesus-heals-the-blind-man-ja",
+    "baseSlug": "jesus-heals-the-blind-man",
+    "seoSlug": "jesus-heals-the-blind-man",
+    "title": "イエスが盲人を癒す"
+  },
+  {
+    "id": "john-henry-ja",
+    "baseSlug": "john-henry",
+    "seoSlug": "john-henry",
+    "title": "ジョン・ヘンリー、鋼を打つ男"
+  },
+  {
+    "id": "johnny-appleseed-ja",
+    "baseSlug": "johnny-appleseed",
+    "seoSlug": "johnny-appleseed",
+    "title": "ジョニー・アップルシード"
+  },
+  {
+    "id": "jonah-and-the-whale-ja",
+    "baseSlug": "jonah-and-the-whale",
+    "seoSlug": "jonah-and-the-whale",
+    "title": "ヨナとクジラ"
+  },
+  {
+    "id": "josephs-coat-of-many-colors-ja",
+    "baseSlug": "josephs-coat-of-many-colors",
+    "seoSlug": "josephs-coat-of-many-colors",
+    "title": "ヨセフの美しい色のコート"
+  },
+  {
+    "id": "journey-to-the-center-of-the-earth-ja",
+    "baseSlug": "journey-to-the-center-of-the-earth",
+    "seoSlug": "journey-to-the-center-of-the-earth",
+    "title": "地球の中心への旅"
+  },
+  {
+    "id": "juan-sin-miedo-ja",
+    "baseSlug": "juan-sin-miedo",
+    "seoSlug": "kowagaru-koto-o-oboeru-tame-ni-tabi-ni-deta-otoko",
+    "title": "怖いもの知らずのジョアン"
+  },
+  {
+    "id": "jupiter-and-the-monkey-ja",
+    "baseSlug": "jupiter-and-the-monkey",
+    "seoSlug": "jupiter-and-the-monkey",
+    "title": "ジュピターとサル"
+  },
+  {
+    "id": "kachi-kachi-yama-ja",
+    "baseSlug": "kachi-kachi-yama",
+    "seoSlug": "kachi-kachi-yama",
+    "title": "カチカチ山"
+  },
+  {
+    "id": "kaguya-hime-ja",
+    "baseSlug": "kaguya-hime",
+    "seoSlug": "kaguya-hime",
+    "title": "かぐや姫"
+  },
+  {
+    "id": "kasa-jizo-ja",
+    "baseSlug": "kasa-jizo",
+    "seoSlug": "kasa-jizo",
+    "title": "わらぼうし地蔵"
+  },
+  {
+    "id": "keloglan-ja",
+    "baseSlug": "keloglan",
+    "seoSlug": "keloglan",
+    "title": "ケロランと金の魚"
+  },
+  {
+    "id": "king-arthur-sword-in-the-stone-ja",
+    "baseSlug": "king-arthur-sword-in-the-stone",
+    "seoSlug": "king-arthur-sword-in-the-stone",
+    "title": "アーサー王物語: 王になる少年"
+  },
+  {
+    "id": "king-lear-and-his-three-daughters-ja",
+    "baseSlug": "king-lear-and-his-three-daughters",
+    "seoSlug": "ria-ou-to-sannin-no-musume",
+    "title": "リア王と三人の娘たち"
+  },
+  {
+    "id": "king-midas-golden-touch-ja",
+    "baseSlug": "king-midas-golden-touch",
+    "seoSlug": "king-midas-golden-touch",
+    "title": "王様ミダスの物語：黄金の呪い"
+  },
+  {
+    "id": "king-thrushbeard-ja",
+    "baseSlug": "king-thrushbeard",
+    "seoSlug": "king-thrushbeard",
+    "title": "ツグミヒゲ王"
+  },
+  {
+    "id": "kintaro-ja",
+    "baseSlug": "kintaro",
+    "seoSlug": "kintaro",
+    "title": "金太郎"
+  },
+  {
+    "id": "kobutori-jiisan-ja",
+    "baseSlug": "kobutori-jiisan",
+    "seoSlug": "kobutori-jiisan",
+    "title": "こぶをなくしたおじいさん"
+  },
+  {
+    "id": "la-caja-de-musica-ja",
+    "baseSlug": "la-caja-de-musica",
+    "seoSlug": "orugoru",
+    "title": "オルゴール"
+  },
+  {
+    "id": "lazarillo-de-tormes-ja",
+    "baseSlug": "lazarillo-de-tormes",
+    "seoSlug": "lazarillo-de-tormes",
+    "title": "トルメスのラサリーヨの冒険"
+  },
+  {
+    "id": "legend-of-guarana-ja",
+    "baseSlug": "legend-of-guarana",
+    "seoSlug": "legend-of-guarana",
+    "title": "ガラナの伝説"
+  },
+  {
+    "id": "legend-of-sleepy-hollow-ja",
+    "baseSlug": "legend-of-sleepy-hollow",
+    "seoSlug": "legend-of-sleepy-hollow",
+    "title": "スリーピー・ホロウの伝説"
+  },
+  {
+    "id": "little-dorothy-and-toto-ja",
+    "baseSlug": "little-dorothy-and-toto",
+    "seoSlug": "little-dorothy-and-toto",
+    "title": "小さなドロシーとトト"
+  },
+  {
+    "id": "little-gustava-and-her-animals-ja",
+    "baseSlug": "little-gustava-and-her-animals",
+    "seoSlug": "little-gustava-and-her-animals",
+    "title": "小さなグスターバと彼女の動物たち"
+  },
+  {
+    "id": "little-red-riding-hood-ja",
+    "baseSlug": "little-red-riding-hood",
+    "seoSlug": "little-red-riding-hood",
+    "title": "赤ずきん"
+  },
+  {
+    "id": "loki-and-the-dwarves-treasures-ja",
+    "baseSlug": "loki-and-the-dwarves-treasures",
+    "seoSlug": "loki-and-the-dwarves-treasures",
+    "title": "ロキとドワーフの宝物"
+  },
+  {
+    "id": "mabel-on-midsummer-day-ja",
+    "baseSlug": "mabel-on-midsummer-day",
+    "seoSlug": "mabel-on-midsummer-day",
+    "title": "真夏の日のメイベル"
+  },
+  {
+    "id": "macbeth-ja",
+    "baseSlug": "macbeth",
+    "seoSlug": "macbeth",
+    "title": "勇敢な騎士マクベス"
+  },
+  {
+    "id": "magic-for-marigold-ja",
+    "baseSlug": "magic-for-marigold",
+    "seoSlug": "magic-for-marigold",
+    "title": "マリーゴールドの魔法"
+  },
+  {
+    "id": "magic-horse-ja",
+    "baseSlug": "magic-horse",
+    "seoSlug": "magic-horse",
+    "title": "魔法の馬"
+  },
+  {
+    "id": "malin-kundang-y-el-bate-del-karma-ja",
+    "baseSlug": "malin-kundang-y-el-bate-del-karma",
+    "seoSlug": "malin-kundang-y-el-bate-del-karma",
+    "title": "マリン・クンダンとカルマのバット"
+  },
+  {
+    "id": "manco-capac-and-mama-ocllo-ja",
+    "baseSlug": "manco-capac-and-mama-ocllo",
+    "seoSlug": "manco-capac-and-mama-ocllo",
+    "title": "マンコ・カパックとママ・オクロ"
+  },
+  {
+    "id": "mar-en-calma-ja",
+    "baseSlug": "mar-en-calma",
+    "seoSlug": "shizukana-umi",
+    "title": "静かな海"
+  },
+  {
+    "id": "master-of-the-world-ja",
+    "baseSlug": "master-of-the-world",
+    "seoSlug": "master-of-the-world",
+    "title": "世界の支配者"
+  },
+  {
+    "id": "master-pfriem-ja",
+    "baseSlug": "master-pfriem",
+    "seoSlug": "shokuninpurimu",
+    "title": "プフリーム師匠"
+  },
+  {
+    "id": "maya-labyrinth-of-time-mirrors-ja",
+    "baseSlug": "maya-labyrinth-of-time-mirrors",
+    "seoSlug": "maya-labyrinth-of-time-mirrors",
+    "title": "マヤと時間の鏡の迷宮"
+  },
+  {
+    "id": "mercury-and-the-woodman-ja",
+    "baseSlug": "mercury-and-the-woodman",
+    "seoSlug": "suiseki-to-kikori",
+    "title": "マーキュリーと木こり"
+  },
+  {
+    "id": "michael-strogoff-ja",
+    "baseSlug": "michael-strogoff",
+    "seoSlug": "michael-strogoff",
+    "title": "皇帝の使者ミハイル・ストロゴフ"
+  },
+  {
+    "id": "momotaro-ja",
+    "baseSlug": "momotaro",
+    "seoSlug": "momotaro",
+    "title": "ももたろう"
+  },
+  {
+    "id": "moses-and-the-burning-bush-ja",
+    "baseSlug": "moses-and-the-burning-bush",
+    "seoSlug": "moses-and-the-burning-bush",
+    "title": "モーセと燃える茂み"
+  },
+  {
+    "id": "moses-and-the-red-sea-ja",
+    "baseSlug": "moses-and-the-red-sea",
+    "seoSlug": "moses-and-the-red-sea",
+    "title": "モーセと紅海"
+  },
+  {
+    "id": "mother-hulda-ja",
+    "baseSlug": "mother-hulda",
+    "seoSlug": "mother-hulda",
+    "title": "フルダおばあさん"
+  },
+  {
+    "id": "mowglis-brothers-ja",
+    "baseSlug": "mowglis-brothers",
+    "seoSlug": "mowglis-brothers",
+    "title": "モーグリの兄弟たち"
+  },
+  {
+    "id": "mr-bears-farewell-party-ja",
+    "baseSlug": "mr-bears-farewell-party",
+    "seoSlug": "mr-bears-farewell-party",
+    "title": "くまさんのお別れパーティー"
+  },
+  {
+    "id": "mr-fox-cuts-the-cottontails-ja",
+    "baseSlug": "mr-fox-cuts-the-cottontails",
+    "seoSlug": "mr-fox-cuts-the-cottontails",
+    "title": "キツネさんとコットンテールたち"
+  },
+  {
+    "id": "mr-jeremy-fisher-ja",
+    "baseSlug": "mr-jeremy-fisher",
+    "seoSlug": "mr-jeremy-fisher",
+    "title": "ジェレミー・フィッシャーさんのお話"
+  },
+  {
+    "id": "mrs-tiggy-winkle-ja",
+    "baseSlug": "mrs-tiggy-winkle",
+    "seoSlug": "mrs-tiggy-winkle",
+    "title": "ティギー・ウィンクルさんのお話"
+  },
+  {
+    "id": "mulan-ja",
+    "baseSlug": "mulan",
+    "seoSlug": "mulan",
+    "title": "ムーラン"
+  },
+  {
+    "id": "negrinho-do-pastoreio-ja",
+    "baseSlug": "negrinho-do-pastoreio",
+    "seoSlug": "negrinho-do-pastoreio",
+    "title": "失くし物を見つける少年ネグリーニョ"
+  },
+  {
+    "id": "nero-at-the-bakery-ja",
+    "baseSlug": "nero-at-the-bakery",
+    "seoSlug": "nero-at-the-bakery",
+    "title": "パン屋さんのネロ"
+  },
+  {
+    "id": "noahs-ark-ja",
+    "baseSlug": "noahs-ark",
+    "seoSlug": "noahs-ark",
+    "title": "ノアの箱舟"
+  },
+  {
+    "id": "noche-de-guitarra-ja",
+    "baseSlug": "noche-de-guitarra",
+    "seoSlug": "guitar-no-yoru",
+    "title": "ギターの夜"
+  },
+  {
+    "id": "odin-and-the-ravens-ja",
+    "baseSlug": "odin-and-the-ravens",
+    "seoSlug": "odin-and-the-ravens",
+    "title": "オーディンと二羽のカラス"
+  },
+  {
+    "id": "odysseus-and-the-bag-of-winds-ja",
+    "baseSlug": "odysseus-and-the-bag-of-winds",
+    "seoSlug": "odysseus-and-the-bag-of-winds",
+    "title": "オデュッセウスと風の袋"
+  },
+  {
+    "id": "odysseus-and-the-sirens-ja",
+    "baseSlug": "odysseus-and-the-sirens",
+    "seoSlug": "odysseus-and-the-sirens",
+    "title": "オデュッセウスとセイレーン"
+  },
+  {
+    "id": "odysseus-returns-to-ithaca-ja",
+    "baseSlug": "odysseus-returns-to-ithaca",
+    "seoSlug": "odysseus-returns-to-ithaca",
+    "title": "オデュッセウス、イタカへ帰る"
+  },
+  {
+    "id": "oisin-and-the-land-of-youth-ja",
+    "baseSlug": "oisin-and-the-land-of-youth",
+    "seoSlug": "oisin-and-the-land-of-youth",
+    "title": "オイシンと若さの国"
+  },
+  {
+    "id": "old-sultan-ja",
+    "baseSlug": "old-sultan",
+    "seoSlug": "old-sultan",
+    "title": "老いたスルタン"
+  },
+  {
+    "id": "oliver-twist-ja",
+    "baseSlug": "oliver-twist",
+    "seoSlug": "oliver-twist",
+    "title": "オリバー・ツイスト"
+  },
+  {
+    "id": "omusubi-kororin-ja",
+    "baseSlug": "omusubi-kororin",
+    "seoSlug": "omusubi-kororin",
+    "title": "ころころおむすび"
+  },
+  {
+    "id": "orpheus-and-eurydice-ja",
+    "baseSlug": "orpheus-and-eurydice",
+    "seoSlug": "orufueusu-to-euryudike",
+    "title": "オルフェウスとエウリュディケの物語：死を超えた愛"
+  },
+  {
+    "id": "othello-ja",
+    "baseSlug": "othello",
+    "seoSlug": "othello",
+    "title": "勇敢な将軍オセロ"
+  },
+  {
+    "id": "our-ladys-child-ja",
+    "baseSlug": "our-ladys-child",
+    "seoSlug": "our-ladys-child",
+    "title": "聖母の子"
+  },
+  {
+    "id": "ozma-and-the-little-wizard-ja",
+    "baseSlug": "ozma-and-the-little-wizard",
+    "seoSlug": "ozma-and-the-little-wizard",
+    "title": "オズマと小さな魔法使い"
+  },
+  {
+    "id": "paul-bunyan-ja",
+    "baseSlug": "paul-bunyan",
+    "seoSlug": "paul-bunyan",
+    "title": "ポール・バニヤンと青いオックスのベイブ"
+  },
+  {
+    "id": "pegasus-poulsson-ja",
+    "baseSlug": "pegasus-poulsson",
+    "seoSlug": "pegasus-poulsson",
+    "title": "ペガサス、翼を持つ馬"
+  },
+  {
+    "id": "peter-pan-ja",
+    "baseSlug": "peter-pan",
+    "seoSlug": "peter-pan",
+    "title": "ピーター・パン"
+  },
+  {
+    "id": "phaethon-and-the-sun-chariot-ja",
+    "baseSlug": "phaethon-and-the-sun-chariot",
+    "seoSlug": "phaethon-and-the-sun-chariot",
+    "title": "ファエトンと太陽の戦車"
+  },
+  {
+    "id": "piano-de-medianoche-ja",
+    "baseSlug": "piano-de-medianoche",
+    "seoSlug": "mayonaka-no-piano",
+    "title": "真夜中のピアノ"
+  },
+  {
+    "id": "piglet-meets-a-heffalump-ja",
+    "baseSlug": "piglet-meets-a-heffalump",
+    "seoSlug": "piglet-meets-a-heffalump",
+    "title": "コブタくんとエフェラント"
+  },
+  {
+    "id": "pinocchio-and-the-shark-who-boxed-ja",
+    "baseSlug": "pinocchio-and-the-shark-who-boxed",
+    "seoSlug": "pinocchio-and-tralalero-tralala-the-boxing-shark",
+    "title": "ピノキオとボクシングするサメ"
+  },
+  {
+    "id": "pinocchio-becomes-real-ja",
+    "baseSlug": "pinocchio-becomes-real",
+    "seoSlug": "pinocchio-becomes-real",
+    "title": "ピノキオが本当の男の子になる"
+  },
+  {
+    "id": "pinocchio-blue-fairy-ja",
+    "baseSlug": "pinocchio-blue-fairy",
+    "seoSlug": "pinocchio-blue-fairy",
+    "title": "青い妖精"
+  },
+  {
+    "id": "pinocchio-donkey-transformation-ja",
+    "baseSlug": "pinocchio-donkey-transformation",
+    "seoSlug": "pinocchio-donkey-transformation",
+    "title": "ロバへの変身"
+  },
+  {
+    "id": "pinocchio-fox-and-cat-ja",
+    "baseSlug": "pinocchio-fox-and-cat",
+    "seoSlug": "pinocchio-fox-and-cat",
+    "title": "キツネとネコ"
+  },
+  {
+    "id": "pinocchio-gepetto-workshop-ja",
+    "baseSlug": "pinocchio-gepetto-workshop",
+    "seoSlug": "pinocchio-gepetto-workshop",
+    "title": "ゼペットの工房"
+  },
+  {
+    "id": "pinocchio-growing-nose-ja",
+    "baseSlug": "pinocchio-growing-nose",
+    "seoSlug": "pinocchio-growing-nose",
+    "title": "のびるはな"
+  },
+  {
+    "id": "pinocchio-inside-the-whale-ja",
+    "baseSlug": "pinocchio-inside-the-whale",
+    "seoSlug": "pinocchio-inside-the-whale",
+    "title": "クジラのおなかの中で"
+  },
+  {
+    "id": "pinocchio-land-of-toys-ja",
+    "baseSlug": "pinocchio-land-of-toys",
+    "seoSlug": "pinocchio-land-of-toys",
+    "title": "おもちゃの国"
+  },
+  {
+    "id": "pinocchio-school-days-ja",
+    "baseSlug": "pinocchio-school-days",
+    "seoSlug": "pinocchio-school-days",
+    "title": "学校の日々"
+  },
+  {
+    "id": "pinocchio-talking-cricket-ja",
+    "baseSlug": "pinocchio-talking-cricket",
+    "seoSlug": "pinocchio-talking-cricket",
+    "title": "おしゃべりコオロギ"
+  },
+  {
+    "id": "pocahontas-ja",
+    "baseSlug": "pocahontas",
+    "seoSlug": "pocahontas",
+    "title": "ポカホンタス：二つの世界の架け橋"
+  },
+  {
+    "id": "prometheus-en",
+    "baseSlug": "prometheus",
+    "seoSlug": "prometheus",
+    "title": "プロメテウスの物語：人類のために火を盗んだタイタン"
+  },
+  {
+    "id": "pucks-mischief-in-the-magic-forest-ja",
+    "baseSlug": "pucks-mischief-in-the-magic-forest",
+    "seoSlug": "pucks-mischief-in-the-magic-forest",
+    "title": "魔法の森でのパックのいたずら"
+  },
+  {
+    "id": "puss-in-boots-ja",
+    "baseSlug": "puss-in-boots",
+    "seoSlug": "puss-in-boots",
+    "title": "長靴をはいた猫"
+  },
+  {
+    "id": "queen-esther-saves-her-people-ja",
+    "baseSlug": "queen-esther-saves-her-people",
+    "seoSlug": "queen-esther-saves-her-people",
+    "title": "エステル女王が人々を救う"
+  },
+  {
+    "id": "quetzalcoatl-and-the-maize-ja",
+    "baseSlug": "quetzalcoatl-and-the-maize",
+    "seoSlug": "quetzalcoatl-and-the-maize",
+    "title": "ケツァルコアトルとトウモロコシ"
+  },
+  {
+    "id": "ra-and-the-sun-boat-ja",
+    "baseSlug": "ra-and-the-sun-boat",
+    "seoSlug": "ra-and-the-sun-boat",
+    "title": "ラーと太陽の船"
+  },
+  {
+    "id": "ragnarok-ja",
+    "baseSlug": "ragnarok",
+    "seoSlug": "ragnarok",
+    "title": "ラグナロク: 神々の終焉"
+  },
+  {
+    "id": "rapunzel-ja",
+    "baseSlug": "rapunzel",
+    "seoSlug": "rapuntseru",
+    "title": "ラプンツェル"
+  },
+  {
+    "id": "rikki-tikki-tavi-ja",
+    "baseSlug": "rikki-tikki-tavi",
+    "seoSlug": "rikki-tikki-tavi",
+    "title": "リッキー・ティッキー・タビー"
+  },
+  {
+    "id": "rip-van-winkle-ja",
+    "baseSlug": "rip-van-winkle",
+    "seoSlug": "rip-van-winkle",
+    "title": "リップ・ヴァン・ウィンクル"
+  },
+  {
+    "id": "riquet-with-the-tuft-ja",
+    "baseSlug": "riquet-with-the-tuft",
+    "seoSlug": "riquet-with-the-tuft",
+    "title": "房毛のリケ"
+  },
+  {
+    "id": "robin-hood-hero-of-sherwood-forest-ja",
+    "baseSlug": "robin-hood-hero-of-sherwood-forest",
+    "seoSlug": "robin-hood-hero-of-sherwood-forest",
+    "title": "シャーウッドの森の英雄ロビン・フッド"
+  },
+  {
+    "id": "robur-the-conqueror-ja",
+    "baseSlug": "robur-the-conqueror",
+    "seoSlug": "robur-the-conqueror",
+    "title": "征服者ロブル"
+  },
+  {
+    "id": "romeo-and-juliet-ja",
+    "baseSlug": "romeo-and-juliet",
+    "seoSlug": "romio-to-jurietto",
+    "title": "ロミオとジュリエット"
+  },
+  {
+    "id": "romulus-and-remus-ja",
+    "baseSlug": "romulus-and-remus",
+    "seoSlug": "romulus-and-remus",
+    "title": "ロムルスとレムス"
+  },
+  {
+    "id": "rumpelstiltskin-ja",
+    "baseSlug": "rumpelstiltskin",
+    "seoSlug": "rumuperushutirutsukhin",
+    "title": "ルンペルシュティルツヒン：不思議な小人の物語"
+  },
+  {
+    "id": "saci-perere-ja",
+    "baseSlug": "saci-perere",
+    "seoSlug": "saci-perere",
+    "title": "片足のいたずら者サシー"
+  },
+  {
+    "id": "samsons-secret-strength-ja",
+    "baseSlug": "samsons-secret-strength",
+    "seoSlug": "samsons-secret-strength",
+    "title": "サムソンの秘密の力"
+  },
+  {
+    "id": "sannen-netaro-ja",
+    "baseSlug": "sannen-netaro",
+    "seoSlug": "sannen-netaro",
+    "title": "三年間眠った少年、ねたろう"
+  },
+  {
+    "id": "saru-kani-gassen-ja",
+    "baseSlug": "saru-kani-gassen",
+    "seoSlug": "saru-kani-gassen",
+    "title": "さるとかにのたたかい"
+  },
+  {
+    "id": "scheherazade-ja",
+    "baseSlug": "scheherazade",
+    "seoSlug": "scheherazade",
+    "title": "シェヘラザードと千夜一夜物語"
+  },
+  {
+    "id": "sekhmet-and-the-red-lake-ja",
+    "baseSlug": "sekhmet-and-the-red-lake",
+    "seoSlug": "sekhmet-and-the-red-lake",
+    "title": "セクメトと赤い湖"
+  },
+  {
+    "id": "sigurd-the-dragon-slayer-ja",
+    "baseSlug": "sigurd-the-dragon-slayer",
+    "seoSlug": "sigurd-the-dragon-slayer",
+    "title": "シグルドとドラゴンのファフニール"
+  },
+  {
+    "id": "silver-blaze-ja",
+    "baseSlug": "silver-blaze",
+    "seoSlug": "silver-blaze",
+    "title": "シルバー・ブレイズ"
+  },
+  {
+    "id": "sinbad-the-sailor-ja",
+    "baseSlug": "sinbad-the-sailor",
+    "seoSlug": "sinbad-the-sailor",
+    "title": "船乗りシンドバッド：七つの海の伝説"
+  },
+  {
+    "id": "sisyphus-ja",
+    "baseSlug": "sisyphus",
+    "seoSlug": "shishuposu",
+    "title": "シーシュポスの物語: 神々を欺いた男"
+  },
+  {
+    "id": "sleeping-beauty-ja",
+    "baseSlug": "sleeping-beauty",
+    "seoSlug": "sleeping-beauty",
+    "title": "眠れる森の美女"
+  },
+  {
+    "id": "sleeping-beauty-little-briar-rose-ja",
+    "baseSlug": "sleeping-beauty-little-briar-rose",
+    "seoSlug": "sleeping-beauty-little-briar-rose",
+    "title": "眠れる森の美女"
+  },
+  {
+    "id": "snow-white-ja",
+    "baseSlug": "snow-white",
+    "seoSlug": "shirayukihime",
+    "title": "白雪姫"
+  },
+  {
+    "id": "spring-and-her-helpers-ja",
+    "baseSlug": "spring-and-her-helpers",
+    "seoSlug": "spring-and-her-helpers",
+    "title": "春とそのお手伝いさんたち"
+  },
+  {
+    "id": "squirrel-nutkin-ja",
+    "baseSlug": "squirrel-nutkin",
+    "seoSlug": "squirrel-nutkin",
+    "title": "リスのナットキンのお話"
+  },
+  {
+    "id": "straw-coal-and-bean-ja",
+    "baseSlug": "straw-coal-and-bean",
+    "seoSlug": "straw-coal-and-bean",
+    "title": "わら、炭、そして豆"
+  },
+  {
+    "id": "tanabata-ja",
+    "baseSlug": "tanabata",
+    "seoSlug": "tanabata",
+    "title": "たなばた（星のおまつり）"
+  },
+  {
+    "id": "the-acorn-and-the-pumpkin-ja",
+    "baseSlug": "the-acorn-and-the-pumpkin",
+    "seoSlug": "the-acorn-and-the-pumpkin",
+    "title": "どんぐりとカボチャ"
+  },
+  {
+    "id": "the-adventure-of-the-blue-carbuncle-ja",
+    "baseSlug": "the-adventure-of-the-blue-carbuncle",
+    "seoSlug": "the-adventure-of-the-blue-carbuncle",
+    "title": "青いカーバンクルの冒険"
+  },
+  {
+    "id": "the-adventure-of-the-dancing-men-ja",
+    "baseSlug": "the-adventure-of-the-dancing-men",
+    "seoSlug": "the-adventure-of-the-dancing-men",
+    "title": "踊る人形の冒険"
+  },
+  {
+    "id": "the-adventure-of-the-empty-house-ja",
+    "baseSlug": "the-adventure-of-the-empty-house",
+    "seoSlug": "the-adventure-of-the-empty-house",
+    "title": "空き家の冒険"
+  },
+  {
+    "id": "the-adventure-of-the-speckled-band-ja",
+    "baseSlug": "the-adventure-of-the-speckled-band",
+    "seoSlug": "the-adventure-of-the-speckled-band",
+    "title": "まだらのひもの冒険"
+  },
+  {
+    "id": "the-adventures-of-huckleberry-finn-ja",
+    "baseSlug": "the-adventures-of-huckleberry-finn",
+    "seoSlug": "the-adventures-of-huckleberry-finn",
+    "title": "ハックルベリー・フィンの冒険"
+  },
+  {
+    "id": "the-adventures-of-maya-the-bee-ja",
+    "baseSlug": "the-adventures-of-maya-the-bee",
+    "seoSlug": "mitsubachi-maya-no-bouken",
+    "title": "ミツバチのマーヤの冒険: 勇敢な小さな蜂の旅"
+  },
+  {
+    "id": "the-adventures-of-tom-sawyer-ja",
+    "baseSlug": "the-adventures-of-tom-sawyer",
+    "seoSlug": "the-adventures-of-tom-sawyer",
+    "title": "トム・ソーヤーの冒険"
+  },
+  {
+    "id": "the-almond-tree-ja",
+    "baseSlug": "the-almond-tree",
+    "seoSlug": "the-almond-tree",
+    "title": "アーモンドの木"
+  },
+  {
+    "id": "the-animals-and-the-plague-ja",
+    "baseSlug": "the-animals-and-the-plague",
+    "seoSlug": "the-animals-and-the-plague",
+    "title": "動物たちと疫病"
+  },
+  {
+    "id": "the-animals-sick-of-the-plague-ja",
+    "baseSlug": "the-animals-sick-of-the-plague",
+    "seoSlug": "the-animals-sick-of-the-plague",
+    "title": "動物たちと恐ろしい疫病"
+  },
+  {
+    "id": "the-ant-and-the-dove-ja",
+    "baseSlug": "the-ant-and-the-dove",
+    "seoSlug": "ari-to-hato",
+    "title": "アリとハト"
+  },
+  {
+    "id": "the-ant-and-the-grasshopper-ja",
+    "baseSlug": "the-ant-and-the-grasshopper",
+    "seoSlug": "the-ant-and-the-grasshopper",
+    "title": "アリとバッタ"
+  },
+  {
+    "id": "the-ants-and-the-grasshopper-ja",
+    "baseSlug": "the-ants-and-the-grasshopper",
+    "seoSlug": "ari-to-batta",
+    "title": "アリとキリギリス"
+  },
+  {
+    "id": "the-ass-and-his-driver-ja",
+    "baseSlug": "the-ass-and-his-driver",
+    "seoSlug": "the-ass-and-his-driver",
+    "title": "ロバとその御者"
+  },
+  {
+    "id": "the-ass-and-his-shadow-ja",
+    "baseSlug": "the-ass-and-his-shadow",
+    "seoSlug": "the-ass-and-his-shadow",
+    "title": "ロバと彼の影"
+  },
+  {
+    "id": "the-ass-and-the-grasshoppers-ja",
+    "baseSlug": "the-ass-and-the-grasshoppers",
+    "seoSlug": "roba-to-battatachi",
+    "title": "ロバとバッタたち"
+  },
+  {
+    "id": "the-ass-and-the-lap-dog-ja",
+    "baseSlug": "the-ass-and-the-lap-dog",
+    "seoSlug": "roba-to-lapdog",
+    "title": "ロバと小犬"
+  },
+  {
+    "id": "the-ass-and-the-load-of-salt-ja",
+    "baseSlug": "the-ass-and-the-load-of-salt",
+    "seoSlug": "the-ass-and-the-load-of-salt",
+    "title": "ロバと塩の荷物"
+  },
+  {
+    "id": "the-ass-carrying-the-image-ja",
+    "baseSlug": "the-ass-carrying-the-image",
+    "seoSlug": "zou-wo-hakobu-roba",
+    "title": "像を運ぶロバ"
+  },
+  {
+    "id": "the-ass-in-the-lions-skin-ja",
+    "baseSlug": "the-ass-in-the-lions-skin",
+    "seoSlug": "raion-no-kawa-o-kabutta-roba",
+    "title": "ライオンの皮をかぶったロバ"
+  },
+  {
+    "id": "the-ass-the-fox-and-the-lion-ja",
+    "baseSlug": "the-ass-the-fox-and-the-lion",
+    "seoSlug": "roba-to-kitsune-to-raion",
+    "title": "ロバとキツネとライオン"
+  },
+  {
+    "id": "the-astrologer-ja",
+    "baseSlug": "the-astrologer",
+    "seoSlug": "the-astrologer",
+    "title": "占星術師"
+  },
+  {
+    "id": "the-bat-and-the-weasels-ja",
+    "baseSlug": "the-bat-and-the-weasels",
+    "seoSlug": "the-bat-and-the-weasels",
+    "title": "コウモリとイタチたち"
+  },
+  {
+    "id": "the-battle-of-life-ja",
+    "baseSlug": "the-battle-of-life",
+    "seoSlug": "the-battle-of-life",
+    "title": "いのちの戦い"
+  },
+  {
+    "id": "the-bear-and-the-bees-ja",
+    "baseSlug": "the-bear-and-the-bees",
+    "seoSlug": "kuma-to-hachi",
+    "title": "くまさんとハチたち"
+  },
+  {
+    "id": "the-bear-and-the-garden-lover-ja",
+    "baseSlug": "the-bear-and-the-garden-lover",
+    "seoSlug": "the-bear-and-the-garden-lover",
+    "title": "くまさんと庭の友だち"
+  },
+  {
+    "id": "the-bees-and-wasps-and-the-hornet-ja",
+    "baseSlug": "the-bees-and-wasps-and-the-hornet",
+    "seoSlug": "the-bees-and-wasps-and-the-hornet",
+    "title": "蜜蜂とスズメバチ、そしてハチの王様"
+  },
+  {
+    "id": "the-beginning-of-the-armadillos-ja",
+    "baseSlug": "the-beginning-of-the-armadillos",
+    "seoSlug": "the-beginning-of-the-armadillos",
+    "title": "アルマジロのはじまり"
+  },
+  {
+    "id": "the-binding-of-fenrir-ja",
+    "baseSlug": "the-binding-of-fenrir",
+    "seoSlug": "the-binding-of-fenrir",
+    "title": "フェンリルの拘束"
+  },
+  {
+    "id": "the-birds-the-beasts-and-the-bat-ja",
+    "baseSlug": "the-birds-the-beasts-and-the-bat",
+    "seoSlug": "tori-to-juu-to-koumori",
+    "title": "鳥たち、獣たち、そしてコウモリ"
+  },
+  {
+    "id": "the-birth-of-zeus-ja",
+    "baseSlug": "the-birth-of-zeus",
+    "seoSlug": "the-birth-of-zeus",
+    "title": "ゼウスの物語: タイタンを倒した少年"
+  },
+  {
+    "id": "the-birthday-of-the-infanta-ja",
+    "baseSlug": "the-birthday-of-the-infanta",
+    "seoSlug": "the-birthday-of-the-infanta",
+    "title": "王女の誕生日"
+  },
+  {
+    "id": "the-blue-bird-ja",
+    "baseSlug": "the-blue-bird",
+    "seoSlug": "the-blue-bird",
+    "title": "青い鳥"
+  },
+  {
+    "id": "the-book-of-dragons-ja",
+    "baseSlug": "the-book-of-dragons",
+    "seoSlug": "the-book-of-dragons",
+    "title": "ドラゴンの本"
+  },
+  {
+    "id": "the-boy-and-the-filberts-ja",
+    "baseSlug": "the-boy-and-the-filberts",
+    "seoSlug": "shounen-to-he-zuru-nattsu",
+    "title": "少年とヘーゼルナッツ"
+  },
+  {
+    "id": "the-boy-and-the-nettle-ja",
+    "baseSlug": "the-boy-and-the-nettle",
+    "seoSlug": "the-boy-and-the-nettle",
+    "title": "少年とイラクサ"
+  },
+  {
+    "id": "the-boy-who-cried-wolf-ja",
+    "baseSlug": "the-boy-who-cried-wolf",
+    "seoSlug": "the-boy-who-cried-wolf",
+    "title": "オオカミ少年"
+  },
+  {
+    "id": "the-boys-and-the-frogs-ja",
+    "baseSlug": "the-boys-and-the-frogs",
+    "seoSlug": "the-boys-and-the-frogs",
+    "title": "少年たちとカエルたち"
+  },
+  {
+    "id": "the-brave-little-rabbit-ja",
+    "baseSlug": "the-brave-little-rabbit",
+    "seoSlug": "yuu-kan-na-chiisana-usagi",
+    "title": "勇敢な小さなウサギ"
+  },
+  {
+    "id": "the-bremen-town-musicians-ja",
+    "baseSlug": "the-bremen-town-musicians",
+    "seoSlug": "the-bremen-town-musicians",
+    "title": "ブレーメンの音楽隊"
+  },
+  {
+    "id": "the-bull-and-the-goat-ja",
+    "baseSlug": "the-bull-and-the-goat",
+    "seoSlug": "the-bull-and-the-goat",
+    "title": "雄牛とヤギ"
+  },
+  {
+    "id": "the-bundle-of-sticks-ja",
+    "baseSlug": "the-bundle-of-sticks",
+    "seoSlug": "the-bundle-of-sticks",
+    "title": "木の束の力"
+  },
+  {
+    "id": "the-canary-prince-ja",
+    "baseSlug": "the-canary-prince",
+    "seoSlug": "the-canary-prince",
+    "title": "カナリアの王子"
+  },
+  {
+    "id": "the-canterville-ghost-ja",
+    "baseSlug": "the-canterville-ghost",
+    "seoSlug": "the-canterville-ghost",
+    "title": "カンタービルの幽霊: 永遠との出会い"
+  },
+  {
+    "id": "the-cat-and-the-birds-ja",
+    "baseSlug": "the-cat-and-the-birds",
+    "seoSlug": "neko-to-tori",
+    "title": "ネコと鳥たち"
+  },
+  {
+    "id": "the-cat-and-the-fox-ja",
+    "baseSlug": "the-cat-and-the-fox",
+    "seoSlug": "the-cat-and-the-fox",
+    "title": "猫とキツネ"
+  },
+  {
+    "id": "the-cat-and-the-old-rat-ja",
+    "baseSlug": "the-cat-and-the-old-rat",
+    "seoSlug": "the-cat-and-the-old-rat",
+    "title": "ネコとおじいさんネズミ"
+  },
+  {
+    "id": "the-cat-that-walked-by-himself-ja",
+    "baseSlug": "the-cat-that-walked-by-himself",
+    "seoSlug": "the-cat-that-walked-by-himself",
+    "title": "ひとりで歩くネコ"
+  },
+  {
+    "id": "the-cat-the-cock-and-the-young-mouse-ja",
+    "baseSlug": "the-cat-the-cock-and-the-young-mouse",
+    "seoSlug": "neko-ondori-chiisana-nezumi",
+    "title": "猫と鶏と若いネズミ"
+  },
+  {
+    "id": "the-cat-the-weasel-and-the-rabbit-ja",
+    "baseSlug": "the-cat-the-weasel-and-the-rabbit",
+    "seoSlug": "the-cat-the-weasel-and-the-rabbit",
+    "title": "猫とイタチとウサギ"
+  },
+  {
+    "id": "the-celebrated-jumping-frog-ja",
+    "baseSlug": "the-celebrated-jumping-frog",
+    "seoSlug": "the-celebrated-jumping-frog",
+    "title": "有名なジャンピングフロッグ"
+  },
+  {
+    "id": "the-children-of-lir-ja",
+    "baseSlug": "the-children-of-lir",
+    "seoSlug": "the-children-of-lir",
+    "title": "リールの子供たち"
+  },
+  {
+    "id": "the-chimes-ja",
+    "baseSlug": "the-chimes",
+    "seoSlug": "the-chimes",
+    "title": "鐘の音"
+  },
+  {
+    "id": "the-coach-and-the-fly-ja",
+    "baseSlug": "the-coach-and-the-fly",
+    "seoSlug": "the-coach-and-the-fly",
+    "title": "コーチとハエ"
+  },
+  {
+    "id": "the-cobbler-and-the-financier-ja",
+    "baseSlug": "the-cobbler-and-the-financier",
+    "seoSlug": "the-cobbler-and-the-financier",
+    "title": "靴屋と大金持ち"
+  },
+  {
+    "id": "the-cock-and-the-fox-ja",
+    "baseSlug": "the-cock-and-the-fox",
+    "seoSlug": "the-cock-and-the-fox",
+    "title": "おんどりときつね"
+  },
+  {
+    "id": "the-cock-and-the-jewel-ja",
+    "baseSlug": "the-cock-and-the-jewel",
+    "seoSlug": "ondori-to-houseki",
+    "title": "おんどりと宝石"
+  },
+  {
+    "id": "the-cowardly-lion-and-the-hungry-tiger-ja",
+    "baseSlug": "the-cowardly-lion-and-the-hungry-tiger",
+    "seoSlug": "the-cowardly-lion-and-the-hungry-tiger",
+    "title": "臆病なライオンとお腹を空かせたトラ"
+  },
+  {
+    "id": "the-crab-prince-ja",
+    "baseSlug": "the-crab-prince",
+    "seoSlug": "the-crab-prince",
+    "title": "カニの王子"
+  },
+  {
+    "id": "the-crane-wife-ja",
+    "baseSlug": "the-crane-wife",
+    "seoSlug": "tsuru-no-ongaeshi",
+    "title": "鶴の恩返し"
+  },
+  {
+    "id": "the-creation-of-the-world-egypt-ja",
+    "baseSlug": "the-creation-of-the-world-egypt",
+    "seoSlug": "the-creation-of-the-world-egypt",
+    "title": "世界の創造"
+  },
+  {
+    "id": "the-creation-of-the-world-norse-ja",
+    "baseSlug": "the-creation-of-the-world-norse",
+    "seoSlug": "the-creation-of-the-world-norse",
+    "title": "ノルウェーの世界の始まり"
+  },
+  {
+    "id": "the-creation-story-ja",
+    "baseSlug": "the-creation-story",
+    "seoSlug": "the-creation-story",
+    "title": "創造の物語"
+  },
+  {
+    "id": "the-cricket-on-the-hearth-ja",
+    "baseSlug": "the-cricket-on-the-hearth",
+    "seoSlug": "the-cricket-on-the-hearth",
+    "title": "暖炉のコオロギ"
+  },
+  {
+    "id": "the-crow-and-the-pitcher-ja",
+    "baseSlug": "the-crow-and-the-pitcher",
+    "seoSlug": "the-crow-and-the-pitcher",
+    "title": "カラスと水差し"
+  },
+  {
+    "id": "the-crystal-ball-ja",
+    "baseSlug": "the-crystal-ball",
+    "seoSlug": "the-crystal-ball",
+    "title": "水晶の玉"
+  },
+  {
+    "id": "the-dagdas-magic-harp-ja",
+    "baseSlug": "the-dagdas-magic-harp",
+    "seoSlug": "the-dagdas-magic-harp",
+    "title": "ダグダの魔法のハープ"
+  },
+  {
+    "id": "the-dairymaid-and-the-pot-of-milk-ja",
+    "baseSlug": "the-dairymaid-and-the-pot-of-milk",
+    "seoSlug": "the-dairymaid-and-the-pot-of-milk",
+    "title": "牛乳と夢の少女"
+  },
+  {
+    "id": "the-devil-with-three-golden-hairs-ja",
+    "baseSlug": "the-devil-with-three-golden-hairs",
+    "seoSlug": "the-devil-with-three-golden-hairs",
+    "title": "三つの金の髪を持つ悪魔"
+  },
+  {
+    "id": "the-devoted-friend-ja",
+    "baseSlug": "the-devoted-friend",
+    "seoSlug": "the-devoted-friend",
+    "title": "献身的な友達"
+  },
+  {
+    "id": "the-discontented-pendulum-ja",
+    "baseSlug": "the-discontented-pendulum",
+    "seoSlug": "the-discontented-pendulum",
+    "title": "不満な振り子"
+  },
+  {
+    "id": "the-dog-and-his-masters-dinner-ja",
+    "baseSlug": "the-dog-and-his-masters-dinner",
+    "seoSlug": "inu-to-shujin-no-yuusyoku",
+    "title": "犬とご主人様の夕食"
+  },
+  {
+    "id": "the-dog-and-his-reflection-ja",
+    "baseSlug": "the-dog-and-his-reflection",
+    "seoSlug": "inu-to-sonohanei",
+    "title": "犬とその映し絵"
+  },
+  {
+    "id": "the-dog-and-the-oyster-ja",
+    "baseSlug": "the-dog-and-the-oyster",
+    "seoSlug": "inu-to-kaki",
+    "title": "犬とカキ"
+  },
+  {
+    "id": "the-dog-and-the-shadow-ja",
+    "baseSlug": "the-dog-and-the-shadow",
+    "seoSlug": "inu-to-kage",
+    "title": "犬と影"
+  },
+  {
+    "id": "the-dog-in-the-manger-ja",
+    "baseSlug": "the-dog-in-the-manger",
+    "seoSlug": "manger-no-inu",
+    "title": "飼い葉桶の中の犬"
+  },
+  {
+    "id": "the-dog-the-cock-and-the-fox-ja",
+    "baseSlug": "the-dog-the-cock-and-the-fox",
+    "seoSlug": "inu-to-niwatori-to-kitsune",
+    "title": "犬とおんどりときつね"
+  },
+  {
+    "id": "the-dogs-and-and-the-hides-ja",
+    "baseSlug": "the-dogs-and-and-the-hides",
+    "seoSlug": "inu-to-kawa",
+    "title": "犬たちと川の底の皮"
+  },
+  {
+    "id": "the-dogs-and-the-fox-ja",
+    "baseSlug": "the-dogs-and-the-fox",
+    "seoSlug": "inu-tachi-to-kitsune",
+    "title": "犬たちとキツネ"
+  },
+  {
+    "id": "the-donkey-ja",
+    "baseSlug": "the-donkey",
+    "seoSlug": "the-donkey",
+    "title": "ロバの王子"
+  },
+  {
+    "id": "the-donkey-master-ja",
+    "baseSlug": "the-donkey-master",
+    "seoSlug": "the-donkey-master",
+    "title": "ロバの名人"
+  },
+  {
+    "id": "the-eagle-and-the-beetle-ja",
+    "baseSlug": "the-eagle-and-the-beetle",
+    "seoSlug": "washi-to-koganemushi",
+    "title": "ワシとコガネムシ"
+  },
+  {
+    "id": "the-eagle-and-the-fox-ja",
+    "baseSlug": "the-eagle-and-the-fox",
+    "seoSlug": "the-eagle-and-the-fox",
+    "title": "鷲と狐"
+  },
+  {
+    "id": "the-eagle-and-the-jackdaw-ja",
+    "baseSlug": "the-eagle-and-the-jackdaw",
+    "seoSlug": "washi-to-kokumarugarasu",
+    "title": "鷲とカラス"
+  },
+  {
+    "id": "the-eagle-and-the-kite-ja",
+    "baseSlug": "the-eagle-and-the-kite",
+    "seoSlug": "the-eagle-and-the-kite",
+    "title": "ワシとトンビ"
+  },
+  {
+    "id": "the-easter-story-ja",
+    "baseSlug": "the-easter-story",
+    "seoSlug": "the-easter-story",
+    "title": "イースターのお話"
+  },
+  {
+    "id": "the-eatyoup-ja",
+    "baseSlug": "the-eatyoup",
+    "seoSlug": "the-eatyoup",
+    "title": "たべちゃうくん"
+  },
+  {
+    "id": "the-elves-ja",
+    "baseSlug": "the-elves",
+    "seoSlug": "the-elves",
+    "title": "小人たち"
+  },
+  {
+    "id": "the-emperors-new-clothes-ja",
+    "baseSlug": "the-emperors-new-clothes",
+    "seoSlug": "the-emperors-new-clothes",
+    "title": "皇帝の新しい服"
+  },
+  {
+    "id": "the-enchanted-castle-ja",
+    "baseSlug": "the-enchanted-castle",
+    "seoSlug": "the-enchanted-castle",
+    "title": "魔法の城"
+  },
+  {
+    "id": "the-fairies-ja",
+    "baseSlug": "the-fairies",
+    "seoSlug": "the-fairies",
+    "title": "妖精たち"
+  },
+  {
+    "id": "the-fairies-and-the-dandelion-ja",
+    "baseSlug": "the-fairies-and-the-dandelion",
+    "seoSlug": "the-fairies-and-the-dandelion",
+    "title": "妖精たちとタンポポ"
+  },
+  {
+    "id": "the-fairy-mound-and-the-stolen-child-ja",
+    "baseSlug": "the-fairy-mound-and-the-stolen-child",
+    "seoSlug": "the-fairy-mound-and-the-stolen-child",
+    "title": "妖精の丘と盗まれた子供"
+  },
+  {
+    "id": "the-farmer-and-his-sons-ja",
+    "baseSlug": "the-farmer-and-his-sons",
+    "seoSlug": "noufu-to-sonotach",
+    "title": "農夫とその息子たち"
+  },
+  {
+    "id": "the-farmer-and-the-cranes-ja",
+    "baseSlug": "the-farmer-and-the-cranes",
+    "seoSlug": "the-farmer-and-the-cranes",
+    "title": "農夫とツルたち"
+  },
+  {
+    "id": "the-farmer-and-the-snake-ja",
+    "baseSlug": "the-farmer-and-the-snake",
+    "seoSlug": "the-farmer-and-the-snake",
+    "title": "農夫とヘビ"
+  },
+  {
+    "id": "the-farmer-and-the-stork-ja",
+    "baseSlug": "the-farmer-and-the-stork",
+    "seoSlug": "the-farmer-and-the-stork",
+    "title": "農夫とコウノトリ"
+  },
+  {
+    "id": "the-fighting-bulls-and-the-frog-ja",
+    "baseSlug": "the-fighting-bulls-and-the-frog",
+    "seoSlug": "toubuu-to-kaeru",
+    "title": "戦う牛とカエル"
+  },
+  {
+    "id": "the-fighting-cocks-and-the-eagle-ja",
+    "baseSlug": "the-fighting-cocks-and-the-eagle",
+    "seoSlug": "the-fighting-cocks-and-the-eagle",
+    "title": "闘鶏と鷲"
+  },
+  {
+    "id": "the-final-problem-ja",
+    "baseSlug": "the-final-problem",
+    "seoSlug": "the-final-problem",
+    "title": "最後の問題"
+  },
+  {
+    "id": "the-first-christmas-ja",
+    "baseSlug": "the-first-christmas",
+    "seoSlug": "the-first-christmas",
+    "title": "最初のクリスマス"
+  },
+  {
+    "id": "the-fisherman-and-his-wife-ja",
+    "baseSlug": "the-fisherman-and-his-wife",
+    "seoSlug": "the-fisherman-and-his-wife",
+    "title": "漁師と彼の妻"
+  },
+  {
+    "id": "the-fisherman-and-the-little-fish-ja",
+    "baseSlug": "the-fisherman-and-the-little-fish",
+    "seoSlug": "ryoshi-to-kozakana",
+    "title": "漁師と小さな魚"
+  },
+  {
+    "id": "the-flies-and-the-honey-ja",
+    "baseSlug": "the-flies-and-the-honey",
+    "seoSlug": "hae-tohachimitsu",
+    "title": "ハエとハチミツ"
+  },
+  {
+    "id": "the-flopsy-bunnies-ja",
+    "baseSlug": "the-flopsy-bunnies",
+    "seoSlug": "the-flopsy-bunnies",
+    "title": "フロプシー・バニーズのお話"
+  },
+  {
+    "id": "the-foolish-wishes-ja",
+    "baseSlug": "the-foolish-wishes",
+    "seoSlug": "the-foolish-wishes",
+    "title": "愚かな願い事"
+  },
+  {
+    "id": "the-forest-and-the-woodsman-ja",
+    "baseSlug": "the-forest-and-the-woodsman",
+    "seoSlug": "the-forest-and-the-woodsman",
+    "title": "森と木こり"
+  },
+  {
+    "id": "the-four-apple-trees-ja",
+    "baseSlug": "the-four-apple-trees",
+    "seoSlug": "the-four-apple-trees",
+    "title": "四本のりんごの木"
+  },
+  {
+    "id": "the-fox-and-the-crab-ja",
+    "baseSlug": "the-fox-and-the-crab",
+    "seoSlug": "kitsune-to-kani",
+    "title": "キツネとカニ"
+  },
+  {
+    "id": "the-fox-and-the-crow-ja",
+    "baseSlug": "the-fox-and-the-crow",
+    "seoSlug": "kitsune-to-karasu",
+    "title": "きつねとカラス"
+  },
+  {
+    "id": "the-fox-and-the-goat-ja",
+    "baseSlug": "the-fox-and-the-goat",
+    "seoSlug": "kitsune-to-yagi",
+    "title": "キツネとヤギ"
+  },
+  {
+    "id": "the-fox-and-the-grapes-ja",
+    "baseSlug": "the-fox-and-the-grapes",
+    "seoSlug": "the-fox-and-the-grapes",
+    "title": "きつねとぶどう"
+  },
+  {
+    "id": "the-fox-and-the-hedgehog-ja",
+    "baseSlug": "the-fox-and-the-hedgehog",
+    "seoSlug": "kitsune-to-harinezumi",
+    "title": "キツネとハリネズミ"
+  },
+  {
+    "id": "the-fox-and-the-leopard-ja",
+    "baseSlug": "the-fox-and-the-leopard",
+    "seoSlug": "kitsune-to-hyou",
+    "title": "きつねとヒョウ"
+  },
+  {
+    "id": "the-fox-and-the-lion-ja",
+    "baseSlug": "the-fox-and-the-lion",
+    "seoSlug": "kitsune-to-raion",
+    "title": "キツネとライオン"
+  },
+  {
+    "id": "the-fox-and-the-monkey-ja",
+    "baseSlug": "the-fox-and-the-monkey",
+    "seoSlug": "the-fox-and-the-monkey",
+    "title": "キツネとサル"
+  },
+  {
+    "id": "the-fox-and-the-pheasants-ja",
+    "baseSlug": "the-fox-and-the-pheasants",
+    "seoSlug": "the-fox-and-the-pheasants",
+    "title": "キツネとキジたち"
+  },
+  {
+    "id": "the-fox-and-the-stork-ja",
+    "baseSlug": "the-fox-and-the-stork",
+    "seoSlug": "the-fox-and-the-stork",
+    "title": "きつねとコウノトリ"
+  },
+  {
+    "id": "the-fox-and-the-wolf-tuscan-ja",
+    "baseSlug": "the-fox-and-the-wolf-tuscan",
+    "seoSlug": "the-fox-and-the-wolf-tuscan",
+    "title": "キツネとオオカミ（トスカーナ）"
+  },
+  {
+    "id": "the-fox-without-a-tail-ja",
+    "baseSlug": "the-fox-without-a-tail",
+    "seoSlug": "shippononai-kitsune",
+    "title": "しっぽのないキツネ"
+  },
+  {
+    "id": "the-frog-and-the-mouse-ja",
+    "baseSlug": "the-frog-and-the-mouse",
+    "seoSlug": "the-frog-and-the-mouse",
+    "title": "かえるとねずみ"
+  },
+  {
+    "id": "the-frog-prince-ja",
+    "baseSlug": "the-frog-prince",
+    "seoSlug": "the-frog-prince",
+    "title": "カエルの王子"
+  },
+  {
+    "id": "the-frogs-and-the-fairies-ja",
+    "baseSlug": "the-frogs-and-the-fairies",
+    "seoSlug": "the-frogs-and-the-fairies",
+    "title": "カエルと妖精たち"
+  },
+  {
+    "id": "the-frogs-and-the-ox-ja",
+    "baseSlug": "the-frogs-and-the-ox",
+    "seoSlug": "kaeru-to-okkusu",
+    "title": "カエルとウシ"
+  },
+  {
+    "id": "the-frogs-who-wished-for-a-king-ja",
+    "baseSlug": "the-frogs-who-wished-for-a-king",
+    "seoSlug": "the-frogs-who-wished-for-a-king",
+    "title": "王様を望んだカエルたち"
+  },
+  {
+    "id": "the-gift-of-the-magi-ja",
+    "baseSlug": "the-gift-of-the-magi",
+    "seoSlug": "the-gift-of-the-magi",
+    "title": "賢者の贈り物"
+  },
+  {
+    "id": "the-gingerbread-man-ja",
+    "baseSlug": "the-gingerbread-man",
+    "seoSlug": "the-gingerbread-man",
+    "title": "ジンジャーブレッドマン"
+  },
+  {
+    "id": "the-girl-with-the-rose-red-slippers-ja",
+    "baseSlug": "the-girl-with-the-rose-red-slippers",
+    "seoSlug": "the-girl-with-the-rose-red-slippers",
+    "title": "バラ色のスリッパを履いた少女"
+  },
+  {
+    "id": "the-gnat-and-the-bull-ja",
+    "baseSlug": "the-gnat-and-the-bull",
+    "seoSlug": "ka-to-yuushi",
+    "title": "ブヨとウシ"
+  },
+  {
+    "id": "the-goal-that-touched-the-sky-ja",
+    "baseSlug": "the-goal-that-touched-the-sky",
+    "seoSlug": "the-goal-that-touched-the-sky",
+    "title": "天に届くゴール"
+  },
+  {
+    "id": "the-goatherd-and-the-goat-ja",
+    "baseSlug": "the-goatherd-and-the-goat",
+    "seoSlug": "the-goatherd-and-the-goat",
+    "title": "山羊飼いと山羊"
+  },
+  {
+    "id": "the-goatherd-and-the-wild-goats-ja",
+    "baseSlug": "the-goatherd-and-the-wild-goats",
+    "seoSlug": "yagi-kai-to-yasei-no-yagi",
+    "title": "ヤギ飼いと野生のヤギたち"
+  },
+  {
+    "id": "the-goblins-feast-ja",
+    "baseSlug": "the-goblins-feast",
+    "seoSlug": "the-goblins-feast",
+    "title": "ゴブリンのごちそう"
+  },
+  {
+    "id": "the-golden-apple-war-en",
+    "baseSlug": "the-golden-apple-war",
+    "seoSlug": "the-golden-apple-war",
+    "title": "黄金のリンゴの物語：果実が始めた戦争"
+  },
+  {
+    "id": "the-golden-bird-ja",
+    "baseSlug": "the-golden-bird",
+    "seoSlug": "kin-no-tori",
+    "title": "黄金の鳥"
+  },
+  {
+    "id": "the-golden-egg-ja",
+    "baseSlug": "the-golden-egg",
+    "seoSlug": "the-golden-egg",
+    "title": "金の卵"
+  },
+  {
+    "id": "the-golden-goose-ja",
+    "baseSlug": "the-golden-goose",
+    "seoSlug": "kin-no-gachou",
+    "title": "The Golden Goose"
+  },
+  {
+    "id": "the-good-bargain-ja",
+    "baseSlug": "the-good-bargain",
+    "seoSlug": "the-good-bargain",
+    "title": "よい取引"
+  },
+  {
+    "id": "the-good-samaritan-ja",
+    "baseSlug": "the-good-samaritan",
+    "seoSlug": "the-good-samaritan",
+    "title": "親切なサマリア人"
+  },
+  {
+    "id": "the-good-sea-monster-ja",
+    "baseSlug": "the-good-sea-monster",
+    "seoSlug": "the-good-sea-monster",
+    "title": "やさしい海のモンスター"
+  },
+  {
+    "id": "the-good-shepherd-ja",
+    "baseSlug": "the-good-shepherd",
+    "seoSlug": "the-good-shepherd",
+    "title": "よい羊飼い"
+  },
+  {
+    "id": "the-goose-and-the-golden-egg-ja",
+    "baseSlug": "the-goose-and-the-golden-egg",
+    "seoSlug": "gachou-to-ougon-no-tamago",
+    "title": "ガチョウと金の卵"
+  },
+  {
+    "id": "the-hare-and-his-ears-ja",
+    "baseSlug": "the-hare-and-his-ears",
+    "seoSlug": "the-hare-and-his-ears",
+    "title": "ウサギとその耳"
+  },
+  {
+    "id": "the-hare-and-the-tortoise-ja",
+    "baseSlug": "the-hare-and-the-tortoise",
+    "seoSlug": "the-hare-and-the-tortoise",
+    "title": "ウサギとカメ"
+  },
+  {
+    "id": "the-hares-and-the-frogs-ja",
+    "baseSlug": "the-hares-and-the-frogs",
+    "seoSlug": "usagi-to-kaeru",
+    "title": "ウサギとカエル"
+  },
+  {
+    "id": "the-haunted-man-ja",
+    "baseSlug": "the-haunted-man",
+    "seoSlug": "the-haunted-man",
+    "title": "幽霊の男"
+  },
+  {
+    "id": "the-heron-ja",
+    "baseSlug": "the-heron",
+    "seoSlug": "sagi",
+    "title": "サギの物語"
+  },
+  {
+    "id": "the-horse-and-the-ass-ja",
+    "baseSlug": "the-horse-and-the-ass",
+    "seoSlug": "the-horse-and-the-ass",
+    "title": "馬とロバ"
+  },
+  {
+    "id": "the-hound-of-the-baskervilles-ja",
+    "baseSlug": "the-hound-of-the-baskervilles",
+    "seoSlug": "the-hound-of-the-baskervilles",
+    "title": "バスカヴィル家の犬"
+  },
+  {
+    "id": "the-house-on-the-rock-ja",
+    "baseSlug": "the-house-on-the-rock",
+    "seoSlug": "the-house-on-the-rock",
+    "title": "岩の上の家"
+  },
+  {
+    "id": "the-judgment-of-solomon-ja",
+    "baseSlug": "the-judgment-of-solomon",
+    "seoSlug": "the-judgment-of-solomon",
+    "title": "ソロモンの裁き"
+  },
+  {
+    "id": "the-kid-and-the-wolf-ja",
+    "baseSlug": "the-kid-and-the-wolf",
+    "seoSlug": "koyagi-toookami",
+    "title": "子ヤギとオオカミ"
+  },
+  {
+    "id": "the-lark-and-her-young-ones-ja",
+    "baseSlug": "the-lark-and-her-young-ones",
+    "seoSlug": "hibari-to-sonokodomotachi",
+    "title": "ヒバリとその子たち"
+  },
+  {
+    "id": "the-leap-at-rhodes-ja",
+    "baseSlug": "the-leap-at-rhodes",
+    "seoSlug": "rodosu-no-choyaku",
+    "title": "ロードスでの大ジャンプ"
+  },
+  {
+    "id": "the-legend-of-iara-ja",
+    "baseSlug": "the-legend-of-iara",
+    "seoSlug": "the-legend-of-iara",
+    "title": "イアラの伝説: アマゾンの人魚"
+  },
+  {
+    "id": "the-legend-of-nanduti-ja",
+    "baseSlug": "the-legend-of-nanduti",
+    "seoSlug": "the-legend-of-nanduti",
+    "title": "ナンドゥティレースの伝説"
+  },
+  {
+    "id": "the-legend-of-yerba-mate-ja",
+    "baseSlug": "the-legend-of-yerba-mate",
+    "seoSlug": "the-legend-of-yerba-mate",
+    "title": "マテ茶の伝説"
+  },
+  {
+    "id": "the-lion-and-the-ass-ja",
+    "baseSlug": "the-lion-and-the-ass",
+    "seoSlug": "raion-to-roba",
+    "title": "ライオンとロバ"
+  },
+  {
+    "id": "the-lion-and-the-gnat-ja",
+    "baseSlug": "the-lion-and-the-gnat",
+    "seoSlug": "the-lion-and-the-gnat",
+    "title": "ライオンとブヨ"
+  },
+  {
+    "id": "the-lion-and-the-mouse-ja",
+    "baseSlug": "the-lion-and-the-mouse",
+    "seoSlug": "raion-to-nezumi",
+    "title": "ライオンとネズミ"
+  },
+  {
+    "id": "the-lion-the-ass-and-the-fox-ja",
+    "baseSlug": "the-lion-the-ass-and-the-fox",
+    "seoSlug": "the-lion-the-ass-and-the-fox",
+    "title": "ライオン、ロバ、そしてキツネ"
+  },
+  {
+    "id": "the-lion-the-bear-and-the-fox-ja",
+    "baseSlug": "the-lion-the-bear-and-the-fox",
+    "seoSlug": "raion-kuma-soshite-kitsune",
+    "title": "ライオン、クマ、そしてキツネ"
+  },
+  {
+    "id": "the-lions-share-ja",
+    "baseSlug": "the-lions-share",
+    "seoSlug": "raion-no-wakemae",
+    "title": "ライオンの取り分"
+  },
+  {
+    "id": "the-little-dove-ja",
+    "baseSlug": "the-little-dove",
+    "seoSlug": "the-little-dove",
+    "title": "小さなハト"
+  },
+  {
+    "id": "the-little-match-seller-ja",
+    "baseSlug": "the-little-match-seller",
+    "seoSlug": "macchi-uri-no-shoujo",
+    "title": "小さなマッチ売りの少女"
+  },
+  {
+    "id": "the-little-mermaid-ja",
+    "baseSlug": "the-little-mermaid",
+    "seoSlug": "the-little-mermaid",
+    "title": "小さな人魚姫"
+  },
+  {
+    "id": "the-little-plant-ja",
+    "baseSlug": "the-little-plant",
+    "seoSlug": "the-little-plant",
+    "title": "ちいさな植物"
+  },
+  {
+    "id": "the-little-prince-ja",
+    "baseSlug": "the-little-prince",
+    "seoSlug": "the-little-prince",
+    "title": "星の王子さま"
+  },
+  {
+    "id": "the-little-red-hen-ja",
+    "baseSlug": "the-little-red-hen",
+    "seoSlug": "the-little-red-hen",
+    "title": "ちいさなあかいめんどり"
+  },
+  {
+    "id": "the-loaves-and-fishes-ja",
+    "baseSlug": "the-loaves-and-fishes",
+    "seoSlug": "the-loaves-and-fishes",
+    "title": "パンと魚の奇跡"
+  },
+  {
+    "id": "the-loch-ness-monster-ja",
+    "baseSlug": "the-loch-ness-monster",
+    "seoSlug": "the-loch-ness-monster",
+    "title": "ネッシー、ネス湖のモンスター"
+  },
+  {
+    "id": "the-lost-coin-ja",
+    "baseSlug": "the-lost-coin",
+    "seoSlug": "the-lost-coin",
+    "title": "なくしたコイン"
+  },
+  {
+    "id": "the-lost-sheep-ja",
+    "baseSlug": "the-lost-sheep",
+    "seoSlug": "the-lost-sheep",
+    "title": "迷子のひつじ"
+  },
+  {
+    "id": "the-lost-star-ja",
+    "baseSlug": "the-lost-star",
+    "seoSlug": "the-lost-star",
+    "title": "迷子の星"
+  },
+  {
+    "id": "the-lost-world-ja",
+    "baseSlug": "the-lost-world",
+    "seoSlug": "the-lost-world",
+    "title": "失われた世界"
+  },
+  {
+    "id": "the-magic-fishbone-ja",
+    "baseSlug": "the-magic-fishbone",
+    "seoSlug": "the-magic-fishbone",
+    "title": "魔法の魚の骨"
+  },
+  {
+    "id": "the-man-and-the-lion-ja",
+    "baseSlug": "the-man-and-the-lion",
+    "seoSlug": "the-man-and-the-lion",
+    "title": "男とライオン"
+  },
+  {
+    "id": "the-man-and-the-satyr-ja",
+    "baseSlug": "the-man-and-the-satyr",
+    "seoSlug": "the-man-and-the-satyr",
+    "title": "男とサテュロス"
+  },
+  {
+    "id": "the-meeting-of-the-winds-ja",
+    "baseSlug": "the-meeting-of-the-winds",
+    "seoSlug": "the-meeting-of-the-winds",
+    "title": "風たちの出会い"
+  },
+  {
+    "id": "the-mice-and-the-weasels-ja",
+    "baseSlug": "the-mice-and-the-weasels",
+    "seoSlug": "nezumi-to-itachi",
+    "title": "ネズミとイタチ"
+  },
+  {
+    "id": "the-milkmaid-and-her-pail-ja",
+    "baseSlug": "the-milkmaid-and-her-pail",
+    "seoSlug": "miruku-uri-to-sonobaketsu",
+    "title": "牛乳売りの少女とミルクのバケツ"
+  },
+  {
+    "id": "the-miller-his-son-and-the-ass-ja",
+    "baseSlug": "the-miller-his-son-and-the-ass",
+    "seoSlug": "mirunaa-to-musuko-to-roba",
+    "title": "粉ひき屋と息子とロバ"
+  },
+  {
+    "id": "the-million-pound-bank-note-ja",
+    "baseSlug": "the-million-pound-bank-note",
+    "seoSlug": "the-million-pound-bank-note",
+    "title": "百万ポンドの銀行券"
+  },
+  {
+    "id": "the-miraculous-catch-of-fish-ja",
+    "baseSlug": "the-miraculous-catch-of-fish",
+    "seoSlug": "the-miraculous-catch-of-fish",
+    "title": "奇跡の魚の大漁"
+  },
+  {
+    "id": "the-mischievous-dog-ja",
+    "baseSlug": "the-mischievous-dog",
+    "seoSlug": "the-mischievous-dog",
+    "title": "いたずら好きの犬"
+  },
+  {
+    "id": "the-miser-ja",
+    "baseSlug": "the-miser",
+    "seoSlug": "kechinahito",
+    "title": "けちんぼ"
+  },
+  {
+    "id": "the-mole-and-his-mother-ja",
+    "baseSlug": "the-mole-and-his-mother",
+    "seoSlug": "the-mole-and-his-mother",
+    "title": "モグラとお母さん"
+  },
+  {
+    "id": "the-monkey-and-the-camel-ja",
+    "baseSlug": "the-monkey-and-the-camel",
+    "seoSlug": "the-monkey-and-the-camel",
+    "title": "サルとラクダ"
+  },
+  {
+    "id": "the-monkey-and-the-cat-ja",
+    "baseSlug": "the-monkey-and-the-cat",
+    "seoSlug": "saruneko",
+    "title": "サルとネコ"
+  },
+  {
+    "id": "the-monkey-and-the-crocodile-ja",
+    "baseSlug": "the-monkey-and-the-crocodile",
+    "seoSlug": "the-monkey-and-the-crocodile",
+    "title": "サルとワニ"
+  },
+  {
+    "id": "the-monkey-and-the-dolphin-ja",
+    "baseSlug": "the-monkey-and-the-dolphin",
+    "seoSlug": "the-monkey-and-the-dolphin",
+    "title": "猿とイルカ"
+  },
+  {
+    "id": "the-monster-cat-ja",
+    "baseSlug": "the-monster-cat",
+    "seoSlug": "the-monster-cat",
+    "title": "モンスターキャット"
+  },
+  {
+    "id": "the-mother-and-the-wolf-ja",
+    "baseSlug": "the-mother-and-the-wolf",
+    "seoSlug": "haha-to-okami",
+    "title": "お母さんとオオカミ"
+  },
+  {
+    "id": "the-mouse-and-the-weasel-ja",
+    "baseSlug": "the-mouse-and-the-weasel",
+    "seoSlug": "the-mouse-and-the-weasel",
+    "title": "ネズミとイタチ"
+  },
+  {
+    "id": "the-mouse-the-bird-and-the-sausage-ja",
+    "baseSlug": "the-mouse-the-bird-and-the-sausage",
+    "seoSlug": "the-mouse-the-bird-and-the-sausage",
+    "title": "ねずみととりとソーセージの物語"
+  },
+  {
+    "id": "the-mouses-wedding-ja",
+    "baseSlug": "the-mouses-wedding",
+    "seoSlug": "nezumi-no-yomeiri",
+    "title": "ねずみの結婚"
+  },
+  {
+    "id": "the-mule-ja",
+    "baseSlug": "the-mule",
+    "seoSlug": "raba",
+    "title": "ラバ"
+  },
+  {
+    "id": "the-mustard-seed-ja",
+    "baseSlug": "the-mustard-seed",
+    "seoSlug": "the-mustard-seed",
+    "title": "からし種の物語"
+  },
+  {
+    "id": "the-mysterious-island-ja",
+    "baseSlug": "the-mysterious-island",
+    "seoSlug": "the-mysterious-island",
+    "title": "ふしぎな島"
+  },
+  {
+    "id": "the-night-before-christmas-ja",
+    "baseSlug": "the-night-before-christmas",
+    "seoSlug": "the-night-before-christmas",
+    "title": "クリスマスの前の夜"
+  },
+  {
+    "id": "the-nightingale-ja",
+    "baseSlug": "the-nightingale",
+    "seoSlug": "the-nightingale",
+    "title": "ナイチンゲール"
+  },
+  {
+    "id": "the-north-wind-and-the-sun-ja",
+    "baseSlug": "the-north-wind-and-the-sun",
+    "seoSlug": "kitakaze-to-taiyou",
+    "title": "北風と太陽"
+  },
+  {
+    "id": "the-oak-and-the-reeds-ja",
+    "baseSlug": "the-oak-and-the-reeds",
+    "seoSlug": "ooku-to-ashi",
+    "title": "オークとアシ"
+  },
+  {
+    "id": "the-old-house-ja",
+    "baseSlug": "the-old-house",
+    "seoSlug": "the-old-house",
+    "title": "古い家"
+  },
+  {
+    "id": "the-old-lion-ja",
+    "baseSlug": "the-old-lion",
+    "seoSlug": "the-old-lion",
+    "title": "年老いたライオン"
+  },
+  {
+    "id": "the-old-lion-and-the-fox-ja",
+    "baseSlug": "the-old-lion-and-the-fox",
+    "seoSlug": "the-old-lion-and-the-fox",
+    "title": "年老いたライオンとキツネ"
+  },
+  {
+    "id": "the-old-man-and-the-three-young-men-ja",
+    "baseSlug": "the-old-man-and-the-three-young-men",
+    "seoSlug": "the-old-man-and-the-three-young-men",
+    "title": "おじいさんと三人の若者"
+  },
+  {
+    "id": "the-old-man-who-made-flowers-bloom-ja",
+    "baseSlug": "the-old-man-who-made-flowers-bloom",
+    "seoSlug": "hanasaka-jiisan",
+    "title": "花咲かじいさん"
+  },
+  {
+    "id": "the-owl-ja",
+    "baseSlug": "the-owl",
+    "seoSlug": "the-owl",
+    "title": "フクロウ"
+  },
+  {
+    "id": "the-owl-and-the-grasshopper-ja",
+    "baseSlug": "the-owl-and-the-grasshopper",
+    "seoSlug": "the-owl-and-the-grasshopper",
+    "title": "フクロウとバッタ"
+  },
+  {
+    "id": "the-oxen-and-the-wheels-ja",
+    "baseSlug": "the-oxen-and-the-wheels",
+    "seoSlug": "the-oxen-and-the-wheels",
+    "title": "牛と車輪"
+  },
+  {
+    "id": "the-parable-of-the-sower-ja",
+    "baseSlug": "the-parable-of-the-sower",
+    "seoSlug": "the-parable-of-the-sower",
+    "title": "種をまく人のたとえ話"
+  },
+  {
+    "id": "the-parable-of-the-talents-ja",
+    "baseSlug": "the-parable-of-the-talents",
+    "seoSlug": "the-parable-of-the-talents",
+    "title": "タラントのたとえ話"
+  },
+  {
+    "id": "the-peacock-ja",
+    "baseSlug": "the-peacock",
+    "seoSlug": "kujaku",
+    "title": "クジャク"
+  },
+  {
+    "id": "the-peacock-and-the-crane-ja",
+    "baseSlug": "the-peacock-and-the-crane",
+    "seoSlug": "kujaku-to-tsuru",
+    "title": "クジャクとツル"
+  },
+  {
+    "id": "the-phoenix-and-the-carpet-ja",
+    "baseSlug": "the-phoenix-and-the-carpet",
+    "seoSlug": "the-phoenix-and-the-carpet",
+    "title": "不死鳥と魔法の絨毯"
+  },
+  {
+    "id": "the-phoenix-the-bird-of-fire-and-rebirth-ja",
+    "baseSlug": "the-phoenix-the-bird-of-fire-and-rebirth",
+    "seoSlug": "fushicho-phoenix-shinwa",
+    "title": "不死鳥：火と再生の鳥"
+  },
+  {
+    "id": "the-pie-and-the-patty-pan-ja",
+    "baseSlug": "the-pie-and-the-patty-pan",
+    "seoSlug": "the-pie-and-the-patty-pan",
+    "title": "パイとパティパンのお話"
+  },
+  {
+    "id": "the-pied-piper-of-hamelin-ja",
+    "baseSlug": "the-pied-piper-of-hamelin",
+    "seoSlug": "hamerin-no-fuefuki",
+    "title": "ハーメルンの笛吹き男"
+  },
+  {
+    "id": "the-pig-king-ja",
+    "baseSlug": "the-pig-king",
+    "seoSlug": "the-pig-king",
+    "title": "ブタの王子"
+  },
+  {
+    "id": "the-pink-ja",
+    "baseSlug": "the-pink",
+    "seoSlug": "the-pink",
+    "title": "ピンクの花"
+  },
+  {
+    "id": "the-plaid-trousers-of-mr-raccoon-ja",
+    "baseSlug": "the-plaid-trousers-of-mr-raccoon",
+    "seoSlug": "the-plaid-trousers-of-mr-raccoon",
+    "title": "アライグマさんのチェックのズボン"
+  },
+  {
+    "id": "the-plane-tree-ja",
+    "baseSlug": "the-plane-tree",
+    "seoSlug": "puratanasu-no-ki",
+    "title": "プラタナスの木"
+  },
+  {
+    "id": "the-plant-household-ja",
+    "baseSlug": "the-plant-household",
+    "seoSlug": "the-plant-household",
+    "title": "植物の家族"
+  },
+  {
+    "id": "the-porcupine-and-the-snakes-ja",
+    "baseSlug": "the-porcupine-and-the-snakes",
+    "seoSlug": "the-porcupine-and-the-snakes",
+    "title": "ヤマアラシとヘビたち"
+  },
+  {
+    "id": "the-power-of-fables-ja",
+    "baseSlug": "the-power-of-fables",
+    "seoSlug": "the-power-of-fables",
+    "title": "寓話の力"
+  },
+  {
+    "id": "the-prince-and-the-pauper-ja",
+    "baseSlug": "the-prince-and-the-pauper",
+    "seoSlug": "the-prince-and-the-pauper",
+    "title": "王子と乞食"
+  },
+  {
+    "id": "the-prince-and-the-sphinx-ja",
+    "baseSlug": "the-prince-and-the-sphinx",
+    "seoSlug": "the-prince-and-the-sphinx",
+    "title": "王子とスフィンクス"
+  },
+  {
+    "id": "the-princess-and-the-pea-ja",
+    "baseSlug": "the-princess-and-the-pea",
+    "seoSlug": "endou-mame-no-ue-no-ohimesama",
+    "title": "お姫さまとえんどう豆"
+  },
+  {
+    "id": "the-prodigal-son-ja",
+    "baseSlug": "the-prodigal-son",
+    "seoSlug": "the-prodigal-son",
+    "title": "放蕩息子"
+  },
+  {
+    "id": "the-quack-toad-ja",
+    "baseSlug": "the-quack-toad",
+    "seoSlug": "the-quack-toad",
+    "title": "カエルのクワック"
+  },
+  {
+    "id": "the-queen-of-the-sea-ja",
+    "baseSlug": "the-queen-of-the-sea",
+    "seoSlug": "the-queen-of-the-sea",
+    "title": "海の女王"
+  },
+  {
+    "id": "the-quest-for-mjolnir-ja",
+    "baseSlug": "the-quest-for-mjolnir",
+    "seoSlug": "the-quest-for-mjolnir",
+    "title": "ミョルニルの冒険"
+  },
+  {
+    "id": "the-rabbit-the-weasel-and-the-cat-ja",
+    "baseSlug": "the-rabbit-the-weasel-and-the-cat",
+    "seoSlug": "usagi-to-itachi-to-neko",
+    "title": "ウサギとイタチとネコ"
+  },
+  {
+    "id": "the-rabbits-ears-ja",
+    "baseSlug": "the-rabbits-ears",
+    "seoSlug": "the-rabbits-ears",
+    "title": "うさぎの耳"
+  },
+  {
+    "id": "the-railway-children-ja",
+    "baseSlug": "the-railway-children",
+    "seoSlug": "the-railway-children",
+    "title": "鉄道の子どもたち"
+  },
+  {
+    "id": "the-rain-elves-ja",
+    "baseSlug": "the-rain-elves",
+    "seoSlug": "the-rain-elves",
+    "title": "雨の妖精たち"
+  },
+  {
+    "id": "the-rat-and-the-elephant-ja",
+    "baseSlug": "the-rat-and-the-elephant",
+    "seoSlug": "nezumi-to-zou",
+    "title": "ネズミとゾウ"
+  },
+  {
+    "id": "the-raven-and-the-swan-ja",
+    "baseSlug": "the-raven-and-the-swan",
+    "seoSlug": "the-raven-and-the-swan",
+    "title": "カラスとハクチョウ"
+  },
+  {
+    "id": "the-red-headed-league-ja",
+    "baseSlug": "the-red-headed-league",
+    "seoSlug": "the-red-headed-league",
+    "title": "赤毛連盟"
+  },
+  {
+    "id": "the-remarkable-rocket-ja",
+    "baseSlug": "the-remarkable-rocket",
+    "seoSlug": "chuumoku-subeki-roketto",
+    "title": "素晴らしいロケット：うぬぼれの物語"
+  },
+  {
+    "id": "the-revenge-of-the-fireflies-ja",
+    "baseSlug": "the-revenge-of-the-fireflies",
+    "seoSlug": "the-revenge-of-the-fireflies",
+    "title": "ホタルの復讐"
+  },
+  {
+    "id": "the-revenge-of-the-gnomes-ja",
+    "baseSlug": "the-revenge-of-the-gnomes",
+    "seoSlug": "the-revenge-of-the-gnomes",
+    "title": "ノームたちの復讐"
+  },
+  {
+    "id": "the-riddle-ja",
+    "baseSlug": "the-riddle",
+    "seoSlug": "nazokake",
+    "title": "謎々"
+  },
+  {
+    "id": "the-robber-bridegroom-ja",
+    "baseSlug": "the-robber-bridegroom",
+    "seoSlug": "the-robber-bridegroom",
+    "title": "盗賊の花婿"
+  },
+  {
+    "id": "the-rose-and-the-butterfly-ja",
+    "baseSlug": "the-rose-and-the-butterfly",
+    "seoSlug": "the-rose-and-the-butterfly",
+    "title": "バラとチョウチョウ"
+  },
+  {
+    "id": "the-sabine-women-ja",
+    "baseSlug": "the-sabine-women",
+    "seoSlug": "the-sabine-women",
+    "title": "サビニの女性たち"
+  },
+  {
+    "id": "the-salmon-of-knowledge-ja",
+    "baseSlug": "the-salmon-of-knowledge",
+    "seoSlug": "the-salmon-of-knowledge",
+    "title": "知恵のサーモン"
+  },
+  {
+    "id": "the-sandman-ja",
+    "baseSlug": "the-sandman",
+    "seoSlug": "the-sandman",
+    "title": "砂男: 甘い夢を運ぶ人"
+  },
+  {
+    "id": "the-scarecrow-and-the-tin-woodman-ja",
+    "baseSlug": "the-scarecrow-and-the-tin-woodman",
+    "seoSlug": "the-scarecrow-and-the-tin-woodman",
+    "title": "かかしとブリキの木こり"
+  },
+  {
+    "id": "the-sculptor-and-the-statue-ja",
+    "baseSlug": "the-sculptor-and-the-statue",
+    "seoSlug": "the-sculptor-and-the-statue",
+    "title": "彫刻家とユピテルの像"
+  },
+  {
+    "id": "el-gigante-egoista",
+    "baseSlug": "the-selfish-giant",
+    "seoSlug": "jikochushinteki-na-kyojin",
+    "title": "わがままな巨人と魔法の友情"
+  },
+  {
+    "id": "the-selkie-and-the-fisherman-ja",
+    "baseSlug": "the-selkie-and-the-fisherman",
+    "seoSlug": "the-selkie-and-the-fisherman",
+    "title": "セルキーと漁師"
+  },
+  {
+    "id": "the-serpent-and-the-eagle-ja",
+    "baseSlug": "the-serpent-and-the-eagle",
+    "seoSlug": "the-serpent-and-the-eagle",
+    "title": "ヘビとワシ"
+  },
+  {
+    "id": "the-sheep-and-the-pig-ja",
+    "baseSlug": "the-sheep-and-the-pig",
+    "seoSlug": "hitsuji-to-buta",
+    "title": "ひつじとぶた"
+  },
+  {
+    "id": "the-shepherd-and-the-lion-ja",
+    "baseSlug": "the-shepherd-and-the-lion",
+    "seoSlug": "the-shepherd-and-the-lion",
+    "title": "羊飼いとライオン"
+  },
+  {
+    "id": "the-shepherd-boy-and-the-wolf-ja",
+    "baseSlug": "the-shepherd-boy-and-the-wolf",
+    "seoSlug": "the-shepherd-boy-and-the-wolf",
+    "title": "羊飼いの少年とオオカミ"
+  },
+  {
+    "id": "the-shipwrecked-sailor-ja",
+    "baseSlug": "the-shipwrecked-sailor",
+    "seoSlug": "the-shipwrecked-sailor",
+    "title": "難破した船乗り"
+  },
+  {
+    "id": "the-shoes-that-were-danced-to-pieces-ja",
+    "baseSlug": "the-shoes-that-were-danced-to-pieces",
+    "seoSlug": "the-shoes-that-were-danced-to-pieces",
+    "title": "踊りでボロボロになった靴"
+  },
+  {
+    "id": "the-sick-stag-ja",
+    "baseSlug": "the-sick-stag",
+    "seoSlug": "byouki-no-shika",
+    "title": "病気のシカ"
+  },
+  {
+    "id": "the-singing-bone-ja",
+    "baseSlug": "the-singing-bone",
+    "seoSlug": "the-singing-bone",
+    "title": "歌う骨"
+  },
+  {
+    "id": "the-six-who-went-far-ja",
+    "baseSlug": "the-six-who-went-far",
+    "seoSlug": "the-six-who-went-far",
+    "title": "世界を旅した六人"
+  },
+  {
+    "id": "the-sleeping-apple-ja",
+    "baseSlug": "the-sleeping-apple",
+    "seoSlug": "the-sleeping-apple",
+    "title": "眠れるリンゴ"
+  },
+  {
+    "id": "the-snow-queen-ja",
+    "baseSlug": "the-snow-queen",
+    "seoSlug": "the-snow-queen",
+    "title": "雪の女王"
+  },
+  {
+    "id": "the-spendthrift-and-the-swallow-ja",
+    "baseSlug": "the-spendthrift-and-the-swallow",
+    "seoSlug": "rohi-ka-to-tsubame",
+    "title": "浪費家とツバメ"
+  },
+  {
+    "id": "the-stag-and-his-reflection-ja",
+    "baseSlug": "the-stag-and-his-reflection",
+    "seoSlug": "shika-to-sonohanei",
+    "title": "牡鹿とその映し絵"
+  },
+  {
+    "id": "the-stag-the-sheep-and-the-wolf-ja",
+    "baseSlug": "the-stag-the-sheep-and-the-wolf",
+    "seoSlug": "the-stag-the-sheep-and-the-wolf",
+    "title": "シカ、ヒツジ、そしてオオカミ"
+  },
+  {
+    "id": "the-star-money-ja",
+    "baseSlug": "the-star-money",
+    "seoSlug": "the-star-money",
+    "title": "星のお金"
+  },
+  {
+    "id": "the-steadfast-tin-soldier-ja",
+    "baseSlug": "the-steadfast-tin-soldier",
+    "seoSlug": "the-steadfast-tin-soldier",
+    "title": "ブリキの兵隊：愛と冒険"
+  },
+  {
+    "id": "the-stolen-white-elephant-ja",
+    "baseSlug": "the-stolen-white-elephant",
+    "seoSlug": "the-stolen-white-elephant",
+    "title": "盗まれた白い象"
+  },
+  {
+    "id": "the-story-girl-ja",
+    "baseSlug": "the-story-girl",
+    "seoSlug": "the-story-girl",
+    "title": "物語の少女"
+  },
+  {
+    "id": "the-story-of-achilles-ja",
+    "baseSlug": "the-story-of-achilles",
+    "seoSlug": "the-story-of-achilles",
+    "title": "アキレスの物語: 運命の弱点を持つ英雄"
+  },
+  {
+    "id": "the-story-of-arachne-ja",
+    "baseSlug": "the-story-of-arachne",
+    "seoSlug": "arakune-no-monogatari",
+    "title": "アラクネの物語: 女神に挑んだ織り手"
+  },
+  {
+    "id": "the-story-of-hercules-the-strongest-hero-ja",
+    "baseSlug": "the-story-of-hercules-the-strongest-hero",
+    "seoSlug": "the-story-of-hercules-the-strongest-hero",
+    "title": "ヘラクレスの物語：最強のヒーロー"
+  },
+  {
+    "id": "the-story-of-lazarus-ja",
+    "baseSlug": "the-story-of-lazarus",
+    "seoSlug": "the-story-of-lazarus",
+    "title": "ラザロの物語"
+  },
+  {
+    "id": "the-story-of-medusa-and-perseus-the-hero-and-the-mirror-shield-ja",
+    "baseSlug": "the-story-of-medusa-and-perseus-the-hero-and-the-mirror-shield",
+    "seoSlug": "medusa-perseus-girisha-shinwa",
+    "title": "メデューサとペルセウスの物語：英雄と鏡の盾"
+  },
+  {
+    "id": "the-story-of-night-and-day-ja",
+    "baseSlug": "the-story-of-night-and-day",
+    "seoSlug": "the-story-of-night-and-day",
+    "title": "夜と昼のお話: 星の馬"
+  },
+  {
+    "id": "the-story-of-odysseus-and-the-cyclops-ja",
+    "baseSlug": "the-story-of-odysseus-and-the-cyclops",
+    "seoSlug": "odysseus-to-kykuroposu",
+    "title": "オデュッセウスとサイクロプスの物語: 怪物と「誰でもない者」"
+  },
+  {
+    "id": "the-story-of-pandoras-box-curiosity-and-the-tiny-light-en",
+    "baseSlug": "the-story-of-pandoras-box-curiosity-and-the-tiny-light",
+    "seoSlug": "the-story-of-pandoras-box-curiosity-and-the-tiny-light",
+    "title": "パンドラの箱の物語：好奇心と小さな光"
+  },
+  {
+    "id": "the-story-of-pegasus-ja",
+    "baseSlug": "the-story-of-pegasus",
+    "seoSlug": "the-story-of-pegasus",
+    "title": "ペガサスの物語：翼のある馬と英雄ベレロフォン"
+  },
+  {
+    "id": "the-story-of-persephone-and-hades-ja",
+    "baseSlug": "the-story-of-persephone-and-hades",
+    "seoSlug": "the-story-of-persephone-and-hades",
+    "title": "ペルセポネとハデスの物語"
+  },
+  {
+    "id": "the-story-of-the-treasure-seekers-ja",
+    "baseSlug": "the-story-of-the-treasure-seekers",
+    "seoSlug": "the-story-of-the-treasure-seekers",
+    "title": "宝探しの物語"
+  },
+  {
+    "id": "the-story-of-the-trojan-horse-greatest-trick-ja",
+    "baseSlug": "the-story-of-the-trojan-horse-greatest-trick",
+    "seoSlug": "the-story-of-the-trojan-horse-greatest-trick",
+    "title": "トロイの木馬の物語：歴史上の最大のトリック"
+  },
+  {
+    "id": "the-swallow-and-the-crow-ja",
+    "baseSlug": "the-swallow-and-the-crow",
+    "seoSlug": "the-swallow-and-the-crow",
+    "title": "ツバメとカラス"
+  },
+  {
+    "id": "the-tailor-of-gloucester-ja",
+    "baseSlug": "the-tailor-of-gloucester",
+    "seoSlug": "the-tailor-of-gloucester",
+    "title": "グロスターの仕立て屋"
+  },
+  {
+    "id": "el-cuento-de-perico-el-conejo",
+    "baseSlug": "the-tale-of-peter-rabbit",
+    "seoSlug": "el-cuento-de-perico-el-conejo",
+    "title": "ピーターラビットのおはなし"
+  },
+  {
+    "id": "the-tale-of-samuel-whiskers-ja",
+    "baseSlug": "the-tale-of-samuel-whiskers",
+    "seoSlug": "the-tale-of-samuel-whiskers",
+    "title": "サミュエル・ウィスカーズのお話"
+  },
+  {
+    "id": "the-tale-of-sinuhe-ja",
+    "baseSlug": "the-tale-of-sinuhe",
+    "seoSlug": "the-tale-of-sinuhe",
+    "title": "シヌヘの物語"
+  },
+  {
+    "id": "the-taming-of-the-shrew-ja",
+    "baseSlug": "the-taming-of-the-shrew",
+    "seoSlug": "the-taming-of-the-shrew",
+    "title": "じゃじゃ馬ならし"
+  },
+  {
+    "id": "the-tempest-ja",
+    "baseSlug": "the-tempest",
+    "seoSlug": "the-tempest",
+    "title": "テンペスト：プロスペローの魔法の島"
+  },
+  {
+    "id": "the-ten-commandments-ja",
+    "baseSlug": "the-ten-commandments",
+    "seoSlug": "the-ten-commandments",
+    "title": "十戒：火の山"
+  },
+  {
+    "id": "the-theft-of-iduns-apples-ja",
+    "baseSlug": "the-theft-of-iduns-apples",
+    "seoSlug": "the-theft-of-iduns-apples",
+    "title": "イドゥンのリンゴの盗難"
+  },
+  {
+    "id": "the-three-billy-goats-gruff-ja",
+    "baseSlug": "the-three-billy-goats-gruff",
+    "seoSlug": "the-three-billy-goats-gruff",
+    "title": "三びきのやぎのガラガラドン"
+  },
+  {
+    "id": "the-three-little-pigs-ja",
+    "baseSlug": "the-three-little-pigs",
+    "seoSlug": "the-three-little-pigs",
+    "title": "三匹の子ブタ"
+  },
+  {
+    "id": "the-three-wise-men-ja",
+    "baseSlug": "the-three-wise-men",
+    "seoSlug": "the-three-wise-men",
+    "title": "三人の賢者"
+  },
+  {
+    "id": "the-tinderbox-ja",
+    "baseSlug": "the-tinderbox",
+    "seoSlug": "the-tinderbox",
+    "title": "魔法の火打ち箱"
+  },
+  {
+    "id": "the-tongue-cut-sparrow-ja",
+    "baseSlug": "the-tongue-cut-sparrow",
+    "seoSlug": "shitakiri-suzume",
+    "title": "舌切り雀"
+  },
+  {
+    "id": "the-tooth-mouse-perez-ja",
+    "baseSlug": "the-tooth-mouse-perez",
+    "seoSlug": "ha-no-nezumi-perez",
+    "title": "歯のネズミ：ペレスの秘密の冒険"
+  },
+  {
+    "id": "the-tortoise-and-the-ducks-ja",
+    "baseSlug": "the-tortoise-and-the-ducks",
+    "seoSlug": "kame-to-kamo",
+    "title": "カメとアヒルたち"
+  },
+  {
+    "id": "the-tower-of-babel-ja",
+    "baseSlug": "the-tower-of-babel",
+    "seoSlug": "the-tower-of-babel",
+    "title": "バベルの塔"
+  },
+  {
+    "id": "the-town-mouse-and-the-country-mouse-ja",
+    "baseSlug": "the-town-mouse-and-the-country-mouse",
+    "seoSlug": "tokai-no-nezumi-to-inaka-no-nezumi",
+    "title": "町のネズミと田舎のネズミ"
+  },
+  {
+    "id": "the-trailing-arbutus-ja",
+    "baseSlug": "the-trailing-arbutus",
+    "seoSlug": "the-trailing-arbutus",
+    "title": "トレイリング・アーバタス"
+  },
+  {
+    "id": "the-travelers-and-the-purse-ja",
+    "baseSlug": "the-travelers-and-the-purse",
+    "seoSlug": "the-travelers-and-the-purse",
+    "title": "旅人たちと財布"
+  },
+  {
+    "id": "the-travelers-and-the-sea-ja",
+    "baseSlug": "the-travelers-and-the-sea",
+    "seoSlug": "tabibito-to-umi",
+    "title": "旅人たちと海"
+  },
+  {
+    "id": "the-tree-poulsson-ja",
+    "baseSlug": "the-tree-poulsson",
+    "seoSlug": "the-tree-poulsson",
+    "title": "木"
+  },
+  {
+    "id": "the-twelve-brothers-ja",
+    "baseSlug": "the-twelve-brothers",
+    "seoSlug": "the-twelve-brothers",
+    "title": "十二人の兄弟"
+  },
+  {
+    "id": "the-two-friends-ja",
+    "baseSlug": "the-two-friends",
+    "seoSlug": "the-two-friends",
+    "title": "ふたりの友だち"
+  },
+  {
+    "id": "the-two-goats-ja",
+    "baseSlug": "the-two-goats",
+    "seoSlug": "nihiki-no-yagi",
+    "title": "二匹のヤギ"
+  },
+  {
+    "id": "the-two-pigeons-ja",
+    "baseSlug": "the-two-pigeons",
+    "seoSlug": "the-two-pigeons",
+    "title": "二羽のハト"
+  },
+  {
+    "id": "the-two-pots-ja",
+    "baseSlug": "the-two-pots",
+    "seoSlug": "futatsu-no-tsubo",
+    "title": "ふたつのつぼ"
+  },
+  {
+    "id": "the-ugly-duckling-ja",
+    "baseSlug": "the-ugly-duckling",
+    "seoSlug": "minikui-ahiru-no",
+    "title": "みにくいあひるの子"
+  },
+  {
+    "id": "the-vain-jackdaw-ja",
+    "baseSlug": "the-vain-jackdaw",
+    "seoSlug": "the-vain-jackdaw",
+    "title": "うぬぼれたカササギと借りた羽"
+  },
+  {
+    "id": "the-vain-little-mouse-ja",
+    "baseSlug": "the-vain-little-mouse",
+    "seoSlug": "the-vain-little-mouse",
+    "title": "おしゃれなねずみちゃん"
+  },
+  {
+    "id": "yuu-kan-na-chisana-shitateya",
+    "baseSlug": "the-valiant-little-tailor",
+    "seoSlug": "yuu-kan-na-chisana-shitateya",
+    "title": "勇敢な小さな仕立屋"
+  },
+  {
+    "id": "the-valkyries-ja",
+    "baseSlug": "the-valkyries",
+    "seoSlug": "the-valkyries",
+    "title": "ワルキューレとヴァルハラ"
+  },
+  {
+    "id": "the-velveteen-rabbit-ja",
+    "baseSlug": "the-velveteen-rabbit",
+    "seoSlug": "the-velveteen-rabbit",
+    "title": "ビロードうさぎ"
+  },
+  {
+    "id": "the-voyage-of-bran-ja",
+    "baseSlug": "the-voyage-of-bran",
+    "seoSlug": "the-voyage-of-bran",
+    "title": "ブランの航海"
+  },
+  {
+    "id": "the-war-prayer-ja",
+    "baseSlug": "the-war-prayer",
+    "seoSlug": "the-war-prayer",
+    "title": "戦争の祈り"
+  },
+  {
+    "id": "the-water-bloom-ja",
+    "baseSlug": "the-water-bloom",
+    "seoSlug": "the-water-bloom",
+    "title": "水の花"
+  },
+  {
+    "id": "the-water-of-life-ja",
+    "baseSlug": "the-water-of-life",
+    "seoSlug": "ino-mizu",
+    "title": "命の水"
+  },
+  {
+    "id": "the-wedding-at-cana-ja",
+    "baseSlug": "the-wedding-at-cana",
+    "seoSlug": "the-wedding-at-cana",
+    "title": "カナの婚礼"
+  },
+  {
+    "id": "the-white-cadejo-ja",
+    "baseSlug": "the-white-cadejo",
+    "seoSlug": "the-white-cadejo",
+    "title": "白いカデホ"
+  },
+  {
+    "id": "the-white-snake-ja",
+    "baseSlug": "the-white-snake",
+    "seoSlug": "the-white-snake",
+    "title": "白いヘビ"
+  },
+  {
+    "id": "the-widows-offering-ja",
+    "baseSlug": "the-widows-offering",
+    "seoSlug": "the-widows-offering",
+    "title": "未亡人の捧げもの"
+  },
+  {
+    "id": "the-wild-boar-and-the-fox-ja",
+    "baseSlug": "the-wild-boar-and-the-fox",
+    "seoSlug": "inoshishi-to-kitsune",
+    "title": "イノシシとキツネ"
+  },
+  {
+    "id": "the-wild-swans-ja",
+    "baseSlug": "the-wild-swans",
+    "seoSlug": "the-wild-swans",
+    "title": "野生の白鳥"
+  },
+  {
+    "id": "the-wind-and-the-sun-poulsson-ja",
+    "baseSlug": "the-wind-and-the-sun-poulsson",
+    "seoSlug": "the-wind-and-the-sun-poulsson",
+    "title": "風と太陽"
+  },
+  {
+    "id": "the-winters-tale-ja",
+    "baseSlug": "the-winters-tale",
+    "seoSlug": "the-winters-tale",
+    "title": "冬の物語"
+  },
+  {
+    "id": "the-wise-old-gander-ja",
+    "baseSlug": "the-wise-old-gander",
+    "seoSlug": "the-wise-old-gander",
+    "title": "賢い老ガチョウ"
+  },
+  {
+    "id": "the-wishing-table-gold-ass-cudgel-ja",
+    "baseSlug": "the-wishing-table-gold-ass-cudgel",
+    "seoSlug": "the-wishing-table-gold-ass-cudgel",
+    "title": "願いのテーブル、金のロバ、そして袋の中の棍棒"
+  },
+  {
+    "id": "the-wizard-of-oz-ja",
+    "baseSlug": "the-wizard-of-oz",
+    "seoSlug": "o-zu-no-ma-hou-tu-kai",
+    "title": "オズの魔法使い"
+  },
+  {
+    "id": "the-wolf-and-his-shadow-ja",
+    "baseSlug": "the-wolf-and-his-shadow",
+    "seoSlug": "ookami-to-sonokage",
+    "title": "オオカミとその影"
+  },
+  {
+    "id": "the-wolf-and-the-ass-ja",
+    "baseSlug": "the-wolf-and-the-ass",
+    "seoSlug": "ookami-to-roba",
+    "title": "オオカミとロバ"
+  },
+  {
+    "id": "the-wolf-and-the-crane-ja",
+    "baseSlug": "the-wolf-and-the-crane",
+    "seoSlug": "ookami-to-tsuru",
+    "title": "オオカミとツル"
+  },
+  {
+    "id": "the-wolf-and-the-goat-ja",
+    "baseSlug": "the-wolf-and-the-goat",
+    "seoSlug": "ookami-to-yagi",
+    "title": "オオカミとヤギ"
+  },
+  {
+    "id": "the-wolf-and-the-house-dog-ja",
+    "baseSlug": "the-wolf-and-the-house-dog",
+    "seoSlug": "ookami-to-ieinu",
+    "title": "オオカミと家のイヌ"
+  },
+  {
+    "id": "the-wolf-and-the-kid-ja",
+    "baseSlug": "the-wolf-and-the-kid",
+    "seoSlug": "ookami-to-koyagi",
+    "title": "オオカミと子ヤギ"
+  },
+  {
+    "id": "the-wolf-and-the-lamb-ja",
+    "baseSlug": "the-wolf-and-the-lamb",
+    "seoSlug": "ookami-to-kohitsuji",
+    "title": "オオカミと子羊"
+  },
+  {
+    "id": "the-wolf-and-the-lean-dog-ja",
+    "baseSlug": "the-wolf-and-the-lean-dog",
+    "seoSlug": "ookami-to-yaseta-inu",
+    "title": "オオカミとやせた犬"
+  },
+  {
+    "id": "the-wolf-and-the-lion-ja",
+    "baseSlug": "the-wolf-and-the-lion",
+    "seoSlug": "ookami-to-raion",
+    "title": "オオカミとライオン"
+  },
+  {
+    "id": "the-wolf-and-the-seven-young-kids-ja",
+    "baseSlug": "the-wolf-and-the-seven-young-kids",
+    "seoSlug": "the-wolf-and-the-seven-young-kids",
+    "title": "オオカミと七匹の子ヤギたち"
+  },
+  {
+    "id": "the-wolf-and-the-sheep-ja",
+    "baseSlug": "the-wolf-and-the-sheep",
+    "seoSlug": "ookami-to-hitsuji",
+    "title": "オオカミとヒツジ"
+  },
+  {
+    "id": "the-wolf-and-the-shepherd-ja",
+    "baseSlug": "the-wolf-and-the-shepherd",
+    "seoSlug": "ookami-to-hitsujikai",
+    "title": "オオカミと羊飼い"
+  },
+  {
+    "id": "the-wolf-in-sheeps-clothing-ja",
+    "baseSlug": "the-wolf-in-sheeps-clothing",
+    "seoSlug": "the-wolf-in-sheeps-clothing",
+    "title": "羊の皮をかぶったオオカミ"
+  },
+  {
+    "id": "the-wolf-the-kid-and-the-goat-ja",
+    "baseSlug": "the-wolf-the-kid-and-the-goat",
+    "seoSlug": "the-wolf-the-kid-and-the-goat",
+    "title": "オオカミ、子ヤギ、そしてヤギ"
+  },
+  {
+    "id": "the-wolves-and-the-sheep-ja",
+    "baseSlug": "the-wolves-and-the-sheep",
+    "seoSlug": "the-wolves-and-the-sheep",
+    "title": "オオカミと羊たち"
+  },
+  {
+    "id": "the-wonderful-musician-ja",
+    "baseSlug": "the-wonderful-musician",
+    "seoSlug": "the-wonderful-musician",
+    "title": "素晴らしい音楽家"
+  },
+  {
+    "id": "the-young-crab-and-his-mother-ja",
+    "baseSlug": "the-young-crab-and-his-mother",
+    "seoSlug": "wakai-kani-to-kare-no-haha",
+    "title": "若いカニとお母さん"
+  },
+  {
+    "id": "the-young-king-ja",
+    "baseSlug": "the-young-king",
+    "seoSlug": "wakaki-ou",
+    "title": "若き王"
+  },
+  {
+    "id": "theseus-and-the-minotaur-terror-in-the-labyrinth-ja",
+    "baseSlug": "theseus-and-the-minotaur-terror-in-the-labyrinth",
+    "seoSlug": "theseus-minotauros-girisya-shinwa",
+    "title": "テセウスとミノタウロス：迷宮の恐怖"
+  },
+  {
+    "id": "thor-and-the-giants-ja",
+    "baseSlug": "thor-and-the-giants",
+    "seoSlug": "thor-and-the-giants",
+    "title": "トールと巨人たち"
+  },
+  {
+    "id": "thoth-and-the-gift-of-writing-ja",
+    "baseSlug": "thoth-and-the-gift-of-writing",
+    "seoSlug": "thoth-and-the-gift-of-writing",
+    "title": "トートと書くことの贈り物"
+  },
+  {
+    "id": "three-bullocks-and-a-lion-ja",
+    "baseSlug": "three-bullocks-and-a-lion",
+    "seoSlug": "three-bullocks-and-a-lion",
+    "title": "三頭の牛とライオン"
+  },
+  {
+    "id": "three-princes-ja",
+    "baseSlug": "three-princes",
+    "seoSlug": "three-princes",
+    "title": "三人の王子と王女"
+  },
+  {
+    "id": "thumbelina-ja",
+    "baseSlug": "thumbelina",
+    "seoSlug": "thumbelina",
+    "title": "おやゆび姫"
+  },
+  {
+    "id": "tiktok-and-the-nome-king-ja",
+    "baseSlug": "tiktok-and-the-nome-king",
+    "seoSlug": "tiktok-and-the-nome-king",
+    "title": "ティックトックとノーム王"
+  },
+  {
+    "id": "timun-mas-y-el-entrenador-de-madera-ja",
+    "baseSlug": "timun-mas-y-el-entrenador-de-madera",
+    "seoSlug": "timun-mas-y-el-entrenador-de-madera",
+    "title": "ティムン・マスと木のトレーナー"
+  },
+  {
+    "id": "toads-and-diamonds-ja",
+    "baseSlug": "toads-and-diamonds",
+    "seoSlug": "toads-and-diamonds",
+    "title": "ヒキガエルとダイヤモンド"
+  },
+  {
+    "id": "tom-kitten-ja",
+    "baseSlug": "tom-kitten",
+    "seoSlug": "tom-kitten",
+    "title": "トム・キトンのお話"
+  },
+  {
+    "id": "tom-sawyer-detective-ja",
+    "baseSlug": "tom-sawyer-detective",
+    "seoSlug": "tom-sawyer-detective",
+    "title": "トム・ソーヤー、名探偵"
+  },
+  {
+    "id": "tom-thumb-ja",
+    "baseSlug": "tom-thumb",
+    "seoSlug": "tom-samu",
+    "title": "おやゆびトムの冒険"
+  },
+  {
+    "id": "toomai-of-the-elephants-ja",
+    "baseSlug": "toomai-of-the-elephants",
+    "seoSlug": "toomai-of-the-elephants",
+    "title": "象のトゥーマイ"
+  },
+  {
+    "id": "tung-tung-sahur-ja",
+    "baseSlug": "tung-tung-sahur",
+    "seoSlug": "tung-tung-sahur",
+    "title": "ワールドカップの太鼓：トゥング・トゥング・サフールの物語"
+  },
+  {
+    "id": "tung-tung-sahur-pandilla-caos-ja",
+    "baseSlug": "tung-tung-sahur-pandilla-caos",
+    "seoSlug": "tung-tung-sahur-pandilla-caos",
+    "title": "トゥン・トゥン・サフールとカオスの仲間たちの物語"
+  },
+  {
+    "id": "twelfth-night-ja",
+    "baseSlug": "twelfth-night",
+    "seoSlug": "twelfth-night",
+    "title": "十二夜"
+  },
+  {
+    "id": "twenty-thousand-leagues-under-the-sea-ja",
+    "baseSlug": "twenty-thousand-leagues-under-the-sea",
+    "seoSlug": "twenty-thousand-leagues-under-the-sea",
+    "title": "海底二万里"
+  },
+  {
+    "id": "two-bad-mice-ja",
+    "baseSlug": "two-bad-mice",
+    "seoSlug": "two-bad-mice",
+    "title": "二匹のわんぱくなネズミのお話"
+  },
+  {
+    "id": "two-travelers-and-a-bear-ja",
+    "baseSlug": "two-travelers-and-a-bear",
+    "seoSlug": "futari-no-tabibito-to-kuma",
+    "title": "二人の旅人とクマ"
+  },
+  {
+    "id": "urashima-taro-ja",
+    "baseSlug": "urashima-taro",
+    "seoSlug": "urashima-taro",
+    "title": "浦島太郎"
+  },
+  {
+    "id": "uriko-hime-ja",
+    "baseSlug": "uriko-hime",
+    "seoSlug": "uriko-hime",
+    "title": "ウリコ姫"
+  },
+  {
+    "id": "vitoria-regia-ja",
+    "baseSlug": "vitoria-regia",
+    "seoSlug": "vitoria-regia",
+    "title": "ビトリア・レジア: 星から花になった物語"
+  },
+  {
+    "id": "walking-on-water-ja",
+    "baseSlug": "walking-on-water",
+    "seoSlug": "walking-on-water",
+    "title": "水の上を歩く"
+  },
+  {
+    "id": "what-the-clock-told-dolly-ja",
+    "baseSlug": "what-the-clock-told-dolly",
+    "seoSlug": "what-the-clock-told-dolly",
+    "title": "時計がドリーに教えてくれたこと"
+  },
+  {
+    "id": "white-fang-ja",
+    "baseSlug": "white-fang",
+    "seoSlug": "white-fang",
+    "title": "ホワイトファング"
+  },
+  {
+    "id": "winnie-the-pooh-ja",
+    "baseSlug": "winnie-the-pooh",
+    "seoSlug": "winnie-the-pooh",
+    "title": "くまのプーさん"
+  },
+  {
+    "id": "winnie-the-pooh-honey-trap-ja",
+    "baseSlug": "winnie-the-pooh-honey-trap",
+    "seoSlug": "kuma-no-pu-san-to-hani-torappu",
+    "title": "ウィニー・ザ・プーとハニートラップ：きついすき間の物語"
+  },
+  {
+    "id": "yamata-no-orochi-ja",
+    "baseSlug": "yamata-no-orochi",
+    "seoSlug": "yamata-no-orochi",
+    "title": "ヤマタノオロチ"
+  },
+  {
+    "id": "yggdrasil-the-world-tree-ja",
+    "baseSlug": "yggdrasil-the-world-tree",
+    "seoSlug": "yggdrasil-the-world-tree",
+    "title": "ユグドラシル: 九つの世界"
+  },
+  {
+    "id": "yuki-onna-ja",
+    "baseSlug": "yuki-onna",
+    "seoSlug": "yuki-onna",
+    "title": "雪女"
+  },
+  {
+    "id": "zacchaeus-the-tax-collector-ja",
+    "baseSlug": "zacchaeus-the-tax-collector",
+    "seoSlug": "zacchaeus-the-tax-collector",
+    "title": "税金取りのザッカイ"
+  }
+]

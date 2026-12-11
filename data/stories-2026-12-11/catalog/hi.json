@@ -1,0 +1,3704 @@
+[
+  {
+    "id": "a-childs-dream-of-a-star-hi",
+    "baseSlug": "a-childs-dream-of-a-star",
+    "seoSlug": "a-childs-dream-of-a-star",
+    "title": "एक बच्चे का तारा सपना"
+  },
+  {
+    "id": "a-christmas-carol-hi",
+    "baseSlug": "a-christmas-carol",
+    "seoSlug": "a-christmas-carol",
+    "title": "एक क्रिसमस कैरल"
+  },
+  {
+    "id": "a-dogs-tale-hi",
+    "baseSlug": "a-dogs-tale",
+    "seoSlug": "a-dogs-tale",
+    "title": "एक कुत्ते की कहानी"
+  },
+  {
+    "id": "a-horses-tale-hi",
+    "baseSlug": "a-horses-tale",
+    "seoSlug": "a-horses-tale",
+    "title": "एक घोड़े की कहानी"
+  },
+  {
+    "id": "a-midsummer-nights-dream-hi",
+    "baseSlug": "a-midsummer-nights-dream",
+    "seoSlug": "a-midsummer-nights-dream",
+    "title": "एक जादुई रात का सपना"
+  },
+  {
+    "id": "a-raven-and-a-swan-hi",
+    "baseSlug": "a-raven-and-a-swan",
+    "seoSlug": "ek-kaua-aur-ek-hans",
+    "title": "एक कौआ और एक हंस"
+  },
+  {
+    "id": "a-scandal-in-bohemia-hi",
+    "baseSlug": "a-scandal-in-bohemia",
+    "seoSlug": "a-scandal-in-bohemia",
+    "title": "बोहेमिया में एक कांड"
+  },
+  {
+    "id": "a-study-in-scarlet-hi",
+    "baseSlug": "a-study-in-scarlet",
+    "seoSlug": "a-study-in-scarlet",
+    "title": "एक स्कारलेट में अध्ययन"
+  },
+  {
+    "id": "a-tale-of-two-cities-hi",
+    "baseSlug": "a-tale-of-two-cities",
+    "seoSlug": "a-tale-of-two-cities",
+    "title": "दो शहरों की कहानी"
+  },
+  {
+    "id": "abraham-and-the-stars-hi",
+    "baseSlug": "abraham-and-the-stars",
+    "seoSlug": "abraham-and-the-stars",
+    "title": "अब्राहम और तारे: महान यात्रा"
+  },
+  {
+    "id": "adam-and-eve-in-the-garden-hi",
+    "baseSlug": "adam-and-eve-in-the-garden",
+    "seoSlug": "adam-and-eve-in-the-garden",
+    "title": "एडम और ईव स्वर्ग के बगीचे में"
+  },
+  {
+    "id": "aladdin-hi",
+    "baseSlug": "aladdin",
+    "seoSlug": "aladdin",
+    "title": "अलादीन और जादुई चिराग"
+  },
+  {
+    "id": "ali-baba-hi",
+    "baseSlug": "ali-baba",
+    "seoSlug": "ali-baba",
+    "title": "अली बाबा और चालीस चोर"
+  },
+  {
+    "id": "alice-in-wonderland-hi",
+    "baseSlug": "alice-in-wonderland",
+    "seoSlug": "adbhut-desh-mein-alice",
+    "title": "अलिसा का जादुई संसार"
+  },
+  {
+    "id": "anansi-and-the-sky-gods-stories-hi",
+    "baseSlug": "anansi-and-the-sky-gods-stories",
+    "seoSlug": "anansi-and-the-sky-gods-stories",
+    "title": "अनांसी और आकाश देवता की कहानियाँ"
+  },
+  {
+    "id": "anne-of-avonlea-hi",
+    "baseSlug": "anne-of-avonlea",
+    "seoSlug": "anne-of-avonlea",
+    "title": "एवोनली की ऐनी"
+  },
+  {
+    "id": "anne-of-green-gables-hi",
+    "baseSlug": "anne-of-green-gables",
+    "seoSlug": "anne-of-green-gables",
+    "title": "ग्रीन गैबल्स की ऐनी"
+  },
+  {
+    "id": "annie-oakley-hi",
+    "baseSlug": "annie-oakley",
+    "seoSlug": "annie-oakley",
+    "title": "एनी ओकली: लड़की जो कभी नहीं चूकी"
+  },
+  {
+    "id": "anubis-and-the-scales-of-truth-hi",
+    "baseSlug": "anubis-and-the-scales-of-truth",
+    "seoSlug": "anubis-and-the-scales-of-truth",
+    "title": "अनुबिस और सत्य का तराजू"
+  },
+  {
+    "id": "apollo-and-daphne-hi",
+    "baseSlug": "apollo-and-daphne",
+    "seoSlug": "apollo-and-daphne",
+    "title": "अपोलो और डैफनी"
+  },
+  {
+    "id": "around-the-world-in-eighty-days-hi",
+    "baseSlug": "around-the-world-in-eighty-days",
+    "seoSlug": "around-the-world-in-eighty-days",
+    "title": "अस्सी दिनों में दुनिया की सैर"
+  },
+  {
+    "id": "arpa-de-luna-hi",
+    "baseSlug": "arpa-de-luna",
+    "seoSlug": "chand-ki-veena",
+    "title": "चाँद की वीणा"
+  },
+  {
+    "id": "artemis-and-her-silver-bow-hi",
+    "baseSlug": "artemis-and-her-silver-bow",
+    "seoSlug": "artemis-and-her-silver-bow",
+    "title": "आर्टेमिस और उसकी चांदी की धनुष"
+  },
+  {
+    "id": "as-you-like-it-hi",
+    "baseSlug": "as-you-like-it",
+    "seoSlug": "jaisa-aap-chahen",
+    "title": "जैसा तुम चाहो"
+  },
+  {
+    "id": "atalanta-the-swift-huntress-hi",
+    "baseSlug": "atalanta-the-swift-huntress",
+    "seoSlug": "atalanta-the-swift-huntress",
+    "title": "अटलांटा: तेज शिकारी"
+  },
+  {
+    "id": "athena-and-poseidon-the-gift-for-athens-hi",
+    "baseSlug": "athena-and-poseidon-the-gift-for-athens",
+    "seoSlug": "athena-and-poseidon-the-gift-for-athens",
+    "title": "एथेना और पोसाइडन: एथेंस के लिए उपहार"
+  },
+  {
+    "id": "baby-hermes-and-apollos-cattle-hi",
+    "baseSlug": "baby-hermes-and-apollos-cattle",
+    "seoSlug": "baby-hermes-and-apollos-cattle",
+    "title": "शिशु हर्मीस और अपोलो की गायें"
+  },
+  {
+    "id": "baby-moses-in-the-river-hi",
+    "baseSlug": "baby-moses-in-the-river",
+    "seoSlug": "baby-moses-in-the-river",
+    "title": "नदी में छोटा मोसेस"
+  },
+  {
+    "id": "baldur-the-beautiful-hi",
+    "baseSlug": "baldur-the-beautiful",
+    "seoSlug": "baldur-the-beautiful",
+    "title": "सुंदर बाल्डर"
+  },
+  {
+    "id": "bastet-the-cat-goddess-hi",
+    "baseSlug": "bastet-the-cat-goddess",
+    "seoSlug": "bastet-the-cat-goddess",
+    "title": "बास्टेट: बिल्ली की देवी"
+  },
+  {
+    "id": "beauty-and-the-beast-hi",
+    "baseSlug": "beauty-and-the-beast",
+    "seoSlug": "beauty-and-the-beast",
+    "title": "सौंदर्य और दानव"
+  },
+  {
+    "id": "becquer-master-perez-the-organist-hi",
+    "baseSlug": "becquer-master-perez-the-organist",
+    "seoSlug": "becquer-master-perez-the-organist",
+    "title": "मास्टर पेरेज़, ऑर्गन वादक"
+  },
+  {
+    "id": "becquer-the-gnome-hi",
+    "baseSlug": "becquer-the-gnome",
+    "seoSlug": "becquer-the-gnome",
+    "title": "मोंकायो का ग्नोम"
+  },
+  {
+    "id": "becquer-the-green-eyes-hi",
+    "baseSlug": "becquer-the-green-eyes",
+    "seoSlug": "becquer-the-green-eyes",
+    "title": "फव्वारे की हरी आँखें"
+  },
+  {
+    "id": "becquer-the-moonbeam-hi",
+    "baseSlug": "becquer-the-moonbeam",
+    "seoSlug": "becquer-the-moonbeam",
+    "title": "चाँदनी की किरण"
+  },
+  {
+    "id": "becquer-the-moorish-cave-hi",
+    "baseSlug": "becquer-the-moorish-cave",
+    "seoSlug": "becquer-the-moorish-cave",
+    "title": "मूरिश राजकुमारी की गुफा"
+  },
+  {
+    "id": "becquer-the-white-doe-hi",
+    "baseSlug": "becquer-the-white-doe",
+    "seoSlug": "becquer-the-white-doe",
+    "title": "सफेद हिरणी"
+  },
+  {
+    "id": "bellerophon-and-the-chimera-hi",
+    "baseSlug": "bellerophon-and-the-chimera",
+    "seoSlug": "bellerophon-and-the-chimera",
+    "title": "बेलरोफ़ोन और काइमेरा"
+  },
+  {
+    "id": "belling-the-cat-hi",
+    "baseSlug": "belling-the-cat",
+    "seoSlug": "billi-ko-ghanti-bandhna",
+    "title": "बिल्ली की घंटी"
+  },
+  {
+    "id": "benjamin-bunny-hi",
+    "baseSlug": "benjamin-bunny",
+    "seoSlug": "benjamin-bunny",
+    "title": "बेंजामिन बनी की कहानी"
+  },
+  {
+    "id": "bluebeard-hi",
+    "baseSlug": "bluebeard",
+    "seoSlug": "bluebeard",
+    "title": "बार्बा नीला"
+  },
+  {
+    "id": "body-without-soul-hi",
+    "baseSlug": "body-without-soul",
+    "seoSlug": "body-without-soul",
+    "title": "बिना आत्मा का शरीर"
+  },
+  {
+    "id": "boitata-hi",
+    "baseSlug": "boitata",
+    "seoSlug": "boitata",
+    "title": "बोइताता: अग्नि नाग"
+  },
+  {
+    "id": "boto-cor-de-rosa-hi",
+    "baseSlug": "boto-cor-de-rosa",
+    "seoSlug": "boto-cor-de-rosa",
+    "title": "बोटो गुलाबी डॉल्फिन: अमेज़न नदी की कहानी"
+  },
+  {
+    "id": "brigid-and-the-eternal-flame-hi",
+    "baseSlug": "brigid-and-the-eternal-flame",
+    "seoSlug": "brigid-and-the-eternal-flame",
+    "title": "ब्रिजिड और अनंत ज्योति"
+  },
+  {
+    "id": "buchettino-hi",
+    "baseSlug": "buchettino",
+    "seoSlug": "buchettino",
+    "title": "बुचेट्टिनो"
+  },
+  {
+    "id": "bumba-meu-boi-hi",
+    "baseSlug": "bumba-meu-boi",
+    "seoSlug": "bumba-meu-boi",
+    "title": "बुम्बा मेउ बोई: बैल जो फिर से जीवित हुआ"
+  },
+  {
+    "id": "bunbuku-chagama-hi",
+    "baseSlug": "bunbuku-chagama",
+    "seoSlug": "bunbuku-chagama",
+    "title": "भाग्यशाली चाय की केतली"
+  },
+  {
+    "id": "caipora-hi",
+    "baseSlug": "caipora",
+    "seoSlug": "caipora",
+    "title": "कैपोरा: जंगल का जंगली रक्षक"
+  },
+  {
+    "id": "campanas-lejanas-hi",
+    "baseSlug": "campanas-lejanas",
+    "seoSlug": "door-ki-ghantiyan",
+    "title": "दूर की घंटियाँ"
+  },
+  {
+    "id": "captain-stormalong-hi",
+    "baseSlug": "captain-stormalong",
+    "seoSlug": "captain-stormalong",
+    "title": "कैप्टन स्टॉर्मअलॉन्ग: विशाल नाविक"
+  },
+  {
+    "id": "cat-and-mouse-partners-hi",
+    "baseSlug": "cat-and-mouse-partners",
+    "seoSlug": "cat-and-mouse-partners",
+    "title": "बिल्ली और चूहा: एक मीठी साझेदारी"
+  },
+  {
+    "id": "cinderella-hi",
+    "baseSlug": "cinderella",
+    "seoSlug": "sindrela",
+    "title": "सिंड्रेला"
+  },
+  {
+    "id": "clarinete-al-anochecer-hi",
+    "baseSlug": "clarinete-al-anochecer",
+    "seoSlug": "sandhya-ki-shehnai",
+    "title": "संध्या की क्लैरिनेट"
+  },
+  {
+    "id": "clever-else-hi",
+    "baseSlug": "clever-else",
+    "seoSlug": "clever-else",
+    "title": "चतुर एल्से"
+  },
+  {
+    "id": "cu-chulainn-the-hound-of-ulster-hi",
+    "baseSlug": "cu-chulainn-the-hound-of-ulster",
+    "seoSlug": "cu-chulainn-the-hound-of-ulster",
+    "title": "कु चुलैन: अल्स्टर का हाउंड"
+  },
+  {
+    "id": "cuca-hi",
+    "baseSlug": "cuca",
+    "seoSlug": "cuca",
+    "title": "कूका: मगरमच्छ जो किसी को डरा नहीं सका"
+  },
+  {
+    "id": "cuerdas-de-terciopelo-hi",
+    "baseSlug": "cuerdas-de-terciopelo",
+    "seoSlug": "makhmali-taar",
+    "title": "मख़मली तार"
+  },
+  {
+    "id": "curupira-hi",
+    "baseSlug": "curupira",
+    "seoSlug": "curupira",
+    "title": "कुरुपीरा: जंगल का रक्षक"
+  },
+  {
+    "id": "dame-crickets-story-hi",
+    "baseSlug": "dame-crickets-story",
+    "seoSlug": "dame-crickets-story",
+    "title": "डेम क्रिकेट की कहानी"
+  },
+  {
+    "id": "daniel-in-the-lions-den-hi",
+    "baseSlug": "daniel-in-the-lions-den",
+    "seoSlug": "daniel-in-the-lions-den",
+    "title": "डैनियल और शेरों की गुफा"
+  },
+  {
+    "id": "david-and-goliath-hi",
+    "baseSlug": "david-and-goliath",
+    "seoSlug": "david-and-goliath",
+    "title": "दाऊद और गोलियत"
+  },
+  {
+    "id": "david-copperfield-hi",
+    "baseSlug": "david-copperfield",
+    "seoSlug": "david-copperfield",
+    "title": "डेविड कॉपरफील्ड"
+  },
+  {
+    "id": "david-the-shepherd-boy-hi",
+    "baseSlug": "david-the-shepherd-boy",
+    "seoSlug": "david-the-shepherd-boy",
+    "title": "दाऊद चरवाहा लड़का और उसकी वीणा"
+  },
+  {
+    "id": "don-quixote-cave-of-montesinos-hi",
+    "baseSlug": "don-quixote-cave-of-montesinos",
+    "seoSlug": "don-quixote-cave-of-montesinos",
+    "title": "डॉन क्विजोटे और मोंटेसिनोस की गुफा"
+  },
+  {
+    "id": "don-quixote-clavileno-hi",
+    "baseSlug": "don-quixote-clavileno",
+    "seoSlug": "don-quixote-clavileno",
+    "title": "डॉन क्विक्सोट और क्लाविलेनो की उड़ान"
+  },
+  {
+    "id": "don-quixote-dulcinea-hi",
+    "baseSlug": "don-quixote-dulcinea",
+    "seoSlug": "don-quixote-dulcinea",
+    "title": "डॉन क्विज़ोटे और राजकुमारी डुलसीनेआ"
+  },
+  {
+    "id": "don-quixote-enchanted-inn-hi",
+    "baseSlug": "don-quixote-enchanted-inn",
+    "seoSlug": "don-quixote-enchanted-inn",
+    "title": "डॉन क्विज़ोटे और जादुई सराय"
+  },
+  {
+    "id": "don-quixote-helmet-of-mambrino-hi",
+    "baseSlug": "don-quixote-helmet-of-mambrino",
+    "seoSlug": "don-quixote-helmet-of-mambrino",
+    "title": "डॉन क्विजोट और माम्ब्रिनो का हेलमेट"
+  },
+  {
+    "id": "don-quixote-island-of-sancho-hi",
+    "baseSlug": "don-quixote-island-of-sancho",
+    "seoSlug": "don-quixote-island-of-sancho",
+    "title": "डॉन क्विज़ोटे और सांचो का द्वीप"
+  },
+  {
+    "id": "don-quixote-magic-potion-hi",
+    "baseSlug": "don-quixote-magic-potion",
+    "seoSlug": "don-quixote-magic-potion",
+    "title": "डॉन क्विक्सोट और जादुई औषधि"
+  },
+  {
+    "id": "don-quixote-puppet-show-hi",
+    "baseSlug": "don-quixote-puppet-show",
+    "seoSlug": "don-quixote-puppet-show",
+    "title": "डॉन क्विज़ोटे और मासे पेड्रो का कठपुतली शो"
+  },
+  {
+    "id": "don-quixote-return-home-hi",
+    "baseSlug": "don-quixote-return-home",
+    "seoSlug": "don-quixote-return-home",
+    "title": "डॉन क्विजोटे घर लौटता है"
+  },
+  {
+    "id": "don-quixote-rocinante-hi",
+    "baseSlug": "don-quixote-rocinante",
+    "seoSlug": "don-quixote-rocinante",
+    "title": "डॉन क्विज़ोटे और रोसिनांटे"
+  },
+  {
+    "id": "don-quixote-sheep-army-hi",
+    "baseSlug": "don-quixote-sheep-army",
+    "seoSlug": "don-quixote-sheep-army",
+    "title": "डॉन क्विजोटे और भेड़ों की सेना"
+  },
+  {
+    "id": "don-quixote-the-fulling-mills-hi",
+    "baseSlug": "don-quixote-the-fulling-mills",
+    "seoSlug": "don-quixote-the-fulling-mills",
+    "title": "डॉन क्विक्सोट और रहस्यमयी रात की आवाज़ें"
+  },
+  {
+    "id": "don-quixote-the-lions-hi",
+    "baseSlug": "don-quixote-the-lions",
+    "seoSlug": "don-quixote-the-lions",
+    "title": "डॉन क्विज़ोटे और शेर"
+  },
+  {
+    "id": "don-quixote-windmills-hi",
+    "baseSlug": "don-quixote-windmills",
+    "seoSlug": "don-quixote-windmills",
+    "title": "डॉन क्विजोट और पवनचक्कियाँ"
+  },
+  {
+    "id": "donkeyskin-hi",
+    "baseSlug": "donkeyskin",
+    "seoSlug": "donkeyskin",
+    "title": "गधाचर्म"
+  },
+  {
+    "id": "echo-and-narcissus-story-greek-mythology-hi",
+    "baseSlug": "echo-and-narcissus-story-greek-mythology",
+    "seoSlug": "echo-aur-narcissus-ki-kahani",
+    "title": "इको और नार्सिसस की कहानी: जुनून और खोई हुई आवाज़ों की कथा"
+  },
+  {
+    "id": "edith-and-the-bees-hi",
+    "baseSlug": "edith-and-the-bees",
+    "seoSlug": "edith-and-the-bees",
+    "title": "एडिथ और मधुमक्खियाँ"
+  },
+  {
+    "id": "eeyore-loses-a-tail-hi",
+    "baseSlug": "eeyore-loses-a-tail",
+    "seoSlug": "eeyore-loses-a-tail",
+    "title": "ईयोरी की पूंछ खो गई और पूह ने उसे ढूंढ लिया"
+  },
+  {
+    "id": "el-dorado-hi",
+    "baseSlug": "el-dorado",
+    "seoSlug": "el-dorado",
+    "title": "एल डोराडो: गुआटाविटा का सुनहरा आदमी"
+  },
+  {
+    "id": "el-kancil-y-los-cocodrilos-hi",
+    "baseSlug": "el-kancil-y-los-cocodrilos",
+    "seoSlug": "el-kancil-y-los-cocodrilos",
+    "title": "कंचिल, मगरमच्छ और बॉन्क्स का पुल"
+  },
+  {
+    "id": "elephant-child-hi",
+    "baseSlug": "elephant-child",
+    "seoSlug": "hathi-ka-baccha",
+    "title": "हाथी का बच्चा"
+  },
+  {
+    "id": "elijah-and-the-chariot-of-fire-hi",
+    "baseSlug": "elijah-and-the-chariot-of-fire",
+    "seoSlug": "elijah-and-the-chariot-of-fire",
+    "title": "एलिय्याह और अग्नि रथ"
+  },
+  {
+    "id": "emborg-and-the-animals-hi",
+    "baseSlug": "emborg-and-the-animals",
+    "seoSlug": "emborg-and-the-animals",
+    "title": "एमबॉर्ग और जानवर"
+  },
+  {
+    "id": "emily-of-new-moon-hi",
+    "baseSlug": "emily-of-new-moon",
+    "seoSlug": "emily-of-new-moon",
+    "title": "न्यू मून की एमिली"
+  },
+  {
+    "id": "estrellas-de-cristal-hi",
+    "baseSlug": "estrellas-de-cristal",
+    "seoSlug": "crystal-sitare",
+    "title": "स्फटिक तारे"
+  },
+  {
+    "id": "extracts-from-adams-diary-hi",
+    "baseSlug": "extracts-from-adams-diary",
+    "seoSlug": "extracts-from-adams-diary",
+    "title": "आदम की डायरी से अंश"
+  },
+  {
+    "id": "faithful-johannes-hi",
+    "baseSlug": "faithful-johannes",
+    "seoSlug": "faithful-johannes",
+    "title": "वफादार योहान्स"
+  },
+  {
+    "id": "fearless-giovanni-hi",
+    "baseSlug": "fearless-giovanni",
+    "seoSlug": "fearless-giovanni",
+    "title": "निर्भीक जियोवानी"
+  },
+  {
+    "id": "finn-maccool-and-the-giants-causeway-hi",
+    "baseSlug": "finn-maccool-and-the-giants-causeway",
+    "seoSlug": "finn-maccool-and-the-giants-causeway",
+    "title": "फिन मैककूल और द जायंट्स कॉजवे"
+  },
+  {
+    "id": "fisherman-genie-hi",
+    "baseSlug": "fisherman-genie",
+    "seoSlug": "fisherman-genie",
+    "title": "मछुआरा और जिन्न"
+  },
+  {
+    "id": "fitchers-bird-hi",
+    "baseSlug": "fitchers-bird",
+    "seoSlug": "fitchers-bird",
+    "title": "फिचर का पक्षी"
+  },
+  {
+    "id": "five-children-and-it-hi",
+    "baseSlug": "five-children-and-it",
+    "seoSlug": "five-children-and",
+    "title": "पाँच बच्चे और वो"
+  },
+  {
+    "id": "five-weeks-in-a-balloon-hi",
+    "baseSlug": "five-weeks-in-a-balloon",
+    "seoSlug": "five-weeks-in-a-balloon",
+    "title": "गुब्बारे में पाँच हफ्ते"
+  },
+  {
+    "id": "flauta-del-bosque-hi",
+    "baseSlug": "flauta-del-bosque",
+    "seoSlug": "van-ki-bansuri",
+    "title": "वन की बाँसुरी"
+  },
+  {
+    "id": "frau-trude-hi",
+    "baseSlug": "frau-trude",
+    "seoSlug": "frau-trude",
+    "title": "फ्राउ ट्रूड"
+  },
+  {
+    "id": "freya-and-the-brisingamen-hi",
+    "baseSlug": "freya-and-the-brisingamen",
+    "seoSlug": "freya-and-the-brisingamen",
+    "title": "फ्रेया और ब्रिसिंगामेन हार"
+  },
+  {
+    "id": "from-the-earth-to-the-moon-hi",
+    "baseSlug": "from-the-earth-to-the-moon",
+    "seoSlug": "from-the-earth-to-the-moon",
+    "title": "पृथ्वी से चाँद तक"
+  },
+  {
+    "id": "george-washington-cherry-tree-hi",
+    "baseSlug": "george-washington-cherry-tree",
+    "seoSlug": "george-washington-cherry-tree",
+    "title": "जॉर्ज वाशिंगटन और चेरी का पेड़"
+  },
+  {
+    "id": "goldilocks-hi",
+    "baseSlug": "goldilocks",
+    "seoSlug": "goldilocks",
+    "title": "गोल्डीलॉक्स और तीन भालू"
+  },
+  {
+    "id": "great-expectations-hi",
+    "baseSlug": "great-expectations",
+    "seoSlug": "great-expectations",
+    "title": "उम्मीदों की ऊँचाइयाँ"
+  },
+  {
+    "id": "griselda-hi",
+    "baseSlug": "griselda",
+    "seoSlug": "griselda",
+    "title": "ग्रिसेल्डा"
+  },
+  {
+    "id": "gulliver-brobdingnag-hi",
+    "baseSlug": "gulliver-brobdingnag",
+    "seoSlug": "gulliver-brobdingnag",
+    "title": "विशालकायों की भूमि"
+  },
+  {
+    "id": "gullivers-travels-lilliput-hi",
+    "baseSlug": "gullivers-travels-lilliput",
+    "seoSlug": "gullivers-travels-lilliput",
+    "title": "गुलिवर की यात्राएँ: लिलिपुट का विशाल मानव"
+  },
+  {
+    "id": "hamlet-hi",
+    "baseSlug": "hamlet",
+    "seoSlug": "hamlet",
+    "title": "डेनमार्क का राजकुमार हैमलेट"
+  },
+  {
+    "id": "hansel-and-gretel-hi",
+    "baseSlug": "hansel-and-gretel",
+    "seoSlug": "hansel-aur-gretel",
+    "title": "हैंसल और ग्रेटल: घर की ओर सफर"
+  },
+  {
+    "id": "hapi-and-the-gift-of-the-nile-hi",
+    "baseSlug": "hapi-and-the-gift-of-the-nile",
+    "seoSlug": "hapi-and-the-gift-of-the-nile",
+    "title": "हापी और नील नदी का उपहार"
+  },
+  {
+    "id": "happy-prince-hi",
+    "baseSlug": "happy-prince",
+    "seoSlug": "happy-prince",
+    "title": "खुशहाल राजकुमार"
+  },
+  {
+    "id": "horatius-at-the-bridge-hi",
+    "baseSlug": "horatius-at-the-bridge",
+    "seoSlug": "horatius-at-the-bridge",
+    "title": "होरासियो पुल पर"
+  },
+  {
+    "id": "horus-and-the-battle-for-egypt-hi",
+    "baseSlug": "horus-and-the-battle-for-egypt",
+    "seoSlug": "horus-and-the-battle-for-egypt",
+    "title": "होरस और मिस्र की लड़ाई"
+  },
+  {
+    "id": "how-odin-got-wisdom-hi",
+    "baseSlug": "how-odin-got-wisdom",
+    "seoSlug": "how-odin-got-wisdom",
+    "title": "ओडिन ने कैसे पाई अपनी बुद्धिमत्ता"
+  },
+  {
+    "id": "how-the-beans-came-up-hi",
+    "baseSlug": "how-the-beans-came-up",
+    "seoSlug": "how-the-beans-came-up",
+    "title": "बीन्स कैसे उगे"
+  },
+  {
+    "id": "how-the-camel-got-his-hump-hi",
+    "baseSlug": "how-the-camel-got-his-hump",
+    "seoSlug": "how-the-camel-got-his-hump",
+    "title": "ऊंट को कैसे मिला उसका कूबड़"
+  },
+  {
+    "id": "how-the-fairies-borrowed-the-moon-hi",
+    "baseSlug": "how-the-fairies-borrowed-the-moon",
+    "seoSlug": "how-the-fairies-borrowed-the-moon",
+    "title": "कैसे परियों ने चाँद उधार लिया"
+  },
+  {
+    "id": "how-the-goblins-were-out-tricked-hi",
+    "baseSlug": "how-the-goblins-were-out-tricked",
+    "seoSlug": "how-the-goblins-were-out-tricked",
+    "title": "कैसे गोब्लिन्स को मात मिली"
+  },
+  {
+    "id": "how-the-leopard-got-his-spots-hi",
+    "baseSlug": "how-the-leopard-got-his-spots",
+    "seoSlug": "how-the-leopard-got-his-spots",
+    "title": "तेंदुए को कैसे मिले उसके धब्बे"
+  },
+  {
+    "id": "how-the-rhinoceros-got-his-skin-hi",
+    "baseSlug": "how-the-rhinoceros-got-his-skin",
+    "seoSlug": "how-the-rhinoceros-got-his-skin",
+    "title": "गैंडे की खाल कैसे झुर्रीदार हुई"
+  },
+  {
+    "id": "how-the-whale-got-his-throat-hi",
+    "baseSlug": "how-the-whale-got-his-throat",
+    "seoSlug": "how-the-whale-got-his-throat",
+    "title": "व्हेल को गला कैसे मिला"
+  },
+  {
+    "id": "how-west-wind-helped-dandelion-hi",
+    "baseSlug": "how-west-wind-helped-dandelion",
+    "seoSlug": "how-west-wind-helped-dandelion",
+    "title": "पश्चिमी हवा ने डैन्डेलियन की मदद की"
+  },
+  {
+    "id": "icarus-the-boy-who-touched-the-sun-hi",
+    "baseSlug": "icarus-the-boy-who-touched-the-sun",
+    "seoSlug": "icarus-suraj-ko-chhune-wala-ladka",
+    "title": "इकारस: वह लड़का जिसने सूरज को छुआ"
+  },
+  {
+    "id": "ice-out-now-hi",
+    "baseSlug": "ice-out-now",
+    "seoSlug": "ice-out-now",
+    "title": "अब बर्फ को बाहर करो"
+  },
+  {
+    "id": "in-search-of-the-castaways-hi",
+    "baseSlug": "in-search-of-the-castaways",
+    "seoSlug": "in-search-of-the-castaways",
+    "title": "गुमशुदा नाविकों की खोज में"
+  },
+  {
+    "id": "iron-hans-hi",
+    "baseSlug": "iron-hans",
+    "seoSlug": "iron-hans",
+    "title": "लौह हंस"
+  },
+  {
+    "id": "isis-and-osiris-hi",
+    "baseSlug": "isis-and-osiris",
+    "seoSlug": "isis-and-osiris",
+    "title": "आइसीस और ओसाइरिस"
+  },
+  {
+    "id": "issun-boshi-hi",
+    "baseSlug": "issun-boshi",
+    "seoSlug": "issun-boshi",
+    "title": "इशुन-बोशी (एक इंच का लड़का)"
+  },
+  {
+    "id": "jack-and-the-beanstalk-hi",
+    "baseSlug": "jack-and-the-beanstalk",
+    "seoSlug": "jack-and-the-beanstalk",
+    "title": "जैक और जादुई बीनस्टॉक"
+  },
+  {
+    "id": "jack-pumpkinhead-and-the-sawhorse-hi",
+    "baseSlug": "jack-pumpkinhead-and-the-sawhorse",
+    "seoSlug": "jack-pumpkinhead-and-the-sawhorse",
+    "title": "जैक कद्दूहेड और लकड़ी का घोड़ा"
+  },
+  {
+    "id": "jacob-and-esau-hi",
+    "baseSlug": "jacob-and-esau",
+    "seoSlug": "jacob-and-esau",
+    "title": "जैकब और एसाव: जुड़वां भाई"
+  },
+  {
+    "id": "jacobs-ladder-hi",
+    "baseSlug": "jacobs-ladder",
+    "seoSlug": "jacobs-ladder",
+    "title": "जैकब की सीढ़ी: स्वर्ग का सपना"
+  },
+  {
+    "id": "jason-argonauts-golden-fleece-hi",
+    "baseSlug": "jason-argonauts-golden-fleece",
+    "seoSlug": "jeson-aur-argonots-swarn-urn-ki-khoj",
+    "title": "जेसन और अर्जोनॉट्स: स्वर्ण ऊन की खोज"
+  },
+  {
+    "id": "jemima-puddle-duck-hi",
+    "baseSlug": "jemima-puddle-duck",
+    "seoSlug": "jemima-puddle-duck",
+    "title": "जेमिमा पडल-डक की कहानी"
+  },
+  {
+    "id": "jesus-and-the-children-hi",
+    "baseSlug": "jesus-and-the-children",
+    "seoSlug": "jesus-and-the-children",
+    "title": "यीशु और बच्चे"
+  },
+  {
+    "id": "jesus-calms-the-storm-hi",
+    "baseSlug": "jesus-calms-the-storm",
+    "seoSlug": "jesus-calms-the-storm",
+    "title": "यीशु ने तूफान को शांत किया"
+  },
+  {
+    "id": "john-henry-hi",
+    "baseSlug": "john-henry",
+    "seoSlug": "john-henry",
+    "title": "जॉन हेनरी, स्टील-ड्राइविंग मैन"
+  },
+  {
+    "id": "johnny-appleseed-hi",
+    "baseSlug": "johnny-appleseed",
+    "seoSlug": "johnny-appleseed",
+    "title": "जॉनी एपलसीड"
+  },
+  {
+    "id": "jonah-and-the-whale-hi",
+    "baseSlug": "jonah-and-the-whale",
+    "seoSlug": "jonah-and-the-whale",
+    "title": "योना और व्हेल"
+  },
+  {
+    "id": "josephs-coat-of-many-colors-hi",
+    "baseSlug": "josephs-coat-of-many-colors",
+    "seoSlug": "josephs-coat-of-many-colors",
+    "title": "जोसेफ का रंग-बिरंगा कोट"
+  },
+  {
+    "id": "journey-to-the-center-of-the-earth-hi",
+    "baseSlug": "journey-to-the-center-of-the-earth",
+    "seoSlug": "journey-to-the-center-of-the-earth",
+    "title": "पृथ्वी के केंद्र की यात्रा"
+  },
+  {
+    "id": "juan-sin-miedo-hi",
+    "baseSlug": "juan-sin-miedo",
+    "seoSlug": "wah-ladka-jo-dar-seekhne-nikla",
+    "title": "जुआन बिना डर के"
+  },
+  {
+    "id": "jupiter-and-the-monkey-hi",
+    "baseSlug": "jupiter-and-the-monkey",
+    "seoSlug": "jupiter-and-the-monkey",
+    "title": "जुपिटर और बंदर"
+  },
+  {
+    "id": "kachi-kachi-yama-hi",
+    "baseSlug": "kachi-kachi-yama",
+    "seoSlug": "kachi-kachi-yama",
+    "title": "कच्ची-कच्ची यामा (कड़कड़ाता पहाड़)"
+  },
+  {
+    "id": "kaguya-hime-hi",
+    "baseSlug": "kaguya-hime",
+    "seoSlug": "kaguya-hime",
+    "title": "कागुया-हिमे (राजकुमारी कागुया की कथा)"
+  },
+  {
+    "id": "kasa-jizo-hi",
+    "baseSlug": "kasa-jizo",
+    "seoSlug": "kasa-jizo",
+    "title": "तिनके की टोपी वाला जिजो"
+  },
+  {
+    "id": "keloglan-hi",
+    "baseSlug": "keloglan",
+    "seoSlug": "keloglan",
+    "title": "केलोगलान और सुनहरी मछली"
+  },
+  {
+    "id": "king-arthur-sword-in-the-stone-hi",
+    "baseSlug": "king-arthur-sword-in-the-stone",
+    "seoSlug": "king-arthur-sword-in-the-stone",
+    "title": "राजा आर्थर की कहानी: वह लड़का जो राजा बनेगा"
+  },
+  {
+    "id": "king-lear-and-his-three-daughters-hi",
+    "baseSlug": "king-lear-and-his-three-daughters",
+    "seoSlug": "raja-lear-aur-uski-teen-betiyan",
+    "title": "राजा लियर और उसकी तीन बेटियाँ"
+  },
+  {
+    "id": "king-midas-golden-touch-hi",
+    "baseSlug": "king-midas-golden-touch",
+    "seoSlug": "king-midas-golden-touch",
+    "title": "राजा मिडास की कहानी: सुनहरी छुअन का श्राप"
+  },
+  {
+    "id": "king-thrushbeard-hi",
+    "baseSlug": "king-thrushbeard",
+    "seoSlug": "king-thrushbeard",
+    "title": "राजा थ्रशबीयर्ड"
+  },
+  {
+    "id": "kintaro-hi",
+    "baseSlug": "kintaro",
+    "seoSlug": "kintaro",
+    "title": "किन्तारो (सुनहरा लड़का)"
+  },
+  {
+    "id": "kobutori-jiisan-hi",
+    "baseSlug": "kobutori-jiisan",
+    "seoSlug": "kobutori-jiisan",
+    "title": "बूढ़े आदमी की गुम हुई गांठ"
+  },
+  {
+    "id": "la-caja-de-musica-hi",
+    "baseSlug": "la-caja-de-musica",
+    "seoSlug": "music-box",
+    "title": "संगीत पेटी"
+  },
+  {
+    "id": "lazarillo-de-tormes-hi",
+    "baseSlug": "lazarillo-de-tormes",
+    "seoSlug": "lazarillo-de-tormes",
+    "title": "लाज़ारिलो दे टोर्मेस की रोमांचक कहानियाँ"
+  },
+  {
+    "id": "legend-of-guarana-hi",
+    "baseSlug": "legend-of-guarana",
+    "seoSlug": "legend-of-guarana",
+    "title": "गुआराना की कथा"
+  },
+  {
+    "id": "legend-of-sleepy-hollow-hi",
+    "baseSlug": "legend-of-sleepy-hollow",
+    "seoSlug": "legend-of-sleepy-hollow",
+    "title": "स्लीपी हॉलो की कहानी"
+  },
+  {
+    "id": "little-gustava-and-her-animals-hi",
+    "baseSlug": "little-gustava-and-her-animals",
+    "seoSlug": "little-gustava-and-her-animals",
+    "title": "छोटी गुस्तावा और उसके जानवर"
+  },
+  {
+    "id": "little-red-riding-hood-hi",
+    "baseSlug": "little-red-riding-hood",
+    "seoSlug": "little-red-riding-hood",
+    "title": "लाल टोपी वाली बच्ची"
+  },
+  {
+    "id": "loki-and-the-dwarves-treasures-hi",
+    "baseSlug": "loki-and-the-dwarves-treasures",
+    "seoSlug": "loki-and-the-dwarves-treasures",
+    "title": "लोकी और बौनों के खजाने"
+  },
+  {
+    "id": "mabel-on-midsummer-day-hi",
+    "baseSlug": "mabel-on-midsummer-day",
+    "seoSlug": "mabel-on-midsummer-day",
+    "title": "मिडसमर डे पर माबेल"
+  },
+  {
+    "id": "macbeth-hi",
+    "baseSlug": "macbeth",
+    "seoSlug": "macbeth",
+    "title": "मैकबेथ, साहसी योद्धा"
+  },
+  {
+    "id": "magic-for-marigold-hi",
+    "baseSlug": "magic-for-marigold",
+    "seoSlug": "magic-for-marigold",
+    "title": "गेंदे के लिए जादू"
+  },
+  {
+    "id": "magic-horse-hi",
+    "baseSlug": "magic-horse",
+    "seoSlug": "magic-horse",
+    "title": "जादुई घोड़ा"
+  },
+  {
+    "id": "malin-kundang-y-el-bate-del-karma-hi",
+    "baseSlug": "malin-kundang-y-el-bate-del-karma",
+    "seoSlug": "malin-kundang-y-el-bate-del-karma",
+    "title": "मलिन कुंडंग और कर्मा का डंडा"
+  },
+  {
+    "id": "manco-capac-and-mama-ocllo-hi",
+    "baseSlug": "manco-capac-and-mama-ocllo",
+    "seoSlug": "manco-capac-and-mama-ocllo",
+    "title": "मान्को कपाक और मामा ओक्लो"
+  },
+  {
+    "id": "mar-en-calma-hi",
+    "baseSlug": "mar-en-calma",
+    "seoSlug": "shant-samudra",
+    "title": "शांत समुद्र"
+  },
+  {
+    "id": "master-of-the-world-hi",
+    "baseSlug": "master-of-the-world",
+    "seoSlug": "master-of-the-world",
+    "title": "दुनिया का मालिक"
+  },
+  {
+    "id": "master-pfriem-hi",
+    "baseSlug": "master-pfriem",
+    "seoSlug": "ustaad-pfriem",
+    "title": "मास्टर प्रीम की कहानी"
+  },
+  {
+    "id": "maya-labyrinth-of-time-mirrors-hi",
+    "baseSlug": "maya-labyrinth-of-time-mirrors",
+    "seoSlug": "maya-labyrinth-of-time-mirrors",
+    "title": "माया और समय के आईनों की भूलभुलैया"
+  },
+  {
+    "id": "mercury-and-the-woodman-hi",
+    "baseSlug": "mercury-and-the-woodman",
+    "seoSlug": "markyur-aur-lakdahara",
+    "title": "मर्करी और लकड़हारा"
+  },
+  {
+    "id": "michael-strogoff-hi",
+    "baseSlug": "michael-strogoff",
+    "seoSlug": "michael-strogoff",
+    "title": "माइकल स्ट्रोगोफ़: ज़ार का संदेशवाहक"
+  },
+  {
+    "id": "momotaro-hi",
+    "baseSlug": "momotaro",
+    "seoSlug": "momotaro",
+    "title": "मॉमोतारो (आड़ू लड़का)"
+  },
+  {
+    "id": "moses-and-the-burning-bush-hi",
+    "baseSlug": "moses-and-the-burning-bush",
+    "seoSlug": "moses-and-the-burning-bush",
+    "title": "मूसा और जलती झाड़ी"
+  },
+  {
+    "id": "moses-and-the-red-sea-hi",
+    "baseSlug": "moses-and-the-red-sea",
+    "seoSlug": "moses-and-the-red-sea",
+    "title": "मूसा और लाल सागर"
+  },
+  {
+    "id": "mother-hulda-hi",
+    "baseSlug": "mother-hulda",
+    "seoSlug": "mother-hulda",
+    "title": "माँ हुल्दा"
+  },
+  {
+    "id": "mowglis-brothers-hi",
+    "baseSlug": "mowglis-brothers",
+    "seoSlug": "mowglis-brothers",
+    "title": "मोगली के भाई"
+  },
+  {
+    "id": "mr-bears-farewell-party-hi",
+    "baseSlug": "mr-bears-farewell-party",
+    "seoSlug": "mr-bears-farewell-party",
+    "title": "श्रीमान भालू की विदाई पार्टी"
+  },
+  {
+    "id": "mr-fox-cuts-the-cottontails-hi",
+    "baseSlug": "mr-fox-cuts-the-cottontails",
+    "seoSlug": "mr-fox-cuts-the-cottontails",
+    "title": "मिस्टर फॉक्स ने काटे कॉटनटेल्स"
+  },
+  {
+    "id": "mr-jeremy-fisher-hi",
+    "baseSlug": "mr-jeremy-fisher",
+    "seoSlug": "mr-jeremy-fisher",
+    "title": "श्रीमान जेरमी फिशर की कहानी"
+  },
+  {
+    "id": "mrs-tiggy-winkle-hi",
+    "baseSlug": "mrs-tiggy-winkle",
+    "seoSlug": "mrs-tiggy-winkle",
+    "title": "मिसेज़ टिग्गी-विंकल की कहानी"
+  },
+  {
+    "id": "mulan-hi",
+    "baseSlug": "mulan",
+    "seoSlug": "mulan",
+    "title": "मुलान"
+  },
+  {
+    "id": "negrinho-do-pastoreio-hi",
+    "baseSlug": "negrinho-do-pastoreio",
+    "seoSlug": "negrinho-do-pastoreio",
+    "title": "नेग्रिन्हो दो पास्तोरेयो: खोई हुई चीजें ढूंढने वाला लड़का"
+  },
+  {
+    "id": "nero-at-the-bakery-hi",
+    "baseSlug": "nero-at-the-bakery",
+    "seoSlug": "nero-at-the-bakery",
+    "title": "बेकरी में नीरो"
+  },
+  {
+    "id": "noahs-ark-hi",
+    "baseSlug": "noahs-ark",
+    "seoSlug": "noahs-ark",
+    "title": "नोआ की नौका"
+  },
+  {
+    "id": "noche-de-guitarra-hi",
+    "baseSlug": "noche-de-guitarra",
+    "seoSlug": "gitar-ki-raat",
+    "title": "गिटार की रात"
+  },
+  {
+    "id": "odin-and-the-ravens-hi",
+    "baseSlug": "odin-and-the-ravens",
+    "seoSlug": "odin-and-the-ravens",
+    "title": "ओडिन और कौवे"
+  },
+  {
+    "id": "odysseus-and-the-bag-of-winds-hi",
+    "baseSlug": "odysseus-and-the-bag-of-winds",
+    "seoSlug": "odysseus-and-the-bag-of-winds",
+    "title": "ओडीसियस और हवाओं की थैली"
+  },
+  {
+    "id": "odysseus-and-the-sirens-hi",
+    "baseSlug": "odysseus-and-the-sirens",
+    "seoSlug": "odysseus-and-the-sirens",
+    "title": "ओडिसियस और सायरन"
+  },
+  {
+    "id": "odysseus-returns-to-ithaca-hi",
+    "baseSlug": "odysseus-returns-to-ithaca",
+    "seoSlug": "odysseus-returns-to-ithaca",
+    "title": "ओडीसियस की इथाका वापसी"
+  },
+  {
+    "id": "oisin-and-the-land-of-youth-hi",
+    "baseSlug": "oisin-and-the-land-of-youth",
+    "seoSlug": "oisin-and-the-land-of-youth",
+    "title": "ओइसिन और युवा भूमि"
+  },
+  {
+    "id": "old-sultan-hi",
+    "baseSlug": "old-sultan",
+    "seoSlug": "old-sultan",
+    "title": "पुराना सुल्तान"
+  },
+  {
+    "id": "oliver-twist-hi",
+    "baseSlug": "oliver-twist",
+    "seoSlug": "oliver-twist",
+    "title": "ओलिवर ट्विस्ट"
+  },
+  {
+    "id": "omusubi-kororin-hi",
+    "baseSlug": "omusubi-kororin",
+    "seoSlug": "omusubi-kororin",
+    "title": "लुढ़कता चावल का गोला"
+  },
+  {
+    "id": "orpheus-and-eurydice-hi",
+    "baseSlug": "orpheus-and-eurydice",
+    "seoSlug": "orfiyas-aur-yuridis",
+    "title": "ओरफियस और यूरिडाइस की कहानी: एक प्रेम जो मृत्यु को चुनौती देता है"
+  },
+  {
+    "id": "our-ladys-child-hi",
+    "baseSlug": "our-ladys-child",
+    "seoSlug": "our-ladys-child",
+    "title": "हमारी देवी का बालक"
+  },
+  {
+    "id": "ozma-and-the-little-wizard-hi",
+    "baseSlug": "ozma-and-the-little-wizard",
+    "seoSlug": "ozma-and-the-little-wizard",
+    "title": "ओज़्मा और छोटा जादूगर"
+  },
+  {
+    "id": "paul-bunyan-hi",
+    "baseSlug": "paul-bunyan",
+    "seoSlug": "paul-bunyan",
+    "title": "पॉल बनियन और बेब, नीला बैल"
+  },
+  {
+    "id": "pegasus-poulsson-hi",
+    "baseSlug": "pegasus-poulsson",
+    "seoSlug": "pegasus-poulsson",
+    "title": "पंखों वाला घोड़ा पेगासस"
+  },
+  {
+    "id": "peter-pan-hi",
+    "baseSlug": "peter-pan",
+    "seoSlug": "peter-pan",
+    "title": "पीटर पैन"
+  },
+  {
+    "id": "phaethon-and-the-sun-chariot-hi",
+    "baseSlug": "phaethon-and-the-sun-chariot",
+    "seoSlug": "phaethon-and-the-sun-chariot",
+    "title": "फैथन और सूर्य रथ"
+  },
+  {
+    "id": "piano-de-medianoche-hi",
+    "baseSlug": "piano-de-medianoche",
+    "seoSlug": "aadhi-raat-ka-piano",
+    "title": "आधी रात का पियानो"
+  },
+  {
+    "id": "piglet-meets-a-heffalump-hi",
+    "baseSlug": "piglet-meets-a-heffalump",
+    "seoSlug": "piglet-meets-a-heffalump",
+    "title": "पिगलेट की मुलाकात एक एफलेंट से"
+  },
+  {
+    "id": "pinocchio-and-the-shark-who-boxed-hi",
+    "baseSlug": "pinocchio-and-the-shark-who-boxed",
+    "seoSlug": "pinocchio-and-tralalero-tralala-the-boxing-shark",
+    "title": "पिनोकियो और बॉक्सिंग शार्क"
+  },
+  {
+    "id": "pinocchio-becomes-real-hi",
+    "baseSlug": "pinocchio-becomes-real",
+    "seoSlug": "pinocchio-becomes-real",
+    "title": "पिनोकियो बना एक असली लड़का"
+  },
+  {
+    "id": "pinocchio-blue-fairy-hi",
+    "baseSlug": "pinocchio-blue-fairy",
+    "seoSlug": "pinocchio-blue-fairy",
+    "title": "नीली परी"
+  },
+  {
+    "id": "pinocchio-donkey-transformation-hi",
+    "baseSlug": "pinocchio-donkey-transformation",
+    "seoSlug": "pinocchio-donkey-transformation",
+    "title": "गधे का रूपांतरण"
+  },
+  {
+    "id": "pinocchio-fox-and-cat-hi",
+    "baseSlug": "pinocchio-fox-and-cat",
+    "seoSlug": "pinocchio-fox-and-cat",
+    "title": "लोमड़ी और बिल्ली"
+  },
+  {
+    "id": "pinocchio-gepetto-workshop-hi",
+    "baseSlug": "pinocchio-gepetto-workshop",
+    "seoSlug": "pinocchio-gepetto-workshop",
+    "title": "जेपेटो की कार्यशाला"
+  },
+  {
+    "id": "pinocchio-growing-nose-hi",
+    "baseSlug": "pinocchio-growing-nose",
+    "seoSlug": "pinocchio-growing-nose",
+    "title": "बढ़ती हुई नाक"
+  },
+  {
+    "id": "pinocchio-inside-the-whale-hi",
+    "baseSlug": "pinocchio-inside-the-whale",
+    "seoSlug": "pinocchio-inside-the-whale",
+    "title": "व्हेल के अंदर"
+  },
+  {
+    "id": "pinocchio-land-of-toys-hi",
+    "baseSlug": "pinocchio-land-of-toys",
+    "seoSlug": "pinocchio-land-of-toys",
+    "title": "खिलौनों की भूमि"
+  },
+  {
+    "id": "pinocchio-school-days-hi",
+    "baseSlug": "pinocchio-school-days",
+    "seoSlug": "pinocchio-school-days",
+    "title": "स्कूल के दिन"
+  },
+  {
+    "id": "pinocchio-talking-cricket-hi",
+    "baseSlug": "pinocchio-talking-cricket",
+    "seoSlug": "pinocchio-talking-cricket",
+    "title": "बोलता हुआ झींगुर"
+  },
+  {
+    "id": "pocahontas-hi",
+    "baseSlug": "pocahontas",
+    "seoSlug": "pocahontas",
+    "title": "दो दुनियाओं के बीच पुल: पोकोहोंटस"
+  },
+  {
+    "id": "prometheus-en",
+    "baseSlug": "prometheus",
+    "seoSlug": "prometheus",
+    "title": "प्रोमेथियस की कहानी: वह टाइटन जिसने मानवता के लिए अग्नि चुराई"
+  },
+  {
+    "id": "pucks-mischief-in-the-magic-forest-hi",
+    "baseSlug": "pucks-mischief-in-the-magic-forest",
+    "seoSlug": "pucks-mischief-in-the-magic-forest",
+    "title": "जादुई जंगल में पुक की शरारत"
+  },
+  {
+    "id": "puss-in-boots-hi",
+    "baseSlug": "puss-in-boots",
+    "seoSlug": "puss-in-boots",
+    "title": "जूतों वाली बिल्ली"
+  },
+  {
+    "id": "queen-esther-saves-her-people-hi",
+    "baseSlug": "queen-esther-saves-her-people",
+    "seoSlug": "queen-esther-saves-her-people",
+    "title": "रानी एस्तेर ने अपने लोगों को बचाया"
+  },
+  {
+    "id": "quetzalcoatl-and-the-maize-hi",
+    "baseSlug": "quetzalcoatl-and-the-maize",
+    "seoSlug": "quetzalcoatl-and-the-maize",
+    "title": "क्वेटज़लकोआटल और मक्का"
+  },
+  {
+    "id": "ra-and-the-sun-boat-hi",
+    "baseSlug": "ra-and-the-sun-boat",
+    "seoSlug": "ra-and-the-sun-boat",
+    "title": "रा और सूर्य नौका"
+  },
+  {
+    "id": "ragnarok-hi",
+    "baseSlug": "ragnarok",
+    "seoSlug": "ragnarok",
+    "title": "राग्नारोक: देवताओं का अंत"
+  },
+  {
+    "id": "rapunzel-hi",
+    "baseSlug": "rapunzel",
+    "seoSlug": "rapunzel",
+    "title": "रापुंजल"
+  },
+  {
+    "id": "rikki-tikki-tavi-hi",
+    "baseSlug": "rikki-tikki-tavi",
+    "seoSlug": "rikki-tikki-tavi",
+    "title": "रिक्की-टिक्की-टावी"
+  },
+  {
+    "id": "rip-van-winkle-hi",
+    "baseSlug": "rip-van-winkle",
+    "seoSlug": "rip-van-winkle",
+    "title": "रिप वैन विंकल"
+  },
+  {
+    "id": "riquet-with-the-tuft-hi",
+    "baseSlug": "riquet-with-the-tuft",
+    "seoSlug": "riquet-with-the-tuft",
+    "title": "टफ्ट वाला रिकेट"
+  },
+  {
+    "id": "robin-hood-hero-of-sherwood-forest-hi",
+    "baseSlug": "robin-hood-hero-of-sherwood-forest",
+    "seoSlug": "robin-hood-hero-of-sherwood-forest",
+    "title": "शेरवुड वन का नायक: रॉबिन हुड"
+  },
+  {
+    "id": "robur-the-conqueror-hi",
+    "baseSlug": "robur-the-conqueror",
+    "seoSlug": "robur-the-conqueror",
+    "title": "विजेता रोबुर"
+  },
+  {
+    "id": "romeo-and-juliet-hi",
+    "baseSlug": "romeo-and-juliet",
+    "seoSlug": "romeo-and-juliet",
+    "title": "रोमियो और जूलियट"
+  },
+  {
+    "id": "romulus-and-remus-hi",
+    "baseSlug": "romulus-and-remus",
+    "seoSlug": "romulus-and-remus",
+    "title": "रोमुलस और रेमुस"
+  },
+  {
+    "id": "rumpelstiltskin-hi",
+    "baseSlug": "rumpelstiltskin",
+    "seoSlug": "rumpelstiltskin",
+    "title": "रम्पिलस्टिल्ट्सकिन: जादुई बौना"
+  },
+  {
+    "id": "ruth-and-naomi-hi",
+    "baseSlug": "ruth-and-naomi",
+    "seoSlug": "ruth-and-naomi",
+    "title": "रूथ और नाओमी"
+  },
+  {
+    "id": "saci-perere-hi",
+    "baseSlug": "saci-perere",
+    "seoSlug": "saci-perere",
+    "title": "सासी-पेरेरे: एक टांग वाला शैतान"
+  },
+  {
+    "id": "sannen-netaro-hi",
+    "baseSlug": "sannen-netaro",
+    "seoSlug": "sannen-netaro",
+    "title": "नेटारो, वह लड़का जो तीन साल तक सोता रहा"
+  },
+  {
+    "id": "scheherazade-hi",
+    "baseSlug": "scheherazade",
+    "seoSlug": "1001",
+    "title": "शेहेरज़ाद और 1001 रातें"
+  },
+  {
+    "id": "sekhmet-and-the-red-lake-hi",
+    "baseSlug": "sekhmet-and-the-red-lake",
+    "seoSlug": "sekhmet-and-the-red-lake",
+    "title": "सेखमेट और लाल झील"
+  },
+  {
+    "id": "sigurd-the-dragon-slayer-hi",
+    "baseSlug": "sigurd-the-dragon-slayer",
+    "seoSlug": "sigurd-the-dragon-slayer",
+    "title": "सिगर्ड और ड्रैगन फाफनिर"
+  },
+  {
+    "id": "silver-blaze-hi",
+    "baseSlug": "silver-blaze",
+    "seoSlug": "silver-blaze",
+    "title": "सिल्वर ब्लेज़"
+  },
+  {
+    "id": "sinbad-the-sailor-hi",
+    "baseSlug": "sinbad-the-sailor",
+    "seoSlug": "sinbad-the-sailor",
+    "title": "सिनबाद नाविक: सात समुद्रों की कहानी"
+  },
+  {
+    "id": "sisyphus-hi",
+    "baseSlug": "sisyphus",
+    "seoSlug": "sisyphus",
+    "title": "सिसिफस की कहानी: देवताओं को मात देने वाला व्यक्ति"
+  },
+  {
+    "id": "sleeping-beauty-hi",
+    "baseSlug": "sleeping-beauty",
+    "seoSlug": "sleeping-beauty",
+    "title": "सोई हुई सुंदरी"
+  },
+  {
+    "id": "sleeping-beauty-little-briar-rose-hi",
+    "baseSlug": "sleeping-beauty-little-briar-rose",
+    "seoSlug": "sleeping-beauty-little-briar-rose",
+    "title": "सोई हुई सुंदर राजकुमारी"
+  },
+  {
+    "id": "snow-white-hi",
+    "baseSlug": "snow-white",
+    "seoSlug": "snow-white",
+    "title": "स्नो व्हाइट"
+  },
+  {
+    "id": "spring-and-her-helpers-hi",
+    "baseSlug": "spring-and-her-helpers",
+    "seoSlug": "spring-and-her-helpers",
+    "title": "वसंत और उसके सहायक"
+  },
+  {
+    "id": "squirrel-nutkin-hi",
+    "baseSlug": "squirrel-nutkin",
+    "seoSlug": "squirrel-nutkin",
+    "title": "गिलहरी नटकिन की कहानी"
+  },
+  {
+    "id": "straw-coal-and-bean-hi",
+    "baseSlug": "straw-coal-and-bean",
+    "seoSlug": "straw-coal-and-bean",
+    "title": "तिनका, कोयला, और सेम की कहानी"
+  },
+  {
+    "id": "tanabata-hi",
+    "baseSlug": "tanabata",
+    "seoSlug": "tanabata",
+    "title": "तानाबाता (सितारों का त्योहार)"
+  },
+  {
+    "id": "the-acorn-and-the-pumpkin-hi",
+    "baseSlug": "the-acorn-and-the-pumpkin",
+    "seoSlug": "the-acorn-and-the-pumpkin",
+    "title": "बलूत और कद्दू"
+  },
+  {
+    "id": "the-adventure-of-the-blue-carbuncle-hi",
+    "baseSlug": "the-adventure-of-the-blue-carbuncle",
+    "seoSlug": "the-adventure-of-the-blue-carbuncle",
+    "title": "नीला कार्बंकल का रोमांच"
+  },
+  {
+    "id": "the-adventure-of-the-dancing-men-hi",
+    "baseSlug": "the-adventure-of-the-dancing-men",
+    "seoSlug": "the-adventure-of-the-dancing-men",
+    "title": "नाचते हुए आदमियों का रोमांचक कारनामा"
+  },
+  {
+    "id": "the-adventure-of-the-empty-house-hi",
+    "baseSlug": "the-adventure-of-the-empty-house",
+    "seoSlug": "the-adventure-of-the-empty-house",
+    "title": "खाली घर का रोमांच"
+  },
+  {
+    "id": "the-adventure-of-the-speckled-band-hi",
+    "baseSlug": "the-adventure-of-the-speckled-band",
+    "seoSlug": "the-adventure-of-the-speckled-band",
+    "title": "धब्बेदार बैंड का रोमांच"
+  },
+  {
+    "id": "the-adventures-of-huckleberry-finn-hi",
+    "baseSlug": "the-adventures-of-huckleberry-finn",
+    "seoSlug": "the-adventures-of-huckleberry-finn",
+    "title": "हकलबेरी फिन के रोमांचक कारनामे"
+  },
+  {
+    "id": "the-adventures-of-maya-the-bee-hi",
+    "baseSlug": "the-adventures-of-maya-the-bee",
+    "seoSlug": "madhumakhi-maya-ke-karname",
+    "title": "माया मधुमक्खी के रोमांच: एक बहादुर छोटी मधुमक्खी की यात्रा"
+  },
+  {
+    "id": "the-adventures-of-tom-sawyer-hi",
+    "baseSlug": "the-adventures-of-tom-sawyer",
+    "seoSlug": "the-adventures-of-tom-sawyer",
+    "title": "टॉम सॉयर के रोमांचक कारनामे"
+  },
+  {
+    "id": "the-almond-tree-hi",
+    "baseSlug": "the-almond-tree",
+    "seoSlug": "the-almond-tree",
+    "title": "बादाम का पेड़"
+  },
+  {
+    "id": "the-animals-and-the-plague-hi",
+    "baseSlug": "the-animals-and-the-plague",
+    "seoSlug": "the-animals-and-the-plague",
+    "title": "जानवर और महामारी"
+  },
+  {
+    "id": "the-animals-sick-of-the-plague-hi",
+    "baseSlug": "the-animals-sick-of-the-plague",
+    "seoSlug": "the-animals-sick-of-the-plague",
+    "title": "जानवरों की महामारी"
+  },
+  {
+    "id": "the-ant-and-the-dove-hi",
+    "baseSlug": "the-ant-and-the-dove",
+    "seoSlug": "cheenti-aur-kabootar",
+    "title": "चींटी और कबूतर"
+  },
+  {
+    "id": "the-ant-and-the-grasshopper-hi",
+    "baseSlug": "the-ant-and-the-grasshopper",
+    "seoSlug": "the-ant-and-the-grasshopper",
+    "title": "चींटी और टिड्डा"
+  },
+  {
+    "id": "the-ants-and-the-grasshopper-hi",
+    "baseSlug": "the-ants-and-the-grasshopper",
+    "seoSlug": "cheentiyan-aur-tidda",
+    "title": "चींटियाँ और टिड्डा"
+  },
+  {
+    "id": "the-ass-and-his-driver-hi",
+    "baseSlug": "the-ass-and-his-driver",
+    "seoSlug": "the-ass-and-his-driver",
+    "title": "गधा और उसका चालक"
+  },
+  {
+    "id": "the-ass-and-his-shadow-hi",
+    "baseSlug": "the-ass-and-his-shadow",
+    "seoSlug": "the-ass-and-his-shadow",
+    "title": "गधा और उसकी छाया"
+  },
+  {
+    "id": "the-ass-and-the-grasshoppers-hi",
+    "baseSlug": "the-ass-and-the-grasshoppers",
+    "seoSlug": "gadha-aur-tidde",
+    "title": "गधा और टिड्डे"
+  },
+  {
+    "id": "the-ass-and-the-lap-dog-hi",
+    "baseSlug": "the-ass-and-the-lap-dog",
+    "seoSlug": "gadha-aur-god-ka-kutta",
+    "title": "गधा और गोद में बैठने वाला कुत्ता"
+  },
+  {
+    "id": "the-ass-and-the-load-of-salt-hi",
+    "baseSlug": "the-ass-and-the-load-of-salt",
+    "seoSlug": "gadha-aur-namak-ka-bojh",
+    "title": "गधा और नमक का बोझ"
+  },
+  {
+    "id": "the-ass-carrying-the-image-hi",
+    "baseSlug": "the-ass-carrying-the-image",
+    "seoSlug": "murti-le-jane-wala-gadha",
+    "title": "मूर्ति ले जाने वाला गधा"
+  },
+  {
+    "id": "the-ass-in-the-lions-skin-hi",
+    "baseSlug": "the-ass-in-the-lions-skin",
+    "seoSlug": "sher-ki-khaal-mein-gadha",
+    "title": "शेर की खाल में गधा"
+  },
+  {
+    "id": "the-ass-the-fox-and-the-lion-hi",
+    "baseSlug": "the-ass-the-fox-and-the-lion",
+    "seoSlug": "gadha-lomdi-aur-sher",
+    "title": "गधा, लोमड़ी और शेर"
+  },
+  {
+    "id": "the-astrologer-hi",
+    "baseSlug": "the-astrologer",
+    "seoSlug": "the-astrologer",
+    "title": "ज्योतिषी"
+  },
+  {
+    "id": "the-bat-and-the-weasels-hi",
+    "baseSlug": "the-bat-and-the-weasels",
+    "seoSlug": "the-bat-and-the-weasels",
+    "title": "चमगादड़ और ऊदबिलाव"
+  },
+  {
+    "id": "the-battle-of-life-hi",
+    "baseSlug": "the-battle-of-life",
+    "seoSlug": "the-battle-of-life",
+    "title": "जीवन की लड़ाई"
+  },
+  {
+    "id": "the-bear-and-the-bees-hi",
+    "baseSlug": "the-bear-and-the-bees",
+    "seoSlug": "bhalu-aur-madhumakkhiyan",
+    "title": "भालू और मधुमक्खियाँ"
+  },
+  {
+    "id": "the-bear-and-the-garden-lover-hi",
+    "baseSlug": "the-bear-and-the-garden-lover",
+    "seoSlug": "the-bear-and-the-garden-lover",
+    "title": "भालू और बागवानी प्रेमी"
+  },
+  {
+    "id": "the-bees-and-wasps-and-the-hornet-hi",
+    "baseSlug": "the-bees-and-wasps-and-the-hornet",
+    "seoSlug": "the-bees-and-wasps-and-the-hornet",
+    "title": "मधुमक्खियाँ और ततैया, और ततैया"
+  },
+  {
+    "id": "the-beginning-of-the-armadillos-hi",
+    "baseSlug": "the-beginning-of-the-armadillos",
+    "seoSlug": "the-beginning-of-the-armadillos",
+    "title": "आर्मडिलो की शुरुआत"
+  },
+  {
+    "id": "the-binding-of-fenrir-hi",
+    "baseSlug": "the-binding-of-fenrir",
+    "seoSlug": "the-binding-of-fenrir",
+    "title": "फेनरीर का बंधन"
+  },
+  {
+    "id": "the-birds-the-beasts-and-the-bat-hi",
+    "baseSlug": "the-birds-the-beasts-and-the-bat",
+    "seoSlug": "pakshi-pashu-aur-chamgadad",
+    "title": "पक्षी, जानवर और चमगादड़"
+  },
+  {
+    "id": "the-birth-of-zeus-hi",
+    "baseSlug": "the-birth-of-zeus",
+    "seoSlug": "the-birth-of-zeus",
+    "title": "ज़ीउस की कहानी: लड़का जिसने टाइटन्स को हराया"
+  },
+  {
+    "id": "the-birthday-of-the-infanta-hi",
+    "baseSlug": "the-birthday-of-the-infanta",
+    "seoSlug": "the-birthday-of-the-infanta",
+    "title": "इन्फैंटा का जन्मदिन"
+  },
+  {
+    "id": "the-blue-bird-hi",
+    "baseSlug": "the-blue-bird",
+    "seoSlug": "the-blue-bird",
+    "title": "नीला पक्षी"
+  },
+  {
+    "id": "the-blue-jackal-hi",
+    "baseSlug": "the-blue-jackal",
+    "seoSlug": "the-blue-jackal",
+    "title": "नीला सियार"
+  },
+  {
+    "id": "the-book-of-dragons-hi",
+    "baseSlug": "the-book-of-dragons",
+    "seoSlug": "the-book-of-dragons",
+    "title": "ड्रैगन्स की किताब"
+  },
+  {
+    "id": "the-boy-and-the-filberts-hi",
+    "baseSlug": "the-boy-and-the-filberts",
+    "seoSlug": "ladka-aur-hejzelnat",
+    "title": "लड़का और हेज़लनट्स"
+  },
+  {
+    "id": "the-boy-and-the-nettle-hi",
+    "baseSlug": "the-boy-and-the-nettle",
+    "seoSlug": "the-boy-and-the-nettle",
+    "title": "लड़का और बिच्छू बूटी"
+  },
+  {
+    "id": "the-boy-who-cried-wolf-hi",
+    "baseSlug": "the-boy-who-cried-wolf",
+    "seoSlug": "the-boy-who-cried-wolf",
+    "title": "भेड़िया आया!"
+  },
+  {
+    "id": "the-boys-and-the-frogs-hi",
+    "baseSlug": "the-boys-and-the-frogs",
+    "seoSlug": "the-boys-and-the-frogs",
+    "title": "लड़के और मेंढक"
+  },
+  {
+    "id": "the-brave-little-rabbit-hi",
+    "baseSlug": "the-brave-little-rabbit",
+    "seoSlug": "bahadur-chhota-kharagosh",
+    "title": "बाहुबली छोटा खरगोश"
+  },
+  {
+    "id": "the-bremen-town-musicians-hi",
+    "baseSlug": "the-bremen-town-musicians",
+    "seoSlug": "the-bremen-town-musicians",
+    "title": "ब्रेमन के नगर संगीतकार"
+  },
+  {
+    "id": "the-bull-and-the-goat-hi",
+    "baseSlug": "the-bull-and-the-goat",
+    "seoSlug": "the-bull-and-the-goat",
+    "title": "सांड और बकरी"
+  },
+  {
+    "id": "the-bundle-of-sticks-hi",
+    "baseSlug": "the-bundle-of-sticks",
+    "seoSlug": "the-bundle-of-sticks",
+    "title": "लकड़ियों का गट्ठर"
+  },
+  {
+    "id": "the-canary-prince-hi",
+    "baseSlug": "the-canary-prince",
+    "seoSlug": "the-canary-prince",
+    "title": "कैनरी राजकुमार"
+  },
+  {
+    "id": "the-canterville-ghost-hi",
+    "baseSlug": "the-canterville-ghost",
+    "seoSlug": "the-canterville-ghost",
+    "title": "कैंटरविल का भूत: शाश्वतता से एक साक्षात्कार"
+  },
+  {
+    "id": "the-cat-and-the-birds-hi",
+    "baseSlug": "the-cat-and-the-birds",
+    "seoSlug": "billi-aur-pakshi",
+    "title": "बिल्ली और पक्षी"
+  },
+  {
+    "id": "the-cat-and-the-fox-hi",
+    "baseSlug": "the-cat-and-the-fox",
+    "seoSlug": "the-cat-and-the-fox",
+    "title": "बिल्ली और लोमड़ी"
+  },
+  {
+    "id": "the-cat-and-the-old-rat-hi",
+    "baseSlug": "the-cat-and-the-old-rat",
+    "seoSlug": "the-cat-and-the-old-rat",
+    "title": "बिल्ली और बूढ़ा चूहा"
+  },
+  {
+    "id": "the-cat-that-walked-by-himself-hi",
+    "baseSlug": "the-cat-that-walked-by-himself",
+    "seoSlug": "the-cat-that-walked-by-himself",
+    "title": "बिल्ली जो अपने आप चलती थी"
+  },
+  {
+    "id": "the-cat-the-cock-and-the-young-mouse-hi",
+    "baseSlug": "the-cat-the-cock-and-the-young-mouse",
+    "seoSlug": "billi-murga-aur-chhota-chuha",
+    "title": "बिल्ली, मुर्गा और छोटा चूहा"
+  },
+  {
+    "id": "the-cat-the-weasel-and-the-rabbit-hi",
+    "baseSlug": "the-cat-the-weasel-and-the-rabbit",
+    "seoSlug": "the-cat-the-weasel-and-the-rabbit",
+    "title": "बिल्ली, नेवला और खरगोश"
+  },
+  {
+    "id": "the-celebrated-jumping-frog-hi",
+    "baseSlug": "the-celebrated-jumping-frog",
+    "seoSlug": "the-celebrated-jumping-frog",
+    "title": "प्रसिद्ध कूदने वाला मेंढक"
+  },
+  {
+    "id": "the-children-of-lir-hi",
+    "baseSlug": "the-children-of-lir",
+    "seoSlug": "the-children-of-lir",
+    "title": "लिर के बच्चे"
+  },
+  {
+    "id": "the-chimes-hi",
+    "baseSlug": "the-chimes",
+    "seoSlug": "the-chimes",
+    "title": "घंटियों की धुन"
+  },
+  {
+    "id": "the-coach-and-the-fly-hi",
+    "baseSlug": "the-coach-and-the-fly",
+    "seoSlug": "the-coach-and-the-fly",
+    "title": "कोच और मक्खी"
+  },
+  {
+    "id": "the-cock-and-the-fox-hi",
+    "baseSlug": "the-cock-and-the-fox",
+    "seoSlug": "the-cock-and-the-fox",
+    "title": "मुर्गा और लोमड़ी"
+  },
+  {
+    "id": "the-cock-and-the-jewel-hi",
+    "baseSlug": "the-cock-and-the-jewel",
+    "seoSlug": "murga-aur-ratn",
+    "title": "मुर्गा और रत्न"
+  },
+  {
+    "id": "the-cowardly-lion-and-the-hungry-tiger-hi",
+    "baseSlug": "the-cowardly-lion-and-the-hungry-tiger",
+    "seoSlug": "the-cowardly-lion-and-the-hungry-tiger",
+    "title": "डरपोक शेर और भूखा बाघ"
+  },
+  {
+    "id": "the-crab-prince-hi",
+    "baseSlug": "the-crab-prince",
+    "seoSlug": "the-crab-prince",
+    "title": "केकड़ा राजकुमार"
+  },
+  {
+    "id": "the-crane-wife-hi",
+    "baseSlug": "the-crane-wife",
+    "seoSlug": "the-crane-wife",
+    "title": "सारस पत्नी"
+  },
+  {
+    "id": "the-creation-of-the-world-egypt-hi",
+    "baseSlug": "the-creation-of-the-world-egypt",
+    "seoSlug": "the-creation-of-the-world-egypt",
+    "title": "दुनिया की रचना"
+  },
+  {
+    "id": "the-creation-of-the-world-norse-hi",
+    "baseSlug": "the-creation-of-the-world-norse",
+    "seoSlug": "the-creation-of-the-world-norse",
+    "title": "कैसे बना नॉर्स का संसार"
+  },
+  {
+    "id": "the-creation-story-hi",
+    "baseSlug": "the-creation-story",
+    "seoSlug": "the-creation-story",
+    "title": "सृष्टि की कहानी"
+  },
+  {
+    "id": "the-cricket-on-the-hearth-hi",
+    "baseSlug": "the-cricket-on-the-hearth",
+    "seoSlug": "the-cricket-on-the-hearth",
+    "title": "चूल्हे पर झींगुर"
+  },
+  {
+    "id": "the-crow-and-the-pitcher-hi",
+    "baseSlug": "the-crow-and-the-pitcher",
+    "seoSlug": "the-crow-and-the-pitcher",
+    "title": "कौआ और घड़ा"
+  },
+  {
+    "id": "the-dagdas-magic-harp-hi",
+    "baseSlug": "the-dagdas-magic-harp",
+    "seoSlug": "the-dagdas-magic-harp",
+    "title": "डैग्डा की जादुई वीणा"
+  },
+  {
+    "id": "the-dairymaid-and-the-pot-of-milk-hi",
+    "baseSlug": "the-dairymaid-and-the-pot-of-milk",
+    "seoSlug": "the-dairymaid-and-the-pot-of-milk",
+    "title": "दूधवाली और दूध का मटका"
+  },
+  {
+    "id": "the-devil-with-three-golden-hairs-hi",
+    "baseSlug": "the-devil-with-three-golden-hairs",
+    "seoSlug": "the-devil-with-three-golden-hairs",
+    "title": "शैतान के तीन सुनहरे बाल"
+  },
+  {
+    "id": "the-devoted-friend-hi",
+    "baseSlug": "the-devoted-friend",
+    "seoSlug": "the-devoted-friend",
+    "title": "समर्पित मित्र"
+  },
+  {
+    "id": "the-discontented-pendulum-hi",
+    "baseSlug": "the-discontented-pendulum",
+    "seoSlug": "the-discontented-pendulum",
+    "title": "असंतुष्ट पेंडुलम"
+  },
+  {
+    "id": "the-dog-and-his-masters-dinner-hi",
+    "baseSlug": "the-dog-and-his-masters-dinner",
+    "seoSlug": "kutta-aur-uske-maalik-ka-khana",
+    "title": "कुत्ता और उसके मालिक का खाना"
+  },
+  {
+    "id": "the-dog-and-his-reflection-hi",
+    "baseSlug": "the-dog-and-his-reflection",
+    "seoSlug": "kutta-aur-uska-pratibimb",
+    "title": "कुत्ता और उसकी परछाई"
+  },
+  {
+    "id": "the-dog-and-the-oyster-hi",
+    "baseSlug": "the-dog-and-the-oyster",
+    "seoSlug": "kutta-aur-seep",
+    "title": "कुत्ता और सीप"
+  },
+  {
+    "id": "the-dog-and-the-shadow-en",
+    "baseSlug": "the-dog-and-the-shadow",
+    "seoSlug": "the-dog-and-the-shadow",
+    "title": "कुत्ता और उसकी परछाई"
+  },
+  {
+    "id": "the-dog-in-the-manger-hi",
+    "baseSlug": "the-dog-in-the-manger",
+    "seoSlug": "khur-mein-kutta",
+    "title": "मैनेजर में कुत्ता"
+  },
+  {
+    "id": "the-dog-the-cock-and-the-fox-hi",
+    "baseSlug": "the-dog-the-cock-and-the-fox",
+    "seoSlug": "kutta-murga-aur-lomdi",
+    "title": "कुत्ता, मुर्गा और लोमड़ी"
+  },
+  {
+    "id": "the-dogs-and-and-the-hides-hi",
+    "baseSlug": "the-dogs-and-and-the-hides",
+    "seoSlug": "kuttay-aur-chamde",
+    "title": "कुत्ते और खालें"
+  },
+  {
+    "id": "the-dogs-and-the-fox-hi",
+    "baseSlug": "the-dogs-and-the-fox",
+    "seoSlug": "kutte-aur-lomdi",
+    "title": "कुत्ते और लोमड़ी"
+  },
+  {
+    "id": "the-donkey-hi",
+    "baseSlug": "the-donkey",
+    "seoSlug": "the-donkey",
+    "title": "गधा राजकुमार"
+  },
+  {
+    "id": "the-donkey-master-hi",
+    "baseSlug": "the-donkey-master",
+    "seoSlug": "the-donkey-master",
+    "title": "गधा मास्टर"
+  },
+  {
+    "id": "the-eagle-and-the-beetle-hi",
+    "baseSlug": "the-eagle-and-the-beetle",
+    "seoSlug": "baaj-aur-bhring",
+    "title": "गरुड़ और भृंग"
+  },
+  {
+    "id": "the-eagle-and-the-fox-hi",
+    "baseSlug": "the-eagle-and-the-fox",
+    "seoSlug": "the-eagle-and-the-fox",
+    "title": "गरुड़ और लोमड़ी"
+  },
+  {
+    "id": "the-eagle-and-the-jackdaw-hi",
+    "baseSlug": "the-eagle-and-the-jackdaw",
+    "seoSlug": "the-eagle-and-the-jackdaw",
+    "title": "गरुड़ और कौआ"
+  },
+  {
+    "id": "the-eagle-and-the-kite-hi",
+    "baseSlug": "the-eagle-and-the-kite",
+    "seoSlug": "the-eagle-and-the-kite",
+    "title": "गरुड़ और पतंग"
+  },
+  {
+    "id": "the-easter-story-hi",
+    "baseSlug": "the-easter-story",
+    "seoSlug": "the-easter-story",
+    "title": "ईस्टर की कहानी"
+  },
+  {
+    "id": "the-elves-hi",
+    "baseSlug": "the-elves",
+    "seoSlug": "the-elves",
+    "title": "परियों की मदद"
+  },
+  {
+    "id": "the-emperors-new-clothes-hi",
+    "baseSlug": "the-emperors-new-clothes",
+    "seoSlug": "the-emperors-new-clothes",
+    "title": "सम्राट के नए कपड़े"
+  },
+  {
+    "id": "the-enchanted-castle-hi",
+    "baseSlug": "the-enchanted-castle",
+    "seoSlug": "the-enchanted-castle",
+    "title": "जादुई महल"
+  },
+  {
+    "id": "the-fairies-hi",
+    "baseSlug": "the-fairies",
+    "seoSlug": "the-fairies",
+    "title": "परियों की कहानी"
+  },
+  {
+    "id": "the-fairies-and-the-dandelion-hi",
+    "baseSlug": "the-fairies-and-the-dandelion",
+    "seoSlug": "the-fairies-and-the-dandelion",
+    "title": "परियों और डंडेलियन का जादू"
+  },
+  {
+    "id": "the-fairy-mound-and-the-stolen-child-hi",
+    "baseSlug": "the-fairy-mound-and-the-stolen-child",
+    "seoSlug": "the-fairy-mound-and-the-stolen-child",
+    "title": "परी टीला और चोरी हुआ बच्चा"
+  },
+  {
+    "id": "the-farmer-and-his-sons-hi",
+    "baseSlug": "the-farmer-and-his-sons",
+    "seoSlug": "kisan-aur-uske-bete",
+    "title": "किसान और उसके बेटे"
+  },
+  {
+    "id": "the-farmer-and-the-cranes-hi",
+    "baseSlug": "the-farmer-and-the-cranes",
+    "seoSlug": "kisan-aur-saras",
+    "title": "किसान और सारस"
+  },
+  {
+    "id": "the-farmer-and-the-snake-hi",
+    "baseSlug": "the-farmer-and-the-snake",
+    "seoSlug": "kisan-aur-saanp",
+    "title": "किसान और साँप"
+  },
+  {
+    "id": "the-farmer-and-the-stork-hi",
+    "baseSlug": "the-farmer-and-the-stork",
+    "seoSlug": "the-farmer-and-the-stork",
+    "title": "किसान और सारस"
+  },
+  {
+    "id": "the-fighting-bulls-and-the-frog-hi",
+    "baseSlug": "the-fighting-bulls-and-the-frog",
+    "seoSlug": "ladte-bail-aur-mendhak",
+    "title": "लड़ते हुए सांड और मेंढक"
+  },
+  {
+    "id": "the-fighting-cocks-and-the-eagle-hi",
+    "baseSlug": "the-fighting-cocks-and-the-eagle",
+    "seoSlug": "the-fighting-cocks-and-the-eagle",
+    "title": "लड़ाई करने वाले मुर्गे और गरुड़"
+  },
+  {
+    "id": "the-final-problem-hi",
+    "baseSlug": "the-final-problem",
+    "seoSlug": "the-final-problem",
+    "title": "अंतिम समस्या"
+  },
+  {
+    "id": "the-fisherman-and-his-wife-hi",
+    "baseSlug": "the-fisherman-and-his-wife",
+    "seoSlug": "the-fisherman-and-his-wife",
+    "title": "मछुआरा और उसकी पत्नी"
+  },
+  {
+    "id": "the-fisherman-and-the-little-fish-hi",
+    "baseSlug": "the-fisherman-and-the-little-fish",
+    "seoSlug": "machuara-aur-chhoti-machli",
+    "title": "मछुआरा और छोटी मछली"
+  },
+  {
+    "id": "the-flies-and-the-honey-hi",
+    "baseSlug": "the-flies-and-the-honey",
+    "seoSlug": "makhiyan-aur-shahad",
+    "title": "मक्खियाँ और शहद"
+  },
+  {
+    "id": "the-flopsy-bunnies-hi",
+    "baseSlug": "the-flopsy-bunnies",
+    "seoSlug": "the-flopsy-bunnies",
+    "title": "फ्लॉप्सी बन्नीज़ की कहानी"
+  },
+  {
+    "id": "the-foolish-wishes-hi",
+    "baseSlug": "the-foolish-wishes",
+    "seoSlug": "the-foolish-wishes",
+    "title": "मूर्खतापूर्ण इच्छाएँ"
+  },
+  {
+    "id": "the-forest-and-the-woodsman-hi",
+    "baseSlug": "the-forest-and-the-woodsman",
+    "seoSlug": "the-forest-and-the-woodsman",
+    "title": "जंगल और लकड़हारा"
+  },
+  {
+    "id": "the-four-apple-trees-hi",
+    "baseSlug": "the-four-apple-trees",
+    "seoSlug": "the-four-apple-trees",
+    "title": "चार सेब के पेड़"
+  },
+  {
+    "id": "the-fox-and-the-crab-hi",
+    "baseSlug": "the-fox-and-the-crab",
+    "seoSlug": "the-fox-and-the-crab",
+    "title": "लोमड़ी और केकड़ा"
+  },
+  {
+    "id": "the-fox-and-the-crow-hi",
+    "baseSlug": "the-fox-and-the-crow",
+    "seoSlug": "gilhari-aur-kaua",
+    "title": "लोमड़ी और कौआ"
+  },
+  {
+    "id": "the-fox-and-the-goat-hi",
+    "baseSlug": "the-fox-and-the-goat",
+    "seoSlug": "gilhari-aur-bakri",
+    "title": "लोमड़ी और बकरी"
+  },
+  {
+    "id": "the-fox-and-the-grapes-hi",
+    "baseSlug": "the-fox-and-the-grapes",
+    "seoSlug": "the-fox-and-the-grapes",
+    "title": "लोमड़ी और अंगूर"
+  },
+  {
+    "id": "the-fox-and-the-hedgehog-hi",
+    "baseSlug": "the-fox-and-the-hedgehog",
+    "seoSlug": "gilhari-aur-udabilav",
+    "title": "लोमड़ी और साही"
+  },
+  {
+    "id": "the-fox-and-the-leopard-hi",
+    "baseSlug": "the-fox-and-the-leopard",
+    "seoSlug": "lomdi-aur-tendua",
+    "title": "लोमड़ी और तेंदुआ"
+  },
+  {
+    "id": "the-fox-and-the-lion-hi",
+    "baseSlug": "the-fox-and-the-lion",
+    "seoSlug": "gilhari-aur-sher",
+    "title": "लोमड़ी और शेर"
+  },
+  {
+    "id": "the-fox-and-the-monkey-hi",
+    "baseSlug": "the-fox-and-the-monkey",
+    "seoSlug": "the-fox-and-the-monkey",
+    "title": "लोमड़ी और बंदर"
+  },
+  {
+    "id": "the-fox-and-the-pheasants-hi",
+    "baseSlug": "the-fox-and-the-pheasants",
+    "seoSlug": "the-fox-and-the-pheasants",
+    "title": "लोमड़ी और तीतर"
+  },
+  {
+    "id": "the-fox-and-the-stork-hi",
+    "baseSlug": "the-fox-and-the-stork",
+    "seoSlug": "the-fox-and-the-stork",
+    "title": "लोमड़ी और सारस"
+  },
+  {
+    "id": "the-fox-and-the-wolf-tuscan-hi",
+    "baseSlug": "the-fox-and-the-wolf-tuscan",
+    "seoSlug": "the-fox-and-the-wolf-tuscan",
+    "title": "लोमड़ी और भेड़िया (टस्कन)"
+  },
+  {
+    "id": "the-fox-without-a-tail-hi",
+    "baseSlug": "the-fox-without-a-tail",
+    "seoSlug": "poonch-rahit-lomdi",
+    "title": "बिना पूंछ वाली लोमड़ी"
+  },
+  {
+    "id": "the-frog-and-the-mouse-hi",
+    "baseSlug": "the-frog-and-the-mouse",
+    "seoSlug": "the-frog-and-the-mouse",
+    "title": "मेंढक और चूहा"
+  },
+  {
+    "id": "the-frog-prince-hi",
+    "baseSlug": "the-frog-prince",
+    "seoSlug": "the-frog-prince",
+    "title": "मेंढक राजकुमार"
+  },
+  {
+    "id": "the-frogs-and-the-fairies-hi",
+    "baseSlug": "the-frogs-and-the-fairies",
+    "seoSlug": "the-frogs-and-the-fairies",
+    "title": "मेंढक और परियाँ"
+  },
+  {
+    "id": "the-frogs-and-the-ox-hi",
+    "baseSlug": "the-frogs-and-the-ox",
+    "seoSlug": "mendhak-aur-bail",
+    "title": "मेंढक और बैल"
+  },
+  {
+    "id": "the-frogs-who-wished-for-a-king-hi",
+    "baseSlug": "the-frogs-who-wished-for-a-king",
+    "seoSlug": "the-frogs-who-wished-for-a-king",
+    "title": "मेंढकों की राजा की चाहत"
+  },
+  {
+    "id": "the-gift-of-the-magi-hi",
+    "baseSlug": "the-gift-of-the-magi",
+    "seoSlug": "the-gift-of-the-magi",
+    "title": "राजा लोगों का उपहार"
+  },
+  {
+    "id": "the-gingerbread-man-hi",
+    "baseSlug": "the-gingerbread-man",
+    "seoSlug": "the-gingerbread-man",
+    "title": "जिंजरब्रेड मैन"
+  },
+  {
+    "id": "the-girl-with-the-rose-red-slippers-hi",
+    "baseSlug": "the-girl-with-the-rose-red-slippers",
+    "seoSlug": "the-girl-with-the-rose-red-slippers",
+    "title": "गुलाबी लाल चप्पल वाली लड़की"
+  },
+  {
+    "id": "the-gnat-and-the-bull-hi",
+    "baseSlug": "the-gnat-and-the-bull",
+    "seoSlug": "machhar-aur-bail",
+    "title": "मक्खी और बैल"
+  },
+  {
+    "id": "the-goal-that-touched-the-sky-hi",
+    "baseSlug": "the-goal-that-touched-the-sky",
+    "seoSlug": "the-goal-that-touched-the-sky",
+    "title": "गोल जिसने आसमान छू लिया"
+  },
+  {
+    "id": "the-goatherd-and-the-goat-hi",
+    "baseSlug": "the-goatherd-and-the-goat",
+    "seoSlug": "the-goatherd-and-the-goat",
+    "title": "बकरियों का चरवाहा और बकरी"
+  },
+  {
+    "id": "the-goatherd-and-the-wild-goats-hi",
+    "baseSlug": "the-goatherd-and-the-wild-goats",
+    "seoSlug": "bakri-charanewala-aur-jangli-bakriyan",
+    "title": "बकरी चराने वाला और जंगली बकरियाँ"
+  },
+  {
+    "id": "the-goblins-feast-hi",
+    "baseSlug": "the-goblins-feast",
+    "seoSlug": "the-goblins-feast",
+    "title": "गॉब्लिन्स की दावत"
+  },
+  {
+    "id": "the-golden-apple-war-en",
+    "baseSlug": "the-golden-apple-war",
+    "seoSlug": "the-golden-apple-war",
+    "title": "सुनहरे सेब की कहानी: कैसे एक फल ने युद्ध की शुरुआत की"
+  },
+  {
+    "id": "the-golden-bird-hi",
+    "baseSlug": "the-golden-bird",
+    "seoSlug": "the-golden-bird",
+    "title": "सुनहरी चिड़िया"
+  },
+  {
+    "id": "the-golden-egg-hi",
+    "baseSlug": "the-golden-egg",
+    "seoSlug": "the-golden-egg",
+    "title": "सुनहरा अंडा"
+  },
+  {
+    "id": "the-golden-goose-hi",
+    "baseSlug": "the-golden-goose",
+    "seoSlug": "sone-wali-hans",
+    "title": "सुनहरी हंसिनी"
+  },
+  {
+    "id": "the-good-bargain-hi",
+    "baseSlug": "the-good-bargain",
+    "seoSlug": "the-good-bargain",
+    "title": "सही सौदा"
+  },
+  {
+    "id": "the-good-sea-monster-hi",
+    "baseSlug": "the-good-sea-monster",
+    "seoSlug": "the-good-sea-monster",
+    "title": "अच्छा समुद्री राक्षस"
+  },
+  {
+    "id": "the-good-shepherd-hi",
+    "baseSlug": "the-good-shepherd",
+    "seoSlug": "the-good-shepherd",
+    "title": "अच्छा चरवाहा"
+  },
+  {
+    "id": "the-goose-and-the-golden-egg-hi",
+    "baseSlug": "the-goose-and-the-golden-egg",
+    "seoSlug": "goons-aur-sunhara-anda",
+    "title": "हंस और सुनहरा अंडा"
+  },
+  {
+    "id": "the-hare-and-his-ears-hi",
+    "baseSlug": "the-hare-and-his-ears",
+    "seoSlug": "the-hare-and-his-ears",
+    "title": "खरगोश और उसके कान"
+  },
+  {
+    "id": "the-hare-and-the-tortoise-hi",
+    "baseSlug": "the-hare-and-the-tortoise",
+    "seoSlug": "the-hare-and-the-tortoise",
+    "title": "खरगोश और कछुआ"
+  },
+  {
+    "id": "the-hares-and-the-frogs-hi",
+    "baseSlug": "the-hares-and-the-frogs",
+    "seoSlug": "khargosh-aur-mendhak",
+    "title": "खरगोश और मेंढक"
+  },
+  {
+    "id": "the-haunted-man-hi",
+    "baseSlug": "the-haunted-man",
+    "seoSlug": "the-haunted-man",
+    "title": "भूतिया आदमी"
+  },
+  {
+    "id": "the-heron-hi",
+    "baseSlug": "the-heron",
+    "seoSlug": "bagula",
+    "title": "बगुला"
+  },
+  {
+    "id": "the-horse-and-the-ass-hi",
+    "baseSlug": "the-horse-and-the-ass",
+    "seoSlug": "the-horse-and-the-ass",
+    "title": "घोड़ा और गधा"
+  },
+  {
+    "id": "the-hound-of-the-baskervilles-hi",
+    "baseSlug": "the-hound-of-the-baskervilles",
+    "seoSlug": "the-hound-of-the-baskervilles",
+    "title": "बास्करविल्स का शिकारी कुत्ता"
+  },
+  {
+    "id": "the-judgment-of-solomon-hi",
+    "baseSlug": "the-judgment-of-solomon",
+    "seoSlug": "the-judgment-of-solomon",
+    "title": "सुलेमान का न्याय"
+  },
+  {
+    "id": "the-kid-and-the-wolf-hi",
+    "baseSlug": "the-kid-and-the-wolf",
+    "seoSlug": "bachcha-aur-bhediya",
+    "title": "बच्चा और भेड़िया"
+  },
+  {
+    "id": "the-lark-and-her-young-ones-hi",
+    "baseSlug": "the-lark-and-her-young-ones",
+    "seoSlug": "kokila-aur-uske-bachche",
+    "title": "लार्क और उसके बच्चे"
+  },
+  {
+    "id": "the-leap-at-rhodes-hi",
+    "baseSlug": "the-leap-at-rhodes",
+    "seoSlug": "the-leap-at-rhodes",
+    "title": "रोड्स पर कूदना"
+  },
+  {
+    "id": "the-legend-of-iara-hi",
+    "baseSlug": "the-legend-of-iara",
+    "seoSlug": "the-legend-of-iara",
+    "title": "इआरा की कथा: अमेज़न की जलपरी"
+  },
+  {
+    "id": "the-legend-of-nanduti-hi",
+    "baseSlug": "the-legend-of-nanduti",
+    "seoSlug": "the-legend-of-nanduti",
+    "title": "नंदुती लेस की कहानी"
+  },
+  {
+    "id": "the-legend-of-yerba-mate-hi",
+    "baseSlug": "the-legend-of-yerba-mate",
+    "seoSlug": "the-legend-of-yerba-mate",
+    "title": "येरबा मेटे की कहानी"
+  },
+  {
+    "id": "the-lion-and-the-ass-hi",
+    "baseSlug": "the-lion-and-the-ass",
+    "seoSlug": "sinh-aur-gadha",
+    "title": "शेर और गधा"
+  },
+  {
+    "id": "the-lion-and-the-gnat-hi",
+    "baseSlug": "the-lion-and-the-gnat",
+    "seoSlug": "the-lion-and-the-gnat",
+    "title": "शेर और मच्छर"
+  },
+  {
+    "id": "the-lion-and-the-mouse-hi",
+    "baseSlug": "the-lion-and-the-mouse",
+    "seoSlug": "singh-aur-chuha",
+    "title": "शेर और चूहा"
+  },
+  {
+    "id": "the-lion-the-ass-and-the-fox-hi",
+    "baseSlug": "the-lion-the-ass-and-the-fox",
+    "seoSlug": "the-lion-the-ass-and-the-fox",
+    "title": "शेर, गधा, और लोमड़ी"
+  },
+  {
+    "id": "the-lion-the-bear-and-the-fox-hi",
+    "baseSlug": "the-lion-the-bear-and-the-fox",
+    "seoSlug": "sinh-bhalu-aur-lomdi",
+    "title": "शेर, भालू और लोमड़ी"
+  },
+  {
+    "id": "the-lions-share-hi",
+    "baseSlug": "the-lions-share",
+    "seoSlug": "singh-ka-hissa",
+    "title": "शेर का हिस्सा"
+  },
+  {
+    "id": "the-little-dove-hi",
+    "baseSlug": "the-little-dove",
+    "seoSlug": "the-little-dove",
+    "title": "छोटी सी कबूतर"
+  },
+  {
+    "id": "the-little-match-seller-hi",
+    "baseSlug": "the-little-match-seller",
+    "seoSlug": "the-little-match-seller",
+    "title": "छोटी माचिस बेचने वाली लड़की"
+  },
+  {
+    "id": "the-little-mermaid-hi",
+    "baseSlug": "the-little-mermaid",
+    "seoSlug": "the-little-mermaid",
+    "title": "छोटी जलपरी"
+  },
+  {
+    "id": "the-little-plant-hi",
+    "baseSlug": "the-little-plant",
+    "seoSlug": "the-little-plant",
+    "title": "छोटा पौधा"
+  },
+  {
+    "id": "the-little-prince-hi",
+    "baseSlug": "the-little-prince",
+    "seoSlug": "the-little-prince",
+    "title": "छोटा राजकुमार"
+  },
+  {
+    "id": "the-little-red-hen-hi",
+    "baseSlug": "the-little-red-hen",
+    "seoSlug": "the-little-red-hen",
+    "title": "छोटी लाल मुर्गी"
+  },
+  {
+    "id": "the-loaves-and-fishes-hi",
+    "baseSlug": "the-loaves-and-fishes",
+    "seoSlug": "the-loaves-and-fishes",
+    "title": "रोटियाँ और मछलियाँ"
+  },
+  {
+    "id": "the-loch-ness-monster-hi",
+    "baseSlug": "the-loch-ness-monster",
+    "seoSlug": "the-loch-ness-monster",
+    "title": "लोच नेस राक्षस"
+  },
+  {
+    "id": "the-lost-coin-hi",
+    "baseSlug": "the-lost-coin",
+    "seoSlug": "the-lost-coin",
+    "title": "खोया हुआ सिक्का"
+  },
+  {
+    "id": "the-lost-sheep-hi",
+    "baseSlug": "the-lost-sheep",
+    "seoSlug": "the-lost-sheep",
+    "title": "खोई हुई भेड़"
+  },
+  {
+    "id": "the-lost-star-hi",
+    "baseSlug": "the-lost-star",
+    "seoSlug": "the-lost-star",
+    "title": "खोया हुआ तारा"
+  },
+  {
+    "id": "the-lost-world-hi",
+    "baseSlug": "the-lost-world",
+    "seoSlug": "the-lost-world",
+    "title": "खोई हुई दुनिया"
+  },
+  {
+    "id": "the-magic-fishbone-hi",
+    "baseSlug": "the-magic-fishbone",
+    "seoSlug": "the-magic-fishbone",
+    "title": "जादुई मछली की हड्डी"
+  },
+  {
+    "id": "the-man-and-the-lion-hi",
+    "baseSlug": "the-man-and-the-lion",
+    "seoSlug": "the-man-and-the-lion",
+    "title": "आदमी और शेर"
+  },
+  {
+    "id": "the-man-and-the-satyr-hi",
+    "baseSlug": "the-man-and-the-satyr",
+    "seoSlug": "the-man-and-the-satyr",
+    "title": "आदमी और सटायर"
+  },
+  {
+    "id": "the-meeting-of-the-winds-hi",
+    "baseSlug": "the-meeting-of-the-winds",
+    "seoSlug": "the-meeting-of-the-winds",
+    "title": "हवाओं की मुलाकात"
+  },
+  {
+    "id": "the-mice-and-the-weasels-hi",
+    "baseSlug": "the-mice-and-the-weasels",
+    "seoSlug": "chuhon-aur-neelkanthon",
+    "title": "चूहे और नेवले"
+  },
+  {
+    "id": "the-milkmaid-and-her-pail-hi",
+    "baseSlug": "the-milkmaid-and-her-pail",
+    "seoSlug": "doodhwali-aur-uska-baalti",
+    "title": "दूधवाली और उसकी बाल्टी"
+  },
+  {
+    "id": "the-miller-his-son-and-the-ass-hi",
+    "baseSlug": "the-miller-his-son-and-the-ass",
+    "seoSlug": "chakki-uska-beta-aur-gadha",
+    "title": "मिलर, उसका बेटा और गधा"
+  },
+  {
+    "id": "the-million-pound-bank-note-hi",
+    "baseSlug": "the-million-pound-bank-note",
+    "seoSlug": "the-million-pound-bank-note",
+    "title": "द मिलियन पाउंड बैंक नोट"
+  },
+  {
+    "id": "the-miraculous-catch-of-fish-hi",
+    "baseSlug": "the-miraculous-catch-of-fish",
+    "seoSlug": "the-miraculous-catch-of-fish",
+    "title": "मछलियों का चमत्कारी पकड़"
+  },
+  {
+    "id": "the-mischievous-dog-hi",
+    "baseSlug": "the-mischievous-dog",
+    "seoSlug": "the-mischievous-dog",
+    "title": "शरारती कुत्ता"
+  },
+  {
+    "id": "the-miser-hi",
+    "baseSlug": "the-miser",
+    "seoSlug": "kanjus",
+    "title": "कंजूस"
+  },
+  {
+    "id": "the-mole-and-his-mother-hi",
+    "baseSlug": "the-mole-and-his-mother",
+    "seoSlug": "the-mole-and-his-mother",
+    "title": "गिलहरी और उसकी माँ"
+  },
+  {
+    "id": "the-monkey-and-the-camel-hi",
+    "baseSlug": "the-monkey-and-the-camel",
+    "seoSlug": "the-monkey-and-the-camel",
+    "title": "बंदर और ऊंट"
+  },
+  {
+    "id": "the-monkey-and-the-cat-hi",
+    "baseSlug": "the-monkey-and-the-cat",
+    "seoSlug": "bandar-aur-billi",
+    "title": "बंदर और बिल्ली"
+  },
+  {
+    "id": "the-monkey-and-the-crocodile-hi",
+    "baseSlug": "the-monkey-and-the-crocodile",
+    "seoSlug": "the-monkey-and-the-crocodile",
+    "title": "बंदर और मगरमच्छ"
+  },
+  {
+    "id": "the-monkey-and-the-dolphin-hi",
+    "baseSlug": "the-monkey-and-the-dolphin",
+    "seoSlug": "the-monkey-and-the-dolphin",
+    "title": "बंदर और डॉल्फिन"
+  },
+  {
+    "id": "the-monster-cat-hi",
+    "baseSlug": "the-monster-cat",
+    "seoSlug": "the-monster-cat",
+    "title": "राक्षस बिल्ली"
+  },
+  {
+    "id": "the-mother-and-the-wolf-hi",
+    "baseSlug": "the-mother-and-the-wolf",
+    "seoSlug": "maa-aur-bhediya",
+    "title": "माँ और भेड़िया"
+  },
+  {
+    "id": "the-mouse-and-the-weasel-hi",
+    "baseSlug": "the-mouse-and-the-weasel",
+    "seoSlug": "chuha-aur-marjar",
+    "title": "चूहा और नेवला"
+  },
+  {
+    "id": "the-mouse-the-bird-and-the-sausage-hi",
+    "baseSlug": "the-mouse-the-bird-and-the-sausage",
+    "seoSlug": "the-mouse-the-bird-and-the-sausage",
+    "title": "चूहा, चिड़िया और सॉसेज"
+  },
+  {
+    "id": "the-mouses-wedding-hi",
+    "baseSlug": "the-mouses-wedding",
+    "seoSlug": "the-mouses-wedding",
+    "title": "चूहे की शादी"
+  },
+  {
+    "id": "the-mule-hi",
+    "baseSlug": "the-mule",
+    "seoSlug": "khachchar",
+    "title": "खच्चर"
+  },
+  {
+    "id": "the-mustard-seed-hi",
+    "baseSlug": "the-mustard-seed",
+    "seoSlug": "the-mustard-seed",
+    "title": "सरसों का बीज"
+  },
+  {
+    "id": "the-mysterious-island-hi",
+    "baseSlug": "the-mysterious-island",
+    "seoSlug": "the-mysterious-island",
+    "title": "रहस्यमयी द्वीप"
+  },
+  {
+    "id": "the-night-before-christmas-hi",
+    "baseSlug": "the-night-before-christmas",
+    "seoSlug": "the-night-before-christmas",
+    "title": "क्रिसमस की पूर्व संध्या"
+  },
+  {
+    "id": "the-nightingale-hi",
+    "baseSlug": "the-nightingale",
+    "seoSlug": "the-nightingale",
+    "title": "बुलबुल"
+  },
+  {
+    "id": "the-north-wind-and-the-sun-hi",
+    "baseSlug": "the-north-wind-and-the-sun",
+    "seoSlug": "uttar-pavan-aur-surya",
+    "title": "उत्तर पवन और सूर्य"
+  },
+  {
+    "id": "the-oak-and-the-reeds-hi",
+    "baseSlug": "the-oak-and-the-reeds",
+    "seoSlug": "n-n",
+    "title": "ओक और सरकंडे"
+  },
+  {
+    "id": "the-old-house-hi",
+    "baseSlug": "the-old-house",
+    "seoSlug": "the-old-house",
+    "title": "पुराना घर"
+  },
+  {
+    "id": "the-old-lion-hi",
+    "baseSlug": "the-old-lion",
+    "seoSlug": "the-old-lion",
+    "title": "बूढ़ा शेर"
+  },
+  {
+    "id": "the-old-lion-and-the-fox-hi",
+    "baseSlug": "the-old-lion-and-the-fox",
+    "seoSlug": "the-old-lion-and-the-fox",
+    "title": "बूढ़ा शेर और चालाक लोमड़ी"
+  },
+  {
+    "id": "the-old-man-and-the-three-young-men-hi",
+    "baseSlug": "the-old-man-and-the-three-young-men",
+    "seoSlug": "the-old-man-and-the-three-young-men",
+    "title": "बूढ़ा आदमी और तीन युवा लड़के"
+  },
+  {
+    "id": "the-old-man-who-made-flowers-bloom-hi",
+    "baseSlug": "the-old-man-who-made-flowers-bloom",
+    "seoSlug": "the-old-man-who-made-flowers-bloom",
+    "title": "वह बूढ़ा आदमी जिसने फूल खिलाए"
+  },
+  {
+    "id": "the-owl-hi",
+    "baseSlug": "the-owl",
+    "seoSlug": "the-owl",
+    "title": "उल्लू"
+  },
+  {
+    "id": "the-owl-and-the-grasshopper-hi",
+    "baseSlug": "the-owl-and-the-grasshopper",
+    "seoSlug": "ulloo-aur-tidda",
+    "title": "उल्लू और टिड्डा"
+  },
+  {
+    "id": "the-oxen-and-the-wheels-hi",
+    "baseSlug": "the-oxen-and-the-wheels",
+    "seoSlug": "the-oxen-and-the-wheels",
+    "title": "बैल और पहिए"
+  },
+  {
+    "id": "the-parable-of-the-sower-hi",
+    "baseSlug": "the-parable-of-the-sower",
+    "seoSlug": "the-parable-of-the-sower",
+    "title": "बीज बोने वाले की कहानी"
+  },
+  {
+    "id": "the-parable-of-the-talents-hi",
+    "baseSlug": "the-parable-of-the-talents",
+    "seoSlug": "the-parable-of-the-talents",
+    "title": "प्रतिभाओं की कहानी"
+  },
+  {
+    "id": "the-peacock-hi",
+    "baseSlug": "the-peacock",
+    "seoSlug": "mor",
+    "title": "मोर"
+  },
+  {
+    "id": "the-peacock-and-the-crane-hi",
+    "baseSlug": "the-peacock-and-the-crane",
+    "seoSlug": "mor-aur-kren",
+    "title": "मोर और सारस"
+  },
+  {
+    "id": "the-phoenix-and-the-carpet-hi",
+    "baseSlug": "the-phoenix-and-the-carpet",
+    "seoSlug": "the-phoenix-and-the-carpet",
+    "title": "फीनिक्स और कालीन"
+  },
+  {
+    "id": "the-phoenix-the-bird-of-fire-and-rebirth-hi",
+    "baseSlug": "the-phoenix-the-bird-of-fire-and-rebirth",
+    "seoSlug": "phoenix-agni-pakshi-punarjanm",
+    "title": "फीनिक्स: आग और पुनर्जन्म का पक्षी"
+  },
+  {
+    "id": "the-pie-and-the-patty-pan-hi",
+    "baseSlug": "the-pie-and-the-patty-pan",
+    "seoSlug": "the-pie-and-the-patty-pan",
+    "title": "पाई और पैटी-पैन की कहानी"
+  },
+  {
+    "id": "the-pied-piper-of-hamelin-hi",
+    "baseSlug": "the-pied-piper-of-hamelin",
+    "seoSlug": "haemlin-ka-rang-biranga-baansurivala",
+    "title": "हैमलिन का बांसुरी वादक"
+  },
+  {
+    "id": "the-pig-king-hi",
+    "baseSlug": "the-pig-king",
+    "seoSlug": "the-pig-king",
+    "title": "सुअर राजा"
+  },
+  {
+    "id": "the-pink-hi",
+    "baseSlug": "the-pink",
+    "seoSlug": "the-pink",
+    "title": "गुलाबी फूल"
+  },
+  {
+    "id": "the-plaid-trousers-of-mr-raccoon-hi",
+    "baseSlug": "the-plaid-trousers-of-mr-raccoon",
+    "seoSlug": "the-plaid-trousers-of-mr-raccoon",
+    "title": "श्री रैकून की चेकदार पतलून"
+  },
+  {
+    "id": "the-plane-tree-hi",
+    "baseSlug": "the-plane-tree",
+    "seoSlug": "platein-ka-ped",
+    "title": "चिनार का पेड़"
+  },
+  {
+    "id": "the-plant-household-hi",
+    "baseSlug": "the-plant-household",
+    "seoSlug": "the-plant-household",
+    "title": "पौधे का परिवार"
+  },
+  {
+    "id": "the-porcupine-and-the-snakes-hi",
+    "baseSlug": "the-porcupine-and-the-snakes",
+    "seoSlug": "the-porcupine-and-the-snakes",
+    "title": "साही और सांप"
+  },
+  {
+    "id": "the-power-of-fables-hi",
+    "baseSlug": "the-power-of-fables",
+    "seoSlug": "the-power-of-fables",
+    "title": "कहानियों की ताकत"
+  },
+  {
+    "id": "the-prince-and-the-pauper-hi",
+    "baseSlug": "the-prince-and-the-pauper",
+    "seoSlug": "the-prince-and-the-pauper",
+    "title": "राजकुमार और भिखारी"
+  },
+  {
+    "id": "the-prince-and-the-sphinx-hi",
+    "baseSlug": "the-prince-and-the-sphinx",
+    "seoSlug": "the-prince-and-the-sphinx",
+    "title": "राजकुमार और स्फिंक्स"
+  },
+  {
+    "id": "the-princess-and-the-pea-hi",
+    "baseSlug": "the-princess-and-the-pea",
+    "seoSlug": "matar-ki-rajkumari",
+    "title": "राजकुमारी और मटर का दाना"
+  },
+  {
+    "id": "the-prodigal-son-hi",
+    "baseSlug": "the-prodigal-son",
+    "seoSlug": "the-prodigal-son",
+    "title": "उदार पुत्र"
+  },
+  {
+    "id": "the-quack-toad-hi",
+    "baseSlug": "the-quack-toad",
+    "seoSlug": "the-quack-toad",
+    "title": "क्वैक मेंढ़क"
+  },
+  {
+    "id": "the-queen-of-the-sea-hi",
+    "baseSlug": "the-queen-of-the-sea",
+    "seoSlug": "the-queen-of-the-sea",
+    "title": "समुद्र की रानी"
+  },
+  {
+    "id": "the-quest-for-mjolnir-hi",
+    "baseSlug": "the-quest-for-mjolnir",
+    "seoSlug": "mjolnir",
+    "title": "Mjolnir की खोज"
+  },
+  {
+    "id": "the-rabbit-the-weasel-and-the-cat-hi",
+    "baseSlug": "the-rabbit-the-weasel-and-the-cat",
+    "seoSlug": "khargosh-phailin-aur-billi",
+    "title": "खरगोश, नेवला और बिल्ली"
+  },
+  {
+    "id": "the-rabbits-ears-hi",
+    "baseSlug": "the-rabbits-ears",
+    "seoSlug": "the-rabbits-ears",
+    "title": "खरगोश के कान"
+  },
+  {
+    "id": "the-railway-children-hi",
+    "baseSlug": "the-railway-children",
+    "seoSlug": "the-railway-children",
+    "title": "रेलवे के बच्चे"
+  },
+  {
+    "id": "the-rain-elves-hi",
+    "baseSlug": "the-rain-elves",
+    "seoSlug": "the-rain-elves",
+    "title": "बारिश के परियों"
+  },
+  {
+    "id": "the-rat-and-the-elephant-hi",
+    "baseSlug": "the-rat-and-the-elephant",
+    "seoSlug": "chuchundar-aur-hathi",
+    "title": "चूहा और हाथी"
+  },
+  {
+    "id": "the-raven-and-the-swan-hi",
+    "baseSlug": "the-raven-and-the-swan",
+    "seoSlug": "the-raven-and-the-swan",
+    "title": "कौआ और हंस"
+  },
+  {
+    "id": "the-red-headed-league-hi",
+    "baseSlug": "the-red-headed-league",
+    "seoSlug": "the-red-headed-league",
+    "title": "लाल बालों वाली लीग"
+  },
+  {
+    "id": "the-remarkable-rocket-hi",
+    "baseSlug": "the-remarkable-rocket",
+    "seoSlug": "shaandaar-roket",
+    "title": "असाधारण रॉकेट: एक घमंड की कहानी"
+  },
+  {
+    "id": "the-revenge-of-the-fireflies-hi",
+    "baseSlug": "the-revenge-of-the-fireflies",
+    "seoSlug": "the-revenge-of-the-fireflies",
+    "title": "जुगनुओं का बदला"
+  },
+  {
+    "id": "the-revenge-of-the-gnomes-hi",
+    "baseSlug": "the-revenge-of-the-gnomes",
+    "seoSlug": "the-revenge-of-the-gnomes",
+    "title": "बौनों का बदला"
+  },
+  {
+    "id": "the-riddle-hi",
+    "baseSlug": "the-riddle",
+    "seoSlug": "paheli-kahani-bachchon-ke-liye",
+    "title": "पहेली"
+  },
+  {
+    "id": "the-robber-bridegroom-hi",
+    "baseSlug": "the-robber-bridegroom",
+    "seoSlug": "the-robber-bridegroom",
+    "title": "डाकू दूल्हा"
+  },
+  {
+    "id": "the-rose-and-the-butterfly-hi",
+    "baseSlug": "the-rose-and-the-butterfly",
+    "seoSlug": "the-rose-and-the-butterfly",
+    "title": "गुलाब और तितली"
+  },
+  {
+    "id": "the-sabine-women-hi",
+    "baseSlug": "the-sabine-women",
+    "seoSlug": "the-sabine-women",
+    "title": "सबाइन महिलाएँ"
+  },
+  {
+    "id": "the-salmon-of-knowledge-hi",
+    "baseSlug": "the-salmon-of-knowledge",
+    "seoSlug": "the-salmon-of-knowledge",
+    "title": "ज्ञान की सामन मछली"
+  },
+  {
+    "id": "the-sandman-hi",
+    "baseSlug": "the-sandman",
+    "seoSlug": "the-sandman",
+    "title": "रेत का आदमी: मीठे सपने लाने वाला"
+  },
+  {
+    "id": "the-scarecrow-and-the-tin-woodman-hi",
+    "baseSlug": "the-scarecrow-and-the-tin-woodman",
+    "seoSlug": "the-scarecrow-and-the-tin-woodman",
+    "title": "बिजूका और टिन वुडमैन"
+  },
+  {
+    "id": "the-sculptor-and-the-statue-hi",
+    "baseSlug": "the-sculptor-and-the-statue",
+    "seoSlug": "the-sculptor-and-the-statue",
+    "title": "शिल्पकार और जुपिटर की मूर्ति"
+  },
+  {
+    "id": "the-selfish-giant-hi",
+    "baseSlug": "the-selfish-giant",
+    "seoSlug": "svarthi-vishalkay",
+    "title": "स्वार्थी दानव और जादुई दोस्ती"
+  },
+  {
+    "id": "the-selkie-and-the-fisherman-hi",
+    "baseSlug": "the-selkie-and-the-fisherman",
+    "seoSlug": "the-selkie-and-the-fisherman",
+    "title": "सेल्की और मछुआरा"
+  },
+  {
+    "id": "the-serpent-and-the-eagle-hi",
+    "baseSlug": "the-serpent-and-the-eagle",
+    "seoSlug": "the-serpent-and-the-eagle",
+    "title": "साँप और चील"
+  },
+  {
+    "id": "the-sheep-and-the-pig-hi",
+    "baseSlug": "the-sheep-and-the-pig",
+    "seoSlug": "bhed-aur-suar",
+    "title": "भेड़ और सुअर"
+  },
+  {
+    "id": "the-shepherd-and-the-lion-hi",
+    "baseSlug": "the-shepherd-and-the-lion",
+    "seoSlug": "the-shepherd-and-the-lion",
+    "title": "भेड़िया और शेर"
+  },
+  {
+    "id": "the-shepherd-boy-and-the-wolf-hi",
+    "baseSlug": "the-shepherd-boy-and-the-wolf",
+    "seoSlug": "the-shepherd-boy-and-the-wolf",
+    "title": "गड़ेरिया लड़का और भेड़िया"
+  },
+  {
+    "id": "the-shipwrecked-sailor-hi",
+    "baseSlug": "the-shipwrecked-sailor",
+    "seoSlug": "the-shipwrecked-sailor",
+    "title": "जहाज़ का टूटा हुआ नाविक"
+  },
+  {
+    "id": "the-shoes-that-were-danced-to-pieces-hi",
+    "baseSlug": "the-shoes-that-were-danced-to-pieces",
+    "seoSlug": "the-shoes-that-were-danced-to-pieces",
+    "title": "वो जूते जो नाच-नाच कर घिस गए"
+  },
+  {
+    "id": "the-sick-stag-hi",
+    "baseSlug": "the-sick-stag",
+    "seoSlug": "bimar-hiran",
+    "title": "बीमार हिरण"
+  },
+  {
+    "id": "the-singing-bone-hi",
+    "baseSlug": "the-singing-bone",
+    "seoSlug": "the-singing-bone",
+    "title": "गायन हड्डी"
+  },
+  {
+    "id": "the-six-who-went-far-hi",
+    "baseSlug": "the-six-who-went-far",
+    "seoSlug": "the-six-who-went-far",
+    "title": "दुनिया के छह अनोखे साथी"
+  },
+  {
+    "id": "the-sleeping-apple-hi",
+    "baseSlug": "the-sleeping-apple",
+    "seoSlug": "the-sleeping-apple",
+    "title": "सोता हुआ सेब"
+  },
+  {
+    "id": "the-snow-queen-hi",
+    "baseSlug": "the-snow-queen",
+    "seoSlug": "the-snow-queen",
+    "title": "बर्फ की रानी"
+  },
+  {
+    "id": "the-spendthrift-and-the-swallow-hi",
+    "baseSlug": "the-spendthrift-and-the-swallow",
+    "seoSlug": "kharchila-aur-swalo",
+    "title": "फिजूलखर्च और अबाबील"
+  },
+  {
+    "id": "the-stag-and-his-reflection-hi",
+    "baseSlug": "the-stag-and-his-reflection",
+    "seoSlug": "hiran-aur-uski-parchai",
+    "title": "हिरण और उसका प्रतिबिंब"
+  },
+  {
+    "id": "the-stag-the-sheep-and-the-wolf-hi",
+    "baseSlug": "the-stag-the-sheep-and-the-wolf",
+    "seoSlug": "the-stag-the-sheep-and-the-wolf",
+    "title": "हिरण, भेड़, और भेड़िया"
+  },
+  {
+    "id": "the-star-money-hi",
+    "baseSlug": "the-star-money",
+    "seoSlug": "the-star-money",
+    "title": "सितारे का धन"
+  },
+  {
+    "id": "the-steadfast-tin-soldier-hi",
+    "baseSlug": "the-steadfast-tin-soldier",
+    "seoSlug": "adig-tin-sainik",
+    "title": "साहसी सीसा का सिपाही: प्रेम और साहस की कहानी"
+  },
+  {
+    "id": "the-stolen-white-elephant-hi",
+    "baseSlug": "the-stolen-white-elephant",
+    "seoSlug": "the-stolen-white-elephant",
+    "title": "चोरी हुआ सफेद हाथी"
+  },
+  {
+    "id": "the-story-girl-hi",
+    "baseSlug": "the-story-girl",
+    "seoSlug": "the-story-girl",
+    "title": "कहानी वाली लड़की"
+  },
+  {
+    "id": "the-story-of-achilles-hi",
+    "baseSlug": "the-story-of-achilles",
+    "seoSlug": "the-story-of-achilles",
+    "title": "अखिलीस की कहानी: नायक की घातक कमजोरी"
+  },
+  {
+    "id": "the-story-of-arachne-hi",
+    "baseSlug": "the-story-of-arachne",
+    "seoSlug": "arakne-ki-kahani",
+    "title": "अरक्नी की कहानी: देवी को चुनौती देने वाली बुनकर"
+  },
+  {
+    "id": "the-story-of-hercules-the-strongest-hero-hi",
+    "baseSlug": "the-story-of-hercules-the-strongest-hero",
+    "seoSlug": "the-story-of-hercules-the-strongest-hero",
+    "title": "हर्क्यूलिस की कहानी: सबसे मजबूत नायक"
+  },
+  {
+    "id": "the-story-of-lazarus-hi",
+    "baseSlug": "the-story-of-lazarus",
+    "seoSlug": "the-story-of-lazarus",
+    "title": "लाज़र का कहानी"
+  },
+  {
+    "id": "the-story-of-medusa-and-perseus-the-hero-and-the-mirror-shield-hi",
+    "baseSlug": "the-story-of-medusa-and-perseus-the-hero-and-the-mirror-shield",
+    "seoSlug": "medusa-aur-perseus-greek-puran-katha",
+    "title": "मेडुसा और पर्सियस की कहानी: नायक और दर्पण ढाल"
+  },
+  {
+    "id": "the-story-of-night-and-day-hi",
+    "baseSlug": "the-story-of-night-and-day",
+    "seoSlug": "the-story-of-night-and-day",
+    "title": "रात और दिन की कहानी: तारों वाला घोड़ा"
+  },
+  {
+    "id": "the-story-of-odysseus-and-the-cyclops-hi",
+    "baseSlug": "the-story-of-odysseus-and-the-cyclops",
+    "seoSlug": "odysseus-aur-cyclops",
+    "title": "ओडिसियस और साइक्लोप्स की कहानी: राक्षस और 'कोई नहीं'"
+  },
+  {
+    "id": "the-story-of-pandoras-box-curiosity-and-the-tiny-light-en",
+    "baseSlug": "the-story-of-pandoras-box-curiosity-and-the-tiny-light",
+    "seoSlug": "the-story-of-pandoras-box-curiosity-and-the-tiny-light",
+    "title": "पांडोरा का डिब्बा: जिज्ञासा और छोटी रोशनी की कहानी"
+  },
+  {
+    "id": "the-story-of-pegasus-hi",
+    "baseSlug": "the-story-of-pegasus",
+    "seoSlug": "the-story-of-pegasus",
+    "title": "पेगासस की कहानी: पंख वाले घोड़े और नायक बेल्लेरोफोन"
+  },
+  {
+    "id": "the-story-of-persephone-and-hades-hi",
+    "baseSlug": "the-story-of-persephone-and-hades",
+    "seoSlug": "the-story-of-persephone-and-hades",
+    "title": "पर्सेफनी और हेडीज़ की कहानी"
+  },
+  {
+    "id": "the-story-of-the-treasure-seekers-hi",
+    "baseSlug": "the-story-of-the-treasure-seekers",
+    "seoSlug": "the-story-of-the-treasure-seekers",
+    "title": "खजाने की खोज करने वालों की कहानी"
+  },
+  {
+    "id": "the-story-of-the-trojan-horse-greatest-trick-hi",
+    "baseSlug": "the-story-of-the-trojan-horse-greatest-trick",
+    "seoSlug": "the-story-of-the-trojan-horse-greatest-trick",
+    "title": "ट्रोजन घोड़े की कहानी: इतिहास की सबसे बड़ी चाल"
+  },
+  {
+    "id": "the-swallow-and-the-crow-hi",
+    "baseSlug": "the-swallow-and-the-crow",
+    "seoSlug": "the-swallow-and-the-crow",
+    "title": "गुलाब और कौआ"
+  },
+  {
+    "id": "the-tailor-of-gloucester-hi",
+    "baseSlug": "the-tailor-of-gloucester",
+    "seoSlug": "the-tailor-of-gloucester",
+    "title": "ग्लॉस्टर का दर्जी"
+  },
+  {
+    "id": "the-tale-of-peter-rabbit-hi",
+    "baseSlug": "the-tale-of-peter-rabbit",
+    "seoSlug": "peter-khargosh-ki-kahani",
+    "title": "पीटर खरगोश की कहानी"
+  },
+  {
+    "id": "the-tale-of-samuel-whiskers-hi",
+    "baseSlug": "the-tale-of-samuel-whiskers",
+    "seoSlug": "the-tale-of-samuel-whiskers",
+    "title": "सैमुअल व्हिस्कर्स की कहानी"
+  },
+  {
+    "id": "the-taming-of-the-shrew-hi",
+    "baseSlug": "the-taming-of-the-shrew",
+    "seoSlug": "the-taming-of-the-shrew",
+    "title": "शांत स्वभाव की कहानी"
+  },
+  {
+    "id": "the-tempest-hi",
+    "baseSlug": "the-tempest",
+    "seoSlug": "the-tempest",
+    "title": "तूफान: प्रोस्पेरो का जादुई द्वीप"
+  },
+  {
+    "id": "the-ten-commandments-hi",
+    "baseSlug": "the-ten-commandments",
+    "seoSlug": "the-ten-commandments",
+    "title": "दस आज्ञाएँ: आग का पर्वत"
+  },
+  {
+    "id": "the-theft-of-iduns-apples-hi",
+    "baseSlug": "the-theft-of-iduns-apples",
+    "seoSlug": "the-theft-of-iduns-apples",
+    "title": "इडुन के सेबों की चोरी"
+  },
+  {
+    "id": "the-three-billy-goats-gruff-hi",
+    "baseSlug": "the-three-billy-goats-gruff",
+    "seoSlug": "the-three-billy-goats-gruff",
+    "title": "तीन बकरी ग्रफ"
+  },
+  {
+    "id": "the-three-little-pigs-hi",
+    "baseSlug": "the-three-little-pigs",
+    "seoSlug": "the-three-little-pigs",
+    "title": "तीन छोटे सूअर"
+  },
+  {
+    "id": "the-three-wise-men-hi",
+    "baseSlug": "the-three-wise-men",
+    "seoSlug": "the-three-wise-men",
+    "title": "तीन बुद्धिमान व्यक्ति"
+  },
+  {
+    "id": "the-tinderbox-hi",
+    "baseSlug": "the-tinderbox",
+    "seoSlug": "the-tinderbox",
+    "title": "जादुई टिंडरबॉक्स"
+  },
+  {
+    "id": "the-tongue-cut-sparrow-hi",
+    "baseSlug": "the-tongue-cut-sparrow",
+    "seoSlug": "the-tongue-cut-sparrow",
+    "title": "जीभ-कटी गौरैया"
+  },
+  {
+    "id": "the-tooth-mouse-perez-hi",
+    "baseSlug": "the-tooth-mouse-perez",
+    "seoSlug": "daant-wali-chuhiya-perez",
+    "title": "दांत वाला चूहा: पेरेज़ की गुप्त रोमांचक कहानियाँ"
+  },
+  {
+    "id": "the-tortoise-and-the-ducks-hi",
+    "baseSlug": "the-tortoise-and-the-ducks",
+    "seoSlug": "kachua-aur-batakh",
+    "title": "कछुआ और बतखें"
+  },
+  {
+    "id": "the-town-mouse-and-the-country-mouse-hi",
+    "baseSlug": "the-town-mouse-and-the-country-mouse",
+    "seoSlug": "shahar-ka-chuha-aur-gav-ka-chuha",
+    "title": "शहर का चूहा और गाँव का चूहा"
+  },
+  {
+    "id": "the-trailing-arbutus-hi",
+    "baseSlug": "the-trailing-arbutus",
+    "seoSlug": "the-trailing-arbutus",
+    "title": "लता अरबुटस"
+  },
+  {
+    "id": "the-travelers-and-the-purse-hi",
+    "baseSlug": "the-travelers-and-the-purse",
+    "seoSlug": "the-travelers-and-the-purse",
+    "title": "यात्रियों और थैली की कहानी"
+  },
+  {
+    "id": "the-travelers-and-the-sea-hi",
+    "baseSlug": "the-travelers-and-the-sea",
+    "seoSlug": "yatri-aur-samudra",
+    "title": "यात्रियों और समुद्र"
+  },
+  {
+    "id": "the-tree-poulsson-hi",
+    "baseSlug": "the-tree-poulsson",
+    "seoSlug": "the-tree-poulsson",
+    "title": "वृक्ष"
+  },
+  {
+    "id": "the-twelve-brothers-hi",
+    "baseSlug": "the-twelve-brothers",
+    "seoSlug": "the-twelve-brothers",
+    "title": "बारह भाई"
+  },
+  {
+    "id": "the-two-friends-hi",
+    "baseSlug": "the-two-friends",
+    "seoSlug": "the-two-friends",
+    "title": "दो दोस्तों की कहानी"
+  },
+  {
+    "id": "the-two-goats-hi",
+    "baseSlug": "the-two-goats",
+    "seoSlug": "do-bakriyan",
+    "title": "दो बकरियों की कहानी"
+  },
+  {
+    "id": "the-two-pigeons-hi",
+    "baseSlug": "the-two-pigeons",
+    "seoSlug": "the-two-pigeons",
+    "title": "दो कबूतर"
+  },
+  {
+    "id": "the-two-pots-hi",
+    "baseSlug": "the-two-pots",
+    "seoSlug": "do-bartan",
+    "title": "दो घड़े"
+  },
+  {
+    "id": "the-ugly-duckling-hi",
+    "baseSlug": "the-ugly-duckling",
+    "seoSlug": "badasurat-battakh",
+    "title": "कुरूप बत्तख का बच्चा"
+  },
+  {
+    "id": "the-vain-jackdaw-hi",
+    "baseSlug": "the-vain-jackdaw",
+    "seoSlug": "the-vain-jackdaw",
+    "title": "घमंडी कौआ और उसके उधार के पंख"
+  },
+  {
+    "id": "the-vain-little-mouse-hi",
+    "baseSlug": "the-vain-little-mouse",
+    "seoSlug": "the-vain-little-mouse",
+    "title": "घमंडी चुहिया"
+  },
+  {
+    "id": "the-valiant-little-tailor-hi",
+    "baseSlug": "the-valiant-little-tailor",
+    "seoSlug": "veer-chhota-darzi",
+    "title": "बहादुर दर्जी"
+  },
+  {
+    "id": "the-valkyries-hi",
+    "baseSlug": "the-valkyries",
+    "seoSlug": "the-valkyries",
+    "title": "वैल्किरीज़ और वल्हल्ला"
+  },
+  {
+    "id": "the-velveteen-rabbit-hi",
+    "baseSlug": "the-velveteen-rabbit",
+    "seoSlug": "the-velveteen-rabbit",
+    "title": "मखमली खरगोश"
+  },
+  {
+    "id": "the-voyage-of-bran-hi",
+    "baseSlug": "the-voyage-of-bran",
+    "seoSlug": "the-voyage-of-bran",
+    "title": "ब्रान की यात्रा"
+  },
+  {
+    "id": "the-war-prayer-hi",
+    "baseSlug": "the-war-prayer",
+    "seoSlug": "the-war-prayer",
+    "title": "युद्ध की प्रार्थना"
+  },
+  {
+    "id": "the-water-bloom-hi",
+    "baseSlug": "the-water-bloom",
+    "seoSlug": "the-water-bloom",
+    "title": "जल का फूल"
+  },
+  {
+    "id": "the-water-of-life-hi",
+    "baseSlug": "the-water-of-life",
+    "seoSlug": "jeevan-ka-jal",
+    "title": "जीवन का जल"
+  },
+  {
+    "id": "the-wedding-at-cana-hi",
+    "baseSlug": "the-wedding-at-cana",
+    "seoSlug": "the-wedding-at-cana",
+    "title": "काना की शादी"
+  },
+  {
+    "id": "the-white-cadejo-hi",
+    "baseSlug": "the-white-cadejo",
+    "seoSlug": "the-white-cadejo",
+    "title": "सफेद कदेहो"
+  },
+  {
+    "id": "the-white-snake-hi",
+    "baseSlug": "the-white-snake",
+    "seoSlug": "the-white-snake",
+    "title": "सफेद सांप"
+  },
+  {
+    "id": "the-widows-offering-hi",
+    "baseSlug": "the-widows-offering",
+    "seoSlug": "the-widows-offering",
+    "title": "विधवा का दान"
+  },
+  {
+    "id": "the-wild-boar-and-the-fox-hi",
+    "baseSlug": "the-wild-boar-and-the-fox",
+    "seoSlug": "jangli-suar-aur-lomdi",
+    "title": "जंगली सूअर और लोमड़ी"
+  },
+  {
+    "id": "the-wild-swans-hi",
+    "baseSlug": "the-wild-swans",
+    "seoSlug": "the-wild-swans",
+    "title": "जंगली हंस"
+  },
+  {
+    "id": "the-wind-and-the-sun-poulsson-hi",
+    "baseSlug": "the-wind-and-the-sun-poulsson",
+    "seoSlug": "the-wind-and-the-sun-poulsson",
+    "title": "हवा और सूरज"
+  },
+  {
+    "id": "the-wise-old-gander-hi",
+    "baseSlug": "the-wise-old-gander",
+    "seoSlug": "the-wise-old-gander",
+    "title": "बुद्धिमान बूढ़ा हंस"
+  },
+  {
+    "id": "the-wishing-table-gold-ass-cudgel-hi",
+    "baseSlug": "the-wishing-table-gold-ass-cudgel",
+    "seoSlug": "the-wishing-table-gold-ass-cudgel",
+    "title": "इच्छा की मेज, सोने का गधा, और बोरी में डंडा"
+  },
+  {
+    "id": "the-wolf-and-his-shadow-hi",
+    "baseSlug": "the-wolf-and-his-shadow",
+    "seoSlug": "bhediya-aur-uski-chhaya",
+    "title": "भेड़िया और उसकी परछाई"
+  },
+  {
+    "id": "the-wolf-and-the-ass-hi",
+    "baseSlug": "the-wolf-and-the-ass",
+    "seoSlug": "bhediya-aur-gadha",
+    "title": "भेड़िया और गधा"
+  },
+  {
+    "id": "the-wolf-and-the-crane-hi",
+    "baseSlug": "the-wolf-and-the-crane",
+    "seoSlug": "bhediya-aur-saras",
+    "title": "भेड़िया और सारस"
+  },
+  {
+    "id": "the-wolf-and-the-goat-hi",
+    "baseSlug": "the-wolf-and-the-goat",
+    "seoSlug": "bhediya-aur-bakri",
+    "title": "भेड़िया और बकरी"
+  },
+  {
+    "id": "the-wolf-and-the-house-dog-hi",
+    "baseSlug": "the-wolf-and-the-house-dog",
+    "seoSlug": "bhediya-aur-ghar-ka-kutta",
+    "title": "भेड़िया और घर का कुत्ता"
+  },
+  {
+    "id": "the-wolf-and-the-kid-hi",
+    "baseSlug": "the-wolf-and-the-kid",
+    "seoSlug": "bhediya-aur-bachcha",
+    "title": "भेड़िया और बकरी का बच्चा"
+  },
+  {
+    "id": "the-wolf-and-the-lamb-hi",
+    "baseSlug": "the-wolf-and-the-lamb",
+    "seoSlug": "bhediya-aur-memna",
+    "title": "भेड़िया और मेमना"
+  },
+  {
+    "id": "the-wolf-and-the-lean-dog-hi",
+    "baseSlug": "the-wolf-and-the-lean-dog",
+    "seoSlug": "bhediya-aur-patla-kutta",
+    "title": "भेड़िया और दुबला कुत्ता"
+  },
+  {
+    "id": "the-wolf-and-the-lion-hi",
+    "baseSlug": "the-wolf-and-the-lion",
+    "seoSlug": "bhediya-aur-sher",
+    "title": "भेड़िया और शेर"
+  },
+  {
+    "id": "the-wolf-and-the-seven-young-kids-hi",
+    "baseSlug": "the-wolf-and-the-seven-young-kids",
+    "seoSlug": "the-wolf-and-the-seven-young-kids",
+    "title": "भेड़िया और सात छोटे बच्चे"
+  },
+  {
+    "id": "the-wolf-and-the-sheep-hi",
+    "baseSlug": "the-wolf-and-the-sheep",
+    "seoSlug": "bhediya-aur-bhed",
+    "title": "भेड़िया और भेड़"
+  },
+  {
+    "id": "the-wolf-and-the-shepherd-hi",
+    "baseSlug": "the-wolf-and-the-shepherd",
+    "seoSlug": "bhediya-aur-charwaha",
+    "title": "भेड़िया और चरवाहा"
+  },
+  {
+    "id": "the-wolf-in-sheeps-clothing-hi",
+    "baseSlug": "the-wolf-in-sheeps-clothing",
+    "seoSlug": "the-wolf-in-sheeps-clothing",
+    "title": "भेड़ की खाल में भेड़िया"
+  },
+  {
+    "id": "the-wolf-the-kid-and-the-goat-hi",
+    "baseSlug": "the-wolf-the-kid-and-the-goat",
+    "seoSlug": "the-wolf-the-kid-and-the-goat",
+    "title": "भेड़िया, बच्चा, और बकरी"
+  },
+  {
+    "id": "the-wolves-and-the-sheep-hi",
+    "baseSlug": "the-wolves-and-the-sheep",
+    "seoSlug": "the-wolves-and-the-sheep",
+    "title": "भेड़िए और भेड़ें"
+  },
+  {
+    "id": "the-wonderful-musician-hi",
+    "baseSlug": "the-wonderful-musician",
+    "seoSlug": "the-wonderful-musician",
+    "title": "अद्भुत संगीतकार"
+  },
+  {
+    "id": "the-young-crab-and-his-mother-hi",
+    "baseSlug": "the-young-crab-and-his-mother",
+    "seoSlug": "the-young-crab-and-his-mother",
+    "title": "युवा केकड़ा और उसकी माँ"
+  },
+  {
+    "id": "yuvak-raja-kahani",
+    "baseSlug": "the-young-king",
+    "seoSlug": "yuvak-raja-kahani",
+    "title": "युवा राजा"
+  },
+  {
+    "id": "theseus-and-the-minotaur-terror-in-the-labyrinth-hi",
+    "baseSlug": "theseus-and-the-minotaur-terror-in-the-labyrinth",
+    "seoSlug": "thisiyus-aur-minotaur-greek-puran-katha",
+    "title": "थीसियस और मिनोटौर: भूलभुलैया का आतंक"
+  },
+  {
+    "id": "thor-and-the-giants-hi",
+    "baseSlug": "thor-and-the-giants",
+    "seoSlug": "thor-and-the-giants",
+    "title": "थॉर और दानव"
+  },
+  {
+    "id": "thoth-and-the-gift-of-writing-hi",
+    "baseSlug": "thoth-and-the-gift-of-writing",
+    "seoSlug": "thoth-and-the-gift-of-writing",
+    "title": "ठोथ और लेखन का उपहार"
+  },
+  {
+    "id": "three-bullocks-and-a-lion-hi",
+    "baseSlug": "three-bullocks-and-a-lion",
+    "seoSlug": "three-bullocks-and-a-lion",
+    "title": "तीन बैल और एक शेर"
+  },
+  {
+    "id": "three-princes-hi",
+    "baseSlug": "three-princes",
+    "seoSlug": "three-princes",
+    "title": "तीन राजकुमार और राजकुमारी"
+  },
+  {
+    "id": "thumbelina-hi",
+    "baseSlug": "thumbelina",
+    "seoSlug": "thumbelina",
+    "title": "थम्बेलिना"
+  },
+  {
+    "id": "tiktok-and-the-nome-king-hi",
+    "baseSlug": "tiktok-and-the-nome-king",
+    "seoSlug": "tiktok-and-the-nome-king",
+    "title": "टिकटॉक और नोम राजा"
+  },
+  {
+    "id": "timun-mas-y-el-entrenador-de-madera-hi",
+    "baseSlug": "timun-mas-y-el-entrenador-de-madera",
+    "seoSlug": "timun-mas-y-el-entrenador-de-madera",
+    "title": "टिमुन मास और लकड़ी का प्रशिक्षक"
+  },
+  {
+    "id": "toads-and-diamonds-hi",
+    "baseSlug": "toads-and-diamonds",
+    "seoSlug": "toads-and-diamonds",
+    "title": "मेंढक और हीरे"
+  },
+  {
+    "id": "tom-kitten-hi",
+    "baseSlug": "tom-kitten",
+    "seoSlug": "tom-kitten",
+    "title": "टॉम किटन की कहानी"
+  },
+  {
+    "id": "tom-sawyer-detective-hi",
+    "baseSlug": "tom-sawyer-detective",
+    "seoSlug": "tom-sawyer-detective",
+    "title": "टॉम सॉयर, जासूस"
+  },
+  {
+    "id": "tom-thumb-hi",
+    "baseSlug": "tom-thumb",
+    "seoSlug": "tom-thumb-kahani",
+    "title": "टॉम अंगूठा"
+  },
+  {
+    "id": "toomai-of-the-elephants-hi",
+    "baseSlug": "toomai-of-the-elephants",
+    "seoSlug": "toomai-of-the-elephants",
+    "title": "हाथियों का दोस्त तूमाई"
+  },
+  {
+    "id": "tung-tung-sahur-hi",
+    "baseSlug": "tung-tung-sahur",
+    "seoSlug": "tung-tung-sahur",
+    "title": "विश्व कप का ढोल: तुंग-तुंग सहूर की कहानी"
+  },
+  {
+    "id": "tung-tung-sahur-pandilla-caos-hi",
+    "baseSlug": "tung-tung-sahur-pandilla-caos",
+    "seoSlug": "tung-tung-sahur-pandilla-caos",
+    "title": "टंग टंग साहुर और कैओस की गैंग की कहानी"
+  },
+  {
+    "id": "twelfth-night-hi",
+    "baseSlug": "twelfth-night",
+    "seoSlug": "twelfth-night",
+    "title": "बारहवीं रात"
+  },
+  {
+    "id": "twenty-thousand-leagues-under-the-sea-hi",
+    "baseSlug": "twenty-thousand-leagues-under-the-sea",
+    "seoSlug": "twenty-thousand-leagues-under-the-sea",
+    "title": "समुद्र के बीस हजार लीग नीचे"
+  },
+  {
+    "id": "two-bad-mice-hi",
+    "baseSlug": "two-bad-mice",
+    "seoSlug": "two-bad-mice",
+    "title": "दो शैतान चूहों की कहानी"
+  },
+  {
+    "id": "two-travelers-and-a-bear-hi",
+    "baseSlug": "two-travelers-and-a-bear",
+    "seoSlug": "do-yatri-aur-ek-bhalu",
+    "title": "दो यात्री और एक भालू"
+  },
+  {
+    "id": "urashima-taro-hi",
+    "baseSlug": "urashima-taro",
+    "seoSlug": "urashima-taro",
+    "title": "उराशिमा तारो"
+  },
+  {
+    "id": "uriko-hime-hi",
+    "baseSlug": "uriko-hime",
+    "seoSlug": "uriko-hime",
+    "title": "तरबूज की राजकुमारी"
+  },
+  {
+    "id": "vitoria-regia-hi",
+    "baseSlug": "vitoria-regia",
+    "seoSlug": "vitoria-regia",
+    "title": "वितोरिया रेजिया: तारा जो फूल बन गया"
+  },
+  {
+    "id": "walking-on-water-hi",
+    "baseSlug": "walking-on-water",
+    "seoSlug": "walking-on-water",
+    "title": "पानी पर चलना"
+  },
+  {
+    "id": "what-the-clock-told-dolly-hi",
+    "baseSlug": "what-the-clock-told-dolly",
+    "seoSlug": "what-the-clock-told-dolly",
+    "title": "घड़ी ने डॉली को क्या बताया"
+  },
+  {
+    "id": "white-fang-hi",
+    "baseSlug": "white-fang",
+    "seoSlug": "white-fang",
+    "title": "कोलमिलो ब्लैंको"
+  },
+  {
+    "id": "winnie-the-pooh-hi",
+    "baseSlug": "winnie-the-pooh",
+    "seoSlug": "winnie-the-pooh",
+    "title": "विनी द पूह"
+  },
+  {
+    "id": "winnie-the-pooh-honey-trap-hi",
+    "baseSlug": "winnie-the-pooh-honey-trap",
+    "seoSlug": "vini-da-pu-aur-shahad-ka-jaal",
+    "title": "विनी द पूह और शहद का जाल: एक तंग फँसाव की कहानी"
+  },
+  {
+    "id": "yamata-no-orochi-hi",
+    "baseSlug": "yamata-no-orochi",
+    "seoSlug": "yamata-no-orochi",
+    "title": "यमाता नो ओरोची (आठ सिरों वाला अजगर)"
+  },
+  {
+    "id": "yggdrasil-the-world-tree-hi",
+    "baseSlug": "yggdrasil-the-world-tree",
+    "seoSlug": "yggdrasil-the-world-tree",
+    "title": "यग्द्रसिल: नौ दुनियाएँ"
+  }
+]

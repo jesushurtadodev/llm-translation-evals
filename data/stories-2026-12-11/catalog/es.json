@@ -1,0 +1,3938 @@
+[
+  {
+    "id": "a-childs-dream-of-a-star-es",
+    "baseSlug": "a-childs-dream-of-a-star",
+    "seoSlug": "el-sueno-de-una-estrella-de-un-nino",
+    "title": "El Sueño de una Estrella de un Niño"
+  },
+  {
+    "id": "a-christmas-carol-es",
+    "baseSlug": "a-christmas-carol",
+    "seoSlug": "un-cuento-de-navidad",
+    "title": "Un Cuento de Navidad"
+  },
+  {
+    "id": "a-dogs-tale-es",
+    "baseSlug": "a-dogs-tale",
+    "seoSlug": "la-historia-de-un-perro",
+    "title": "La Historia de un Perro"
+  },
+  {
+    "id": "a-dormir-va-la-rosa-es",
+    "baseSlug": "a-dormir-va-la-rosa",
+    "seoSlug": "a-dormir-va-la-rosa",
+    "title": "A dormir va la rosa"
+  },
+  {
+    "id": "a-horses-tale-es",
+    "baseSlug": "a-horses-tale",
+    "seoSlug": "la-historia-de-un-caballo",
+    "title": "La Historia de un Caballo"
+  },
+  {
+    "id": "a-la-nanita-nana-es",
+    "baseSlug": "a-la-nanita-nana",
+    "seoSlug": "a-la-nanita-nana",
+    "title": "A la nanita nana"
+  },
+  {
+    "id": "a-midsummer-nights-dream-es",
+    "baseSlug": "a-midsummer-nights-dream",
+    "seoSlug": "un-sueno-de-una-noche-de-verano",
+    "title": "Un Sueño de una Noche de Verano"
+  },
+  {
+    "id": "a-raven-and-a-swan-es",
+    "baseSlug": "a-raven-and-a-swan",
+    "seoSlug": "un-cuervo-y-un-cisne",
+    "title": "Un Cuervo y un Cisne"
+  },
+  {
+    "id": "a-scandal-in-bohemia-es",
+    "baseSlug": "a-scandal-in-bohemia",
+    "seoSlug": "un-escandalo-en-bohemia",
+    "title": "Un Escándalo en Bohemia"
+  },
+  {
+    "id": "a-study-in-scarlet-es",
+    "baseSlug": "a-study-in-scarlet",
+    "seoSlug": "un-estudio-en-escarlata",
+    "title": "Un Estudio en Escarlata"
+  },
+  {
+    "id": "a-tale-of-two-cities-es",
+    "baseSlug": "a-tale-of-two-cities",
+    "seoSlug": "una-historia-de-dos-ciudades",
+    "title": "Una Historia de Dos Ciudades"
+  },
+  {
+    "id": "abraham-and-the-stars-es",
+    "baseSlug": "abraham-and-the-stars",
+    "seoSlug": "abraham-y-las-estrellas-el-gran-viaje",
+    "title": "Abraham y las Estrellas: El Gran Viaje"
+  },
+  {
+    "id": "adam-and-eve-in-the-garden-es",
+    "baseSlug": "adam-and-eve-in-the-garden",
+    "seoSlug": "adan-y-eva-en-el-jardin-del-eden",
+    "title": "Adán y Eva en el Jardín del Edén"
+  },
+  {
+    "id": "aladdin-es",
+    "baseSlug": "aladdin",
+    "seoSlug": "aladino-y-la-lampara-magica",
+    "title": "Aladino y la Lámpara Mágica"
+  },
+  {
+    "id": "ali-baba-es",
+    "baseSlug": "ali-baba",
+    "seoSlug": "ali-baba-y-los-cuarenta-ladrones",
+    "title": "Ali Babá y los Cuarenta Ladrones"
+  },
+  {
+    "id": "alice-in-wonderland-es",
+    "baseSlug": "alice-in-wonderland",
+    "seoSlug": "alicia-en-el-pais-de-las-maravillas",
+    "title": "Alicia en el País de las Maravillas"
+  },
+  {
+    "id": "anansi-and-the-sky-gods-stories-es",
+    "baseSlug": "anansi-and-the-sky-gods-stories",
+    "seoSlug": "anansi-y-las-historias-del-dios-del-cielo",
+    "title": "Anansi y las Historias del Dios del Cielo"
+  },
+  {
+    "id": "anne-of-avonlea-es",
+    "baseSlug": "anne-of-avonlea",
+    "seoSlug": "ana-de-avonlea",
+    "title": "Ana de Avonlea"
+  },
+  {
+    "id": "anne-of-green-gables-es",
+    "baseSlug": "anne-of-green-gables",
+    "seoSlug": "ana-de-tejas-verdes",
+    "title": "Ana de Tejas Verdes"
+  },
+  {
+    "id": "annie-oakley-es",
+    "baseSlug": "annie-oakley",
+    "seoSlug": "annie-oakley-la-nina-que-nunca-fallaba",
+    "title": "Annie Oakley: La Niña Que Nunca Fallaba"
+  },
+  {
+    "id": "anubis-and-the-scales-of-truth-es",
+    "baseSlug": "anubis-and-the-scales-of-truth",
+    "seoSlug": "anubis-y-las-escalas-de-la-verdad",
+    "title": "Anubis y la Balanza de la Verdad"
+  },
+  {
+    "id": "apollo-and-daphne-es",
+    "baseSlug": "apollo-and-daphne",
+    "seoSlug": "apolo-y-dafne",
+    "title": "Apolo y Dafne"
+  },
+  {
+    "id": "around-the-world-in-eighty-days-es",
+    "baseSlug": "around-the-world-in-eighty-days",
+    "seoSlug": "la-vuelta-al-mundo-en-ochenta-dias",
+    "title": "La Vuelta al Mundo en Ochenta Días"
+  },
+  {
+    "id": "arpa-de-luna-es",
+    "baseSlug": "arpa-de-luna",
+    "seoSlug": "arpa-de-luna",
+    "title": "Arpa de luna"
+  },
+  {
+    "id": "arrorro-mi-nino-es",
+    "baseSlug": "arrorro-mi-nino",
+    "seoSlug": "arrorro-mi-nino",
+    "title": "Arrorró mi niño"
+  },
+  {
+    "id": "artemis-and-her-silver-bow-es",
+    "baseSlug": "artemis-and-her-silver-bow",
+    "seoSlug": "artemisa-y-su-arco-de-plata",
+    "title": "Artemisa y su Arco de Plata"
+  },
+  {
+    "id": "as-you-like-it-es",
+    "baseSlug": "as-you-like-it",
+    "seoSlug": "como-gusteis",
+    "title": "Como Tú Lo Quieras"
+  },
+  {
+    "id": "atalanta-the-swift-huntress-es",
+    "baseSlug": "atalanta-the-swift-huntress",
+    "seoSlug": "atalanta-la-cazadora-veloz",
+    "title": "Atalanta: La Cazadora Veloz"
+  },
+  {
+    "id": "athena-and-poseidon-the-gift-for-athens-es",
+    "baseSlug": "athena-and-poseidon-the-gift-for-athens",
+    "seoSlug": "atenea-y-poseidon-el-regalo-para-atenas",
+    "title": "Atenea y Poseidón: El Regalo para Atenas"
+  },
+  {
+    "id": "baby-hermes-and-apollos-cattle-es",
+    "baseSlug": "baby-hermes-and-apollos-cattle",
+    "seoSlug": "el-bebe-hermes-y-el-ganado-de-apolo",
+    "title": "El bebé Hermes y el ganado de Apolo"
+  },
+  {
+    "id": "baby-moses-in-the-river-es",
+    "baseSlug": "baby-moses-in-the-river",
+    "seoSlug": "el-bebe-moises-en-el-rio",
+    "title": "El bebé Moisés en el río"
+  },
+  {
+    "id": "baldur-the-beautiful-es",
+    "baseSlug": "baldur-the-beautiful",
+    "seoSlug": "baldur-el-hermoso",
+    "title": "Baldur el Hermoso"
+  },
+  {
+    "id": "bastet-the-cat-goddess-es",
+    "baseSlug": "bastet-the-cat-goddess",
+    "seoSlug": "bastet-la-diosa-gata",
+    "title": "Bastet, la Diosa Gata"
+  },
+  {
+    "id": "beauty-and-the-beast-es",
+    "baseSlug": "beauty-and-the-beast",
+    "seoSlug": "la-bella-y-la-bestia",
+    "title": "La Bella y la Bestia"
+  },
+  {
+    "id": "becquer-master-perez-the-organist-es",
+    "baseSlug": "becquer-master-perez-the-organist",
+    "seoSlug": "maestro-perez-el-organista",
+    "title": "Maestro Pérez el Organista"
+  },
+  {
+    "id": "becquer-the-gnome-es",
+    "baseSlug": "becquer-the-gnome",
+    "seoSlug": "el-gnomo-del-moncayo",
+    "title": "El Gnomo del Moncayo"
+  },
+  {
+    "id": "becquer-the-green-eyes-es",
+    "baseSlug": "becquer-the-green-eyes",
+    "seoSlug": "los-ojos-verdes-de-la-fuente",
+    "title": "Los Ojos Verdes de la Fuente"
+  },
+  {
+    "id": "becquer-the-moonbeam-es",
+    "baseSlug": "becquer-the-moonbeam",
+    "seoSlug": "el-rayo-de-luna",
+    "title": "El Rayo de Luna"
+  },
+  {
+    "id": "becquer-the-moorish-cave-es",
+    "baseSlug": "becquer-the-moorish-cave",
+    "seoSlug": "la-cueva-de-la-princesa-mora",
+    "title": "La Cueva de la Princesa Mora"
+  },
+  {
+    "id": "becquer-the-white-doe-es",
+    "baseSlug": "becquer-the-white-doe",
+    "seoSlug": "la-cierva-blanca",
+    "title": "La Cierva Blanca"
+  },
+  {
+    "id": "bellerophon-and-the-chimera-es",
+    "baseSlug": "bellerophon-and-the-chimera",
+    "seoSlug": "belerofonte-y-la-quimera",
+    "title": "Belerofonte y la Quimera"
+  },
+  {
+    "id": "belling-the-cat-es",
+    "baseSlug": "belling-the-cat",
+    "seoSlug": "poner-un-cascabel-al-gato",
+    "title": "Ponerle un Cascabel al Gato"
+  },
+  {
+    "id": "benjamin-bunny-es",
+    "baseSlug": "benjamin-bunny",
+    "seoSlug": "la-historia-de-benjamin-el-conejo",
+    "title": "La Historia de Benjamín el Conejo"
+  },
+  {
+    "id": "bluebeard-es",
+    "baseSlug": "bluebeard",
+    "seoSlug": "barba-azul",
+    "title": "Barba Azul - Cuento infantil"
+  },
+  {
+    "id": "body-without-soul-es",
+    "baseSlug": "body-without-soul",
+    "seoSlug": "el-cuerpo-sin-alma",
+    "title": "El Cuerpo Sin Alma"
+  },
+  {
+    "id": "boitata-es",
+    "baseSlug": "boitata",
+    "seoSlug": "boitata-la-serpiente-de-fuego",
+    "title": "Boitata: La Serpiente de Fuego"
+  },
+  {
+    "id": "boto-cor-de-rosa-es",
+    "baseSlug": "boto-cor-de-rosa",
+    "seoSlug": "boto-cor-de-rosa-el-delfin-rosado-del-rio",
+    "title": "Boto Cor-de-Rosa: El Delfín Rosado del Río"
+  },
+  {
+    "id": "brigid-and-the-eternal-flame-es",
+    "baseSlug": "brigid-and-the-eternal-flame",
+    "seoSlug": "brigid-y-la-llama-eterna",
+    "title": "Brigid y la Llama Eterna"
+  },
+  {
+    "id": "buchettino-es",
+    "baseSlug": "buchettino",
+    "seoSlug": "buchettino",
+    "title": "Buchettino"
+  },
+  {
+    "id": "bumba-meu-boi-es",
+    "baseSlug": "bumba-meu-boi",
+    "seoSlug": "bumba-meu-boi-el-buey-que-volvio-a-la-vida",
+    "title": "Bumba Meu Boi: El Buey Que Volvió a la Vida"
+  },
+  {
+    "id": "bunbuku-chagama-es",
+    "baseSlug": "bunbuku-chagama",
+    "seoSlug": "la-tetera-de-la-suerte",
+    "title": "La Tetera de la Suerte"
+  },
+  {
+    "id": "caipora-es",
+    "baseSlug": "caipora",
+    "seoSlug": "caipora-el-guardian-salvaje",
+    "title": "Caipora: El Guardián Salvaje"
+  },
+  {
+    "id": "campanas-lejanas-es",
+    "baseSlug": "campanas-lejanas",
+    "seoSlug": "campanas-lejanas",
+    "title": "Campanas lejanas"
+  },
+  {
+    "id": "captain-stormalong-es",
+    "baseSlug": "captain-stormalong",
+    "seoSlug": "el-capitan-stormalong-el-marinero-gigante",
+    "title": "El Capitán Stormalong: El Marinero Gigante"
+  },
+  {
+    "id": "cat-and-mouse-partners-es",
+    "baseSlug": "cat-and-mouse-partners",
+    "seoSlug": "gato-y-raton-una-dulce-amistad",
+    "title": "Gato y Ratón: Una Dulce Amistad"
+  },
+  {
+    "id": "cinco-lobitos-es",
+    "baseSlug": "cinco-lobitos",
+    "seoSlug": "cinco-lobitos",
+    "title": "Cinco lobitos"
+  },
+  {
+    "id": "cinderella-es",
+    "baseSlug": "cinderella",
+    "seoSlug": "cenicienta",
+    "title": "Cenicienta"
+  },
+  {
+    "id": "clarinete-al-anochecer-es",
+    "baseSlug": "clarinete-al-anochecer",
+    "seoSlug": "clarinete-al-anochecer",
+    "title": "Clarinete al anochecer"
+  },
+  {
+    "id": "clever-else-es",
+    "baseSlug": "clever-else",
+    "seoSlug": "elsa-la-lista",
+    "title": "Elsa la Lista"
+  },
+  {
+    "id": "coyotl-es",
+    "baseSlug": "coyotl",
+    "seoSlug": "coyotl",
+    "title": "Coyotl"
+  },
+  {
+    "id": "cu-chulainn-the-hound-of-ulster-es",
+    "baseSlug": "cu-chulainn-the-hound-of-ulster",
+    "seoSlug": "cu-chulainn-el-sabueso-de-ulster",
+    "title": "Cu Chulainn: El Sabueso de Ulster"
+  },
+  {
+    "id": "cuca-es",
+    "baseSlug": "cuca",
+    "seoSlug": "cuca-el-caiman-que-no-podia-asustar-a-nadie",
+    "title": "Cuca: El Caimán Que No Podía Asustar a Nadie"
+  },
+  {
+    "id": "cuerdas-de-terciopelo-es",
+    "baseSlug": "cuerdas-de-terciopelo",
+    "seoSlug": "cuerdas-de-terciopelo",
+    "title": "Cuerdas de terciopelo"
+  },
+  {
+    "id": "curupira-es",
+    "baseSlug": "curupira",
+    "seoSlug": "curupira-guardian-del-bosque",
+    "title": "Curupira: Guardián del Bosque"
+  },
+  {
+    "id": "dame-crickets-story-es",
+    "baseSlug": "dame-crickets-story",
+    "seoSlug": "la-historia-de-dona-grillo",
+    "title": "La Historia de Doña Grillo"
+  },
+  {
+    "id": "daniel-in-the-lions-den-es",
+    "baseSlug": "daniel-in-the-lions-den",
+    "seoSlug": "daniel-en-el-foso-de-los-leones",
+    "title": "Daniel en el Foso de los Leones"
+  },
+  {
+    "id": "david-and-goliath-es",
+    "baseSlug": "david-and-goliath",
+    "seoSlug": "david-y-goliat",
+    "title": "David y Goliat"
+  },
+  {
+    "id": "david-copperfield-es",
+    "baseSlug": "david-copperfield",
+    "seoSlug": "david-copperfield",
+    "title": "David Copperfield"
+  },
+  {
+    "id": "david-the-shepherd-boy-es",
+    "baseSlug": "david-the-shepherd-boy",
+    "seoSlug": "david-el-pastor-y-su-arpa",
+    "title": "David, el Pastor y Su Arpa"
+  },
+  {
+    "id": "don-quixote-cave-of-montesinos-es",
+    "baseSlug": "don-quixote-cave-of-montesinos",
+    "seoSlug": "don-quijote-y-la-cueva-de-montesinos",
+    "title": "Don Quijote y la Cueva de Montesinos"
+  },
+  {
+    "id": "don-quixote-clavileno-es",
+    "baseSlug": "don-quixote-clavileno",
+    "seoSlug": "don-quijote-y-el-vuelo-de-clavileno",
+    "title": "Don Quijote y el Vuelo de Clavileño"
+  },
+  {
+    "id": "don-quixote-dulcinea-es",
+    "baseSlug": "don-quixote-dulcinea",
+    "seoSlug": "don-quijote-y-la-princesa-dulcinea",
+    "title": "Don Quijote y la Princesa Dulcinea"
+  },
+  {
+    "id": "don-quixote-enchanted-inn-es",
+    "baseSlug": "don-quixote-enchanted-inn",
+    "seoSlug": "don-quijote-y-la-venta-encantada",
+    "title": "Don Quijote y la Venta Encantada"
+  },
+  {
+    "id": "don-quixote-helmet-of-mambrino-es",
+    "baseSlug": "don-quixote-helmet-of-mambrino",
+    "seoSlug": "don-quijote-y-el-yelmo-de-mambrino",
+    "title": "Don Quijote y el Yelmo de Mambrino"
+  },
+  {
+    "id": "don-quixote-island-of-sancho-es",
+    "baseSlug": "don-quixote-island-of-sancho",
+    "seoSlug": "don-quijote-y-la-isla-de-sancho",
+    "title": "Don Quijote y la Isla de Sancho"
+  },
+  {
+    "id": "don-quixote-magic-potion-es",
+    "baseSlug": "don-quixote-magic-potion",
+    "seoSlug": "don-quijote-y-la-pocion-magica",
+    "title": "Don Quijote y la Poción Mágica"
+  },
+  {
+    "id": "don-quixote-puppet-show-es",
+    "baseSlug": "don-quixote-puppet-show",
+    "seoSlug": "don-quijote-y-el-retablo-de-maese-pedro",
+    "title": "Don Quijote y el Retablo de Maese Pedro"
+  },
+  {
+    "id": "don-quixote-return-home-es",
+    "baseSlug": "don-quixote-return-home",
+    "seoSlug": "don-quijote-vuelve-a-casa",
+    "title": "Don Quijote Vuelve a Casa"
+  },
+  {
+    "id": "don-quixote-rocinante-es",
+    "baseSlug": "don-quixote-rocinante",
+    "seoSlug": "don-quijote-y-rocinante",
+    "title": "Don Quijote y Rocinante"
+  },
+  {
+    "id": "don-quixote-sancho-panza-es",
+    "baseSlug": "don-quixote-sancho-panza",
+    "seoSlug": "don-quijote-y-sancho-panza",
+    "title": "Don Quijote y Sancho Panza"
+  },
+  {
+    "id": "don-quixote-sheep-army-es",
+    "baseSlug": "don-quixote-sheep-army",
+    "seoSlug": "don-quijote-y-el-ejercito-de-ovejas",
+    "title": "Don Quijote y el Ejército de Ovejas"
+  },
+  {
+    "id": "don-quixote-the-fulling-mills-es",
+    "baseSlug": "don-quixote-the-fulling-mills",
+    "seoSlug": "don-quijote-y-los-misteriosos-sonidos-de-la-noche",
+    "title": "Don Quijote y los Misteriosos Sonidos de la Noche"
+  },
+  {
+    "id": "don-quixote-the-lions-es",
+    "baseSlug": "don-quixote-the-lions",
+    "seoSlug": "don-quijote-y-los-leones",
+    "title": "Don Quijote y los Leones"
+  },
+  {
+    "id": "don-quixote-windmills-es",
+    "baseSlug": "don-quixote-windmills",
+    "seoSlug": "don-quijote-y-los-molinos-de-viento",
+    "title": "Don Quijote y los Molinos de Viento"
+  },
+  {
+    "id": "donkeyskin-es",
+    "baseSlug": "donkeyskin",
+    "seoSlug": "piel-de-asno",
+    "title": "Piel de Asno"
+  },
+  {
+    "id": "echo-and-narcissus-story-greek-mythology-es",
+    "baseSlug": "echo-and-narcissus-story-greek-mythology",
+    "seoSlug": "la-historia-de-eco-y-narciso-mitologia",
+    "title": "La Historia de Eco y Narciso: Un Cuento de Obsesión y Voces Perdidas"
+  },
+  {
+    "id": "edith-and-the-bees-es",
+    "baseSlug": "edith-and-the-bees",
+    "seoSlug": "edith-y-las-abejas",
+    "title": "Edith y las Abejas"
+  },
+  {
+    "id": "eeyore-loses-a-tail-es",
+    "baseSlug": "eeyore-loses-a-tail",
+    "seoSlug": "igor-pierde-una-cola-y-pooh-encuentra-una",
+    "title": "Igor Pierde una Cola y Pooh Encuentra Una"
+  },
+  {
+    "id": "el-dorado-es",
+    "baseSlug": "el-dorado",
+    "seoSlug": "el-dorado-el-hombre-dorado-de-guatavita",
+    "title": "El Dorado: El Hombre Dorado de Guatavita"
+  },
+  {
+    "id": "el-kancil-y-los-cocodrilos-es",
+    "baseSlug": "el-kancil-y-los-cocodrilos",
+    "seoSlug": "tung-tung-sahur-y-los-cocodrilos",
+    "title": "El Kancil, los Cocodrilos y el Puente de los Bonks"
+  },
+  {
+    "id": "el-primer-aullido-es",
+    "baseSlug": "el-primer-aullido",
+    "seoSlug": "el-primer-aullido",
+    "title": "El primer aullido"
+  },
+  {
+    "id": "elephant-child-es",
+    "baseSlug": "elephant-child",
+    "seoSlug": "el-hijo-del-elefante",
+    "title": "El Hijo del Elefante"
+  },
+  {
+    "id": "elijah-and-the-chariot-of-fire-es",
+    "baseSlug": "elijah-and-the-chariot-of-fire",
+    "seoSlug": "elias-y-el-carro-de-fuego",
+    "title": "Elías y el Carro de Fuego"
+  },
+  {
+    "id": "emborg-and-the-animals-es",
+    "baseSlug": "emborg-and-the-animals",
+    "seoSlug": "emborg-y-los-animales",
+    "title": "Emborg y los Animales"
+  },
+  {
+    "id": "emily-of-new-moon-es",
+    "baseSlug": "emily-of-new-moon",
+    "seoSlug": "emily-de-luna-nueva",
+    "title": "Emily de Luna Nueva"
+  },
+  {
+    "id": "eros-and-psyche-es",
+    "baseSlug": "eros-and-psyche",
+    "seoSlug": "la-historia-de-eros-y-psique-una-leyenda-de-amor",
+    "title": "La Historia de Eros y Psique: Una Leyenda de Amor"
+  },
+  {
+    "id": "estrellas-de-cristal-es",
+    "baseSlug": "estrellas-de-cristal",
+    "seoSlug": "estrellas-de-cristal",
+    "title": "Estrellas de cristal"
+  },
+  {
+    "id": "estrellita-donde-estas-es",
+    "baseSlug": "estrellita-donde-estas",
+    "seoSlug": "estrellita-donde-estas",
+    "title": "Estrellita, ¿dónde estás?"
+  },
+  {
+    "id": "extracts-from-adams-diary-es",
+    "baseSlug": "extracts-from-adams-diary",
+    "seoSlug": "extractos-del-diario-de-adan",
+    "title": "Extractos del Diario de Adán"
+  },
+  {
+    "id": "faithful-johannes-es",
+    "baseSlug": "faithful-johannes",
+    "seoSlug": "el-fiel-johannes",
+    "title": "El Fiel Johannes"
+  },
+  {
+    "id": "fearless-giovanni-es",
+    "baseSlug": "fearless-giovanni",
+    "seoSlug": "giovanni-el-intrepido",
+    "title": "Giovanni el Intrépido"
+  },
+  {
+    "id": "finn-maccool-and-the-giants-causeway-es",
+    "baseSlug": "finn-maccool-and-the-giants-causeway",
+    "seoSlug": "finn-maccool-y-la-calzada-del-gigante",
+    "title": "Finn MacCool y la Calzada del Gigante"
+  },
+  {
+    "id": "fisherman-genie-es",
+    "baseSlug": "fisherman-genie",
+    "seoSlug": "el-pescador-y-el-genio",
+    "title": "El Pescador y el Genio"
+  },
+  {
+    "id": "fitchers-bird-es",
+    "baseSlug": "fitchers-bird",
+    "seoSlug": "el-pajaro-de-fitcher",
+    "title": "El Pájaro de Fitcher"
+  },
+  {
+    "id": "five-children-and-it-es",
+    "baseSlug": "five-children-and-it",
+    "seoSlug": "cinco-ninos-y-eso",
+    "title": "Cinco Niños y Eso"
+  },
+  {
+    "id": "five-weeks-in-a-balloon-es",
+    "baseSlug": "five-weeks-in-a-balloon",
+    "seoSlug": "cinco-semanas-en-un-globo",
+    "title": "Cinco Semanas en un Globo"
+  },
+  {
+    "id": "flauta-del-bosque-es",
+    "baseSlug": "flauta-del-bosque",
+    "seoSlug": "flauta-del-bosque",
+    "title": "Flauta del bosque"
+  },
+  {
+    "id": "frau-trude-es",
+    "baseSlug": "frau-trude",
+    "seoSlug": "frau-trude",
+    "title": "Frau Trude"
+  },
+  {
+    "id": "freya-and-the-brisingamen-es",
+    "baseSlug": "freya-and-the-brisingamen",
+    "seoSlug": "freya-y-el-collar-brisingamen",
+    "title": "Freya y el Collar Brisingamen"
+  },
+  {
+    "id": "from-the-earth-to-the-moon-es",
+    "baseSlug": "from-the-earth-to-the-moon",
+    "seoSlug": "de-la-tierra-a-la-luna",
+    "title": "De la Tierra a la Luna"
+  },
+  {
+    "id": "george-washington-cherry-tree-es",
+    "baseSlug": "george-washington-cherry-tree",
+    "seoSlug": "george-washington-y-el-cerezo",
+    "title": "George Washington y el Cerezo"
+  },
+  {
+    "id": "goldilocks-es",
+    "baseSlug": "goldilocks",
+    "seoSlug": "ricitos-de-oro-y-los-tres-osos",
+    "title": "Ricitos de Oro y los Tres Osos"
+  },
+  {
+    "id": "great-expectations-es",
+    "baseSlug": "great-expectations",
+    "seoSlug": "grandes-esperanzas",
+    "title": "Grandes Esperanzas"
+  },
+  {
+    "id": "griselda-es",
+    "baseSlug": "griselda",
+    "seoSlug": "griselda",
+    "title": "Griselda"
+  },
+  {
+    "id": "gulliver-brobdingnag-es",
+    "baseSlug": "gulliver-brobdingnag",
+    "seoSlug": "la-tierra-de-los-gigantes",
+    "title": "La Tierra de los Gigantes"
+  },
+  {
+    "id": "gulliver-egg-war-es",
+    "baseSlug": "gulliver-egg-war",
+    "seoSlug": "la-guerra-del-huevo",
+    "title": "La Guerra del Huevo"
+  },
+  {
+    "id": "gulliver-escape-lilliput-es",
+    "baseSlug": "gulliver-escape-lilliput",
+    "seoSlug": "la-escapada-de-liliput",
+    "title": "La Escapada de Liliput"
+  },
+  {
+    "id": "gulliver-floating-island-es",
+    "baseSlug": "gulliver-floating-island",
+    "seoSlug": "la-isla-flotante",
+    "title": "La Isla Flotante"
+  },
+  {
+    "id": "gulliver-lilliput-fire-es",
+    "baseSlug": "gulliver-lilliput-fire",
+    "seoSlug": "el-gran-incendio-de-liliput",
+    "title": "El Gran Incendio de Liliput"
+  },
+  {
+    "id": "gulliver-returns-home-es",
+    "baseSlug": "gulliver-returns-home",
+    "seoSlug": "el-regreso-a-casa",
+    "title": "El Regreso a Casa"
+  },
+  {
+    "id": "gulliver-shipwreck-es",
+    "baseSlug": "gulliver-shipwreck",
+    "seoSlug": "el-naufragio",
+    "title": "El Naufragio"
+  },
+  {
+    "id": "gulliver-tiny-dangers-es",
+    "baseSlug": "gulliver-tiny-dangers",
+    "seoSlug": "los-peligros-de-ser-pequeno",
+    "title": "Los Peligros de Ser Pequeño"
+  },
+  {
+    "id": "gulliver-wise-king-es",
+    "baseSlug": "gulliver-wise-king",
+    "seoSlug": "el-sabio-rey-de-brobdingnag",
+    "title": "El Sabio Rey de Brobdingnag"
+  },
+  {
+    "id": "gullivers-travels-lilliput-es",
+    "baseSlug": "gullivers-travels-lilliput",
+    "seoSlug": "los-viajes-de-gulliver-el-hombre-montana-de-liliput",
+    "title": "Los Viajes de Gulliver: El Hombre-Montaña de Liliput"
+  },
+  {
+    "id": "hamlet-es",
+    "baseSlug": "hamlet",
+    "seoSlug": "hamlet-principe-de-dinamarca",
+    "title": "Hamlet, Príncipe de Dinamarca"
+  },
+  {
+    "id": "hansel-and-gretel-es",
+    "baseSlug": "hansel-and-gretel",
+    "seoSlug": "hansel-y-gretel",
+    "title": "Hansel y Gretel: Un Viaje de Regreso"
+  },
+  {
+    "id": "hapi-and-the-gift-of-the-nile-es",
+    "baseSlug": "hapi-and-the-gift-of-the-nile",
+    "seoSlug": "hapi-y-el-regalo-del-nilo",
+    "title": "Hapi y el Regalo del Nilo"
+  },
+  {
+    "id": "happy-prince-es",
+    "baseSlug": "happy-prince",
+    "seoSlug": "el-principe-feliz",
+    "title": "El Príncipe Feliz"
+  },
+  {
+    "id": "horatius-at-the-bridge-es",
+    "baseSlug": "horatius-at-the-bridge",
+    "seoSlug": "horacio-en-el-puente",
+    "title": "Horacio en el puente"
+  },
+  {
+    "id": "horus-and-the-battle-for-egypt-es",
+    "baseSlug": "horus-and-the-battle-for-egypt",
+    "seoSlug": "horus-y-la-batalla-por-egipto",
+    "title": "Horus y la Batalla por Egipto"
+  },
+  {
+    "id": "how-odin-got-wisdom-es",
+    "baseSlug": "how-odin-got-wisdom",
+    "seoSlug": "como-odin-obtuvo-su-sabiduria",
+    "title": "Cómo Odín Obtuvo Su Sabiduría"
+  },
+  {
+    "id": "how-the-beans-came-up-es",
+    "baseSlug": "how-the-beans-came-up",
+    "seoSlug": "como-crecieron-las-habas",
+    "title": "Cómo Crecieron las Habas"
+  },
+  {
+    "id": "how-the-camel-got-his-hump-es",
+    "baseSlug": "how-the-camel-got-his-hump",
+    "seoSlug": "como-el-camello-consiguio-su-joroba",
+    "title": "Cómo el Camello Consiguió su Joroba"
+  },
+  {
+    "id": "how-the-fairies-borrowed-the-moon-es",
+    "baseSlug": "how-the-fairies-borrowed-the-moon",
+    "seoSlug": "como-las-hadas-tomaron-prestada-la-luna",
+    "title": "Cómo las Hadas Tomaron Prestada la Luna"
+  },
+  {
+    "id": "how-the-leopard-got-his-spots-es",
+    "baseSlug": "how-the-leopard-got-his-spots",
+    "seoSlug": "como-el-leopardo-consiguio-sus-manchas",
+    "title": "Cómo el Leopardo Consiguió Sus Manchas"
+  },
+  {
+    "id": "how-the-rhinoceros-got-his-skin-es",
+    "baseSlug": "how-the-rhinoceros-got-his-skin",
+    "seoSlug": "como-el-rinoceronte-obtuvo-su-piel",
+    "title": "Cómo el Rinoceronte Obtuvo su Piel"
+  },
+  {
+    "id": "how-the-whale-got-his-throat-es",
+    "baseSlug": "how-the-whale-got-his-throat",
+    "seoSlug": "como-la-ballena-consiguio-su-garganta",
+    "title": "Cómo la Ballena Consiguió su Garganta"
+  },
+  {
+    "id": "how-west-wind-helped-dandelion-es",
+    "baseSlug": "how-west-wind-helped-dandelion",
+    "seoSlug": "como-el-viento-del-oeste-ayudo-al-diente-de-leon",
+    "title": "Cómo el Viento del Oeste Ayudó al Diente de León"
+  },
+  {
+    "id": "hugo-and-the-blue-backpack-es",
+    "baseSlug": "hugo-and-the-blue-backpack",
+    "seoSlug": "hugo-y-la-mochila-azul",
+    "title": "Hugo y la mochila azul"
+  },
+  {
+    "id": "icarus-the-boy-who-touched-the-sun-es",
+    "baseSlug": "icarus-the-boy-who-touched-the-sun",
+    "seoSlug": "icaro-el-nino-que-toco-el-sol",
+    "title": "Ícaro: El Niño Que Tocó el Sol"
+  },
+  {
+    "id": "ice-out-now-es",
+    "baseSlug": "ice-out-now",
+    "seoSlug": "hielo-fuera-ya",
+    "title": "Hielo Fuera Ya"
+  },
+  {
+    "id": "in-search-of-the-castaways-es",
+    "baseSlug": "in-search-of-the-castaways",
+    "seoSlug": "en-busca-de-los-naufragos",
+    "title": "En Busca de los Náufragos"
+  },
+  {
+    "id": "instinto-es",
+    "baseSlug": "instinto",
+    "seoSlug": "instinto",
+    "title": "Instinto"
+  },
+  {
+    "id": "iron-hans-es",
+    "baseSlug": "iron-hans",
+    "seoSlug": "juan-de-hierro",
+    "title": "Juan de Hierro"
+  },
+  {
+    "id": "isis-and-osiris-es",
+    "baseSlug": "isis-and-osiris",
+    "seoSlug": "isis-y-osiris",
+    "title": "Isis y Osiris"
+  },
+  {
+    "id": "issun-boshi-es",
+    "baseSlug": "issun-boshi",
+    "seoSlug": "issun-boshi-el-nino-de-una-pulgada",
+    "title": "Issun-boshi (El Niño de Una Pulgada)"
+  },
+  {
+    "id": "jack-and-the-beanstalk-es",
+    "baseSlug": "jack-and-the-beanstalk",
+    "seoSlug": "jack-y-las-habichuelas-magicas",
+    "title": "Jack y las Habichuelas Mágicas"
+  },
+  {
+    "id": "jack-pumpkinhead-and-the-sawhorse-es",
+    "baseSlug": "jack-pumpkinhead-and-the-sawhorse",
+    "seoSlug": "jack-cabeza-de-calabaza-y-el-caballo-de-madera",
+    "title": "Jack Cabeza de Calabaza y el Caballo de Madera"
+  },
+  {
+    "id": "jacob-and-esau-es",
+    "baseSlug": "jacob-and-esau",
+    "seoSlug": "jacob-y-esau-los-hermanos-gemelos",
+    "title": "Jacob y Esaú: Los Hermanos Gemelos"
+  },
+  {
+    "id": "jacobs-ladder-es",
+    "baseSlug": "jacobs-ladder",
+    "seoSlug": "la-escalera-de-jacob-un-sueno-del-cielo",
+    "title": "La Escalera de Jacob: Un Sueño del Cielo"
+  },
+  {
+    "id": "jason-argonauts-golden-fleece-es",
+    "baseSlug": "jason-argonauts-golden-fleece",
+    "seoSlug": "jason-y-los-argonautas-vellocino-de-oro",
+    "title": "Jason y los Argonautas: La Búsqueda del Vellocino de Oro"
+  },
+  {
+    "id": "jemima-puddle-duck-es",
+    "baseSlug": "jemima-puddle-duck",
+    "seoSlug": "el-cuento-de-jemima-pata-de-charco",
+    "title": "El Cuento de Jemima Pata-de-Charco"
+  },
+  {
+    "id": "jesus-and-the-children-es",
+    "baseSlug": "jesus-and-the-children",
+    "seoSlug": "jesus-y-los-ninos",
+    "title": "Jesús y los Niños"
+  },
+  {
+    "id": "jesus-calms-the-storm-es",
+    "baseSlug": "jesus-calms-the-storm",
+    "seoSlug": "jesus-calma-la-tormenta",
+    "title": "Jesús Calma la Tormenta"
+  },
+  {
+    "id": "jesus-heals-the-blind-man-es",
+    "baseSlug": "jesus-heals-the-blind-man",
+    "seoSlug": "jesus-sana-al-hombre-ciego",
+    "title": "Jesús Sana al Hombre Ciego"
+  },
+  {
+    "id": "john-henry-es",
+    "baseSlug": "john-henry",
+    "seoSlug": "juan-henry-el-hombre-del-martillo-de-acero",
+    "title": "Juan Henry, el Hombre del Martillo de Acero"
+  },
+  {
+    "id": "johnny-appleseed-es",
+    "baseSlug": "johnny-appleseed",
+    "seoSlug": "juanito-semillamanzana",
+    "title": "Juanito Semillamanzana"
+  },
+  {
+    "id": "jonah-and-the-whale-es",
+    "baseSlug": "jonah-and-the-whale",
+    "seoSlug": "jonas-y-la-ballena",
+    "title": "Jonás y la Ballena"
+  },
+  {
+    "id": "josephs-coat-of-many-colors-es",
+    "baseSlug": "josephs-coat-of-many-colors",
+    "seoSlug": "el-abrigo-de-muchos-colores-de-jose",
+    "title": "El Abrigo de Muchos Colores de José"
+  },
+  {
+    "id": "journey-to-the-center-of-the-earth-es",
+    "baseSlug": "journey-to-the-center-of-the-earth",
+    "seoSlug": "viaje-al-centro-de-la-tierra",
+    "title": "Viaje al Centro de la Tierra"
+  },
+  {
+    "id": "juan-sin-miedo-es",
+    "baseSlug": "juan-sin-miedo",
+    "seoSlug": "juan-sin-miedo",
+    "title": "Juan Sin Miedo"
+  },
+  {
+    "id": "jupiter-and-the-monkey-es",
+    "baseSlug": "jupiter-and-the-monkey",
+    "seoSlug": "jupiter-y-el-mono",
+    "title": "Júpiter y el Mono"
+  },
+  {
+    "id": "kachi-kachi-yama-es",
+    "baseSlug": "kachi-kachi-yama",
+    "seoSlug": "la-montana-kachi-kachi",
+    "title": "La Montaña Kachi-Kachi"
+  },
+  {
+    "id": "kaguya-hime-es",
+    "baseSlug": "kaguya-hime",
+    "seoSlug": "la-historia-de-la-princesa-kaguya",
+    "title": "La Historia de la Princesa Kaguya"
+  },
+  {
+    "id": "kasa-jizo-es",
+    "baseSlug": "kasa-jizo",
+    "seoSlug": "el-jizo-del-sombrero-de-paja",
+    "title": "El Jizo del Sombrero de Paja"
+  },
+  {
+    "id": "keloglan-es",
+    "baseSlug": "keloglan",
+    "seoSlug": "keloglan-y-el-pez-dorado",
+    "title": "Keloğlan y el Pez Dorado"
+  },
+  {
+    "id": "king-arthur-sword-in-the-stone-es",
+    "baseSlug": "king-arthur-sword-in-the-stone",
+    "seoSlug": "la-historia-del-rey-arturo-el-nino-que-seria-rey",
+    "title": "La Historia del Rey Arturo: El Niño que Sería Rey"
+  },
+  {
+    "id": "king-lear-and-his-three-daughters-es",
+    "baseSlug": "king-lear-and-his-three-daughters",
+    "seoSlug": "el-rey-lear",
+    "title": "El Rey Lear y Sus Tres Hijas"
+  },
+  {
+    "id": "king-midas-golden-touch-es",
+    "baseSlug": "king-midas-golden-touch",
+    "seoSlug": "la-historia-del-rey-midas-la-maldicion-del-toque-de-oro",
+    "title": "La Historia del Rey Midas: La Maldición del Toque de Oro"
+  },
+  {
+    "id": "king-thrushbeard-es",
+    "baseSlug": "king-thrushbeard",
+    "seoSlug": "el-rey-pico-de-tordo",
+    "title": "El Rey Pico de Tordo"
+  },
+  {
+    "id": "kintaro-es",
+    "baseSlug": "kintaro",
+    "seoSlug": "kintaro-el-nino-de-oro",
+    "title": "Kintaro (El Niño de Oro)"
+  },
+  {
+    "id": "kobutori-jiisan-es",
+    "baseSlug": "kobutori-jiisan",
+    "seoSlug": "el-viejo-que-perdio-su-bulto",
+    "title": "El Viejo que Perdió su Bulto"
+  },
+  {
+    "id": "kongjwi-patjwi-es",
+    "baseSlug": "kongjwi-patjwi",
+    "seoSlug": "kongjwi-y-patjwi",
+    "title": "Kongjwi y Patjwi"
+  },
+  {
+    "id": "la-caja-de-musica-es",
+    "baseSlug": "la-caja-de-musica",
+    "seoSlug": "la-caja-de-musica",
+    "title": "La caja de música"
+  },
+  {
+    "id": "la-pasarela-es",
+    "baseSlug": "la-pasarela",
+    "seoSlug": "la-pasarela",
+    "title": "La pasarela"
+  },
+  {
+    "id": "lazarillo-de-tormes-es",
+    "baseSlug": "lazarillo-de-tormes",
+    "seoSlug": "las-aventuras-de-lazarillo-de-tormes",
+    "title": "Las Aventuras de Lazarillo de Tormes"
+  },
+  {
+    "id": "legend-of-guarana-es",
+    "baseSlug": "legend-of-guarana",
+    "seoSlug": "la-leyenda-del-guarana",
+    "title": "La Leyenda del Guaraná"
+  },
+  {
+    "id": "legend-of-sleepy-hollow-es",
+    "baseSlug": "legend-of-sleepy-hollow",
+    "seoSlug": "la-leyenda-de-sleepy-hollow",
+    "title": "La Leyenda de Sleepy Hollow"
+  },
+  {
+    "id": "like-the-eclipse-es",
+    "baseSlug": "like-the-eclipse",
+    "seoSlug": "como-el-eclipse",
+    "title": "Como el eclipse"
+  },
+  {
+    "id": "little-dorothy-and-toto-es",
+    "baseSlug": "little-dorothy-and-toto",
+    "seoSlug": "la-pequena-dorothy-y-toto",
+    "title": "La pequeña Dorothy y Toto"
+  },
+  {
+    "id": "little-gustava-and-her-animals-es",
+    "baseSlug": "little-gustava-and-her-animals",
+    "seoSlug": "la-pequena-gustava-y-sus-animales",
+    "title": "La pequeña Gustava y sus animales"
+  },
+  {
+    "id": "little-red-riding-hood-es",
+    "baseSlug": "little-red-riding-hood",
+    "seoSlug": "caperucita-roja",
+    "title": "Caperucita Roja"
+  },
+  {
+    "id": "loki-and-the-dwarves-treasures-es",
+    "baseSlug": "loki-and-the-dwarves-treasures",
+    "seoSlug": "loki-y-los-tesoros-de-los-enanos",
+    "title": "Loki y los Tesoros de los Enanos"
+  },
+  {
+    "id": "los-pollitos-dicen-es",
+    "baseSlug": "los-pollitos-dicen",
+    "seoSlug": "los-pollitos-dicen",
+    "title": "Los pollitos dicen"
+  },
+  {
+    "id": "luna-de-plata-es",
+    "baseSlug": "luna-de-plata",
+    "seoSlug": "luna-de-plata",
+    "title": "Luna de plata"
+  },
+  {
+    "id": "mabel-on-midsummer-day-es",
+    "baseSlug": "mabel-on-midsummer-day",
+    "seoSlug": "mabel-en-el-dia-de-san-juan",
+    "title": "Mabel en el Día de San Juan"
+  },
+  {
+    "id": "macbeth-es",
+    "baseSlug": "macbeth",
+    "seoSlug": "macbeth-el-valiente-caballero",
+    "title": "Macbeth, el Valiente Caballero"
+  },
+  {
+    "id": "magic-for-marigold-es",
+    "baseSlug": "magic-for-marigold",
+    "seoSlug": "magia-para-marigold",
+    "title": "Magia para Marigold"
+  },
+  {
+    "id": "magic-horse-es",
+    "baseSlug": "magic-horse",
+    "seoSlug": "el-caballo-magico",
+    "title": "El Caballo Mágico"
+  },
+  {
+    "id": "malin-kundang-y-el-bate-del-karma-es",
+    "baseSlug": "malin-kundang-y-el-bate-del-karma",
+    "seoSlug": "tung-tung-sahur-y-malin-kundang",
+    "title": "Malin Kundang y el Bate del Karma"
+  },
+  {
+    "id": "manco-capac-and-mama-ocllo-es",
+    "baseSlug": "manco-capac-and-mama-ocllo",
+    "seoSlug": "manco-capac-y-mama-ocllo",
+    "title": "Manco Cápac y Mama Ocllo"
+  },
+  {
+    "id": "mar-en-calma-es",
+    "baseSlug": "mar-en-calma",
+    "seoSlug": "mar-en-calma",
+    "title": "Mar en calma"
+  },
+  {
+    "id": "master-of-the-world-es",
+    "baseSlug": "master-of-the-world",
+    "seoSlug": "el-amo-del-mundo",
+    "title": "El Amo del Mundo"
+  },
+  {
+    "id": "master-pfriem-es",
+    "baseSlug": "master-pfriem",
+    "seoSlug": "maestro-pfriem",
+    "title": "Maestro Pfriem"
+  },
+  {
+    "id": "maya-labyrinth-of-time-mirrors-es",
+    "baseSlug": "maya-labyrinth-of-time-mirrors",
+    "seoSlug": "maya-y-el-laberinto-de-los-espejos-del-tiempo",
+    "title": "Maya y el Laberinto de los Espejos del Tiempo"
+  },
+  {
+    "id": "mercury-and-the-woodman-es",
+    "baseSlug": "mercury-and-the-woodman",
+    "seoSlug": "mercurio-y-el-lenador",
+    "title": "Mercurio y el Leñador"
+  },
+  {
+    "id": "michael-strogoff-es",
+    "baseSlug": "michael-strogoff",
+    "seoSlug": "miguel-strogoff-el-mensajero-del-zar",
+    "title": "Miguel Strogoff: El Mensajero del Zar"
+  },
+  {
+    "id": "momotaro-es",
+    "baseSlug": "momotaro",
+    "seoSlug": "momotaro-el-nino-melocoton",
+    "title": "Momotaro (El Niño Melocotón)"
+  },
+  {
+    "id": "moses-and-the-burning-bush-es",
+    "baseSlug": "moses-and-the-burning-bush",
+    "seoSlug": "moises-y-la-zarza-ardiente",
+    "title": "Moisés y la Zarza Ardiente"
+  },
+  {
+    "id": "moses-and-the-red-sea-es",
+    "baseSlug": "moses-and-the-red-sea",
+    "seoSlug": "moises-y-el-mar-rojo",
+    "title": "Moisés y el Mar Rojo"
+  },
+  {
+    "id": "mother-hulda-es",
+    "baseSlug": "mother-hulda",
+    "seoSlug": "madre-hulda",
+    "title": "Madre Hulda"
+  },
+  {
+    "id": "mowglis-brothers-es",
+    "baseSlug": "mowglis-brothers",
+    "seoSlug": "los-hermanos-de-mowgli",
+    "title": "Los Hermanos de Mowgli"
+  },
+  {
+    "id": "mr-bears-farewell-party-es",
+    "baseSlug": "mr-bears-farewell-party",
+    "seoSlug": "la-fiesta-de-despedida-del-senor-oso",
+    "title": "La Fiesta de Despedida del Señor Oso"
+  },
+  {
+    "id": "mr-fox-cuts-the-cottontails-es",
+    "baseSlug": "mr-fox-cuts-the-cottontails",
+    "seoSlug": "el-sr-zorro-invita-a-los-colitas-de-algodon",
+    "title": "El Sr. Zorro Invita a los Colitas de Algodón"
+  },
+  {
+    "id": "mrs-tiggy-winkle-es",
+    "baseSlug": "mrs-tiggy-winkle",
+    "seoSlug": "el-cuento-de-la-senora-tiggy-winkle",
+    "title": "El Cuento de la Señora Tiggy-Winkle"
+  },
+  {
+    "id": "mulan-es",
+    "baseSlug": "mulan",
+    "seoSlug": "mulan",
+    "title": "Mulán"
+  },
+  {
+    "id": "tung-tung-sahur-se-va-a-dormir-es",
+    "baseSlug": "nana-tung-tung-sahur",
+    "seoSlug": "tung-tung-sahur-se-va-a-dormir",
+    "title": "La nana de Tung Tung Sahur se va a dormir"
+  },
+  {
+    "id": "nanas-de-la-cebolla-es",
+    "baseSlug": "nanas-de-la-cebolla",
+    "seoSlug": "nanas-de-la-cebolla",
+    "title": "Nanas de la cebolla"
+  },
+  {
+    "id": "negrinho-do-pastoreio-es",
+    "baseSlug": "negrinho-do-pastoreio",
+    "seoSlug": "negrinho-do-pastoreio-el-nino-que-encuentra-cosas-perdidas",
+    "title": "Negrinho do Pastoreio: El Niño que Encuentra Cosas Perdidas"
+  },
+  {
+    "id": "nero-at-the-bakery-es",
+    "baseSlug": "nero-at-the-bakery",
+    "seoSlug": "nero-en-la-panaderia",
+    "title": "Nero en la Panadería"
+  },
+  {
+    "id": "noahs-ark-es",
+    "baseSlug": "noahs-ark",
+    "seoSlug": "el-arca-de-noe",
+    "title": "El Arca de Noé"
+  },
+  {
+    "id": "noche-de-guitarra-es",
+    "baseSlug": "noche-de-guitarra",
+    "seoSlug": "noche-de-guitarra",
+    "title": "Noche de guitarra"
+  },
+  {
+    "id": "odin-and-the-ravens-es",
+    "baseSlug": "odin-and-the-ravens",
+    "seoSlug": "odin-y-los-cuervos",
+    "title": "Odín y los Cuervos"
+  },
+  {
+    "id": "odysseus-and-the-bag-of-winds-es",
+    "baseSlug": "odysseus-and-the-bag-of-winds",
+    "seoSlug": "ulises-y-la-bolsa-de-vientos",
+    "title": "Ulises y la Bolsa de Vientos"
+  },
+  {
+    "id": "odysseus-and-the-sirens-es",
+    "baseSlug": "odysseus-and-the-sirens",
+    "seoSlug": "odiseo-y-las-sirenas",
+    "title": "Odiseo y las Sirenas"
+  },
+  {
+    "id": "odysseus-returns-to-ithaca-es",
+    "baseSlug": "odysseus-returns-to-ithaca",
+    "seoSlug": "odiseo-regresa-a-itaca",
+    "title": "Odiseo Regresa a Ítaca"
+  },
+  {
+    "id": "oisin-and-the-land-of-youth-es",
+    "baseSlug": "oisin-and-the-land-of-youth",
+    "seoSlug": "oisin-y-la-tierra-de-la-juventud",
+    "title": "Oisín y la Tierra de la Juventud"
+  },
+  {
+    "id": "old-sultan-es",
+    "baseSlug": "old-sultan",
+    "seoSlug": "el-viejo-sultan",
+    "title": "El Viejo Sultán"
+  },
+  {
+    "id": "oliver-twist-es",
+    "baseSlug": "oliver-twist",
+    "seoSlug": "oliver-twist",
+    "title": "Oliver Twist"
+  },
+  {
+    "id": "omusubi-kororin-es",
+    "baseSlug": "omusubi-kororin",
+    "seoSlug": "la-bola-de-arroz-rodante",
+    "title": "La Bola de Arroz Rodante"
+  },
+  {
+    "id": "orpheus-and-eurydice-es",
+    "baseSlug": "orpheus-and-eurydice",
+    "seoSlug": "orfeo-y-euridice",
+    "title": "La Historia de Orfeo y Eurídice: Un Amor que Desafió a la Muerte"
+  },
+  {
+    "id": "othello-es",
+    "baseSlug": "othello",
+    "seoSlug": "othello-el-valiente-general",
+    "title": "Othello, el Valiente General"
+  },
+  {
+    "id": "our-ladys-child-es",
+    "baseSlug": "our-ladys-child",
+    "seoSlug": "el-hijo-de-nuestra-senora",
+    "title": "El Hijo de Nuestra Señora"
+  },
+  {
+    "id": "ozma-and-the-little-wizard-es",
+    "baseSlug": "ozma-and-the-little-wizard",
+    "seoSlug": "ozma-y-el-pequeno-mago",
+    "title": "Ozma y el Pequeño Mago"
+  },
+  {
+    "id": "pajarito-que-cantas-es",
+    "baseSlug": "pajarito-que-cantas",
+    "seoSlug": "pajarito-que-cantas",
+    "title": "Pajarito que cantas"
+  },
+  {
+    "id": "paul-bunyan-es",
+    "baseSlug": "paul-bunyan",
+    "seoSlug": "paul-bunyan-y-babe-el-buey-azul",
+    "title": "Paul Bunyan y Babe el Buey Azul"
+  },
+  {
+    "id": "pegasus-poulsson-es",
+    "baseSlug": "pegasus-poulsson",
+    "seoSlug": "pegaso-el-caballo-alado",
+    "title": "Pegaso, el Caballo Alado"
+  },
+  {
+    "id": "peter-pan-es",
+    "baseSlug": "peter-pan",
+    "seoSlug": "peter-pan",
+    "title": "Peter Pan"
+  },
+  {
+    "id": "phaethon-and-the-sun-chariot-es",
+    "baseSlug": "phaethon-and-the-sun-chariot",
+    "seoSlug": "faeton-y-el-carro-del-sol",
+    "title": "Faetón y el Carro del Sol"
+  },
+  {
+    "id": "piano-de-medianoche-es",
+    "baseSlug": "piano-de-medianoche",
+    "seoSlug": "piano-de-medianoche",
+    "title": "Piano de medianoche"
+  },
+  {
+    "id": "piglet-meets-a-heffalump-es",
+    "baseSlug": "piglet-meets-a-heffalump",
+    "seoSlug": "piglet-conoce-a-un-efelante",
+    "title": "Piglet conoce a un Efelante"
+  },
+  {
+    "id": "pinocchio-and-the-shark-who-boxed-es",
+    "baseSlug": "pinocchio-and-the-shark-who-boxed",
+    "seoSlug": "pinocho-y-tralalero-tralala-el-tiburon-boxeador",
+    "title": "Pinocho y el Tiburón Boxeador"
+  },
+  {
+    "id": "pinocchio-becomes-real-es",
+    "baseSlug": "pinocchio-becomes-real",
+    "seoSlug": "pinocho-se-convierte-en-un-nino-de-verdad",
+    "title": "Pinocho Se Convierte en un Niño de Verdad"
+  },
+  {
+    "id": "pinocchio-blue-fairy-es",
+    "baseSlug": "pinocchio-blue-fairy",
+    "seoSlug": "el-hada-azul",
+    "title": "El Hada Azul"
+  },
+  {
+    "id": "pinocchio-donkey-transformation-es",
+    "baseSlug": "pinocchio-donkey-transformation",
+    "seoSlug": "la-transformacion-del-burro",
+    "title": "La Transformación del Burro"
+  },
+  {
+    "id": "pinocchio-fox-and-cat-es",
+    "baseSlug": "pinocchio-fox-and-cat",
+    "seoSlug": "el-zorro-y-el-gato",
+    "title": "El Zorro y el Gato"
+  },
+  {
+    "id": "pinocchio-gepetto-workshop-es",
+    "baseSlug": "pinocchio-gepetto-workshop",
+    "seoSlug": "el-taller-de-gepetto",
+    "title": "El Taller de Gepetto"
+  },
+  {
+    "id": "pinocchio-growing-nose-es",
+    "baseSlug": "pinocchio-growing-nose",
+    "seoSlug": "la-nariz-creciente",
+    "title": "La Nariz Creciente"
+  },
+  {
+    "id": "pinocchio-heart-of-pine-es",
+    "baseSlug": "pinocchio-heart-of-pine",
+    "seoSlug": "pinocho-el-corazon-de-pino",
+    "title": "Pinocho: El Latido de la Madera"
+  },
+  {
+    "id": "pinocchio-inside-the-whale-es",
+    "baseSlug": "pinocchio-inside-the-whale",
+    "seoSlug": "dentro-de-la-ballena",
+    "title": "Dentro de la Ballena"
+  },
+  {
+    "id": "pinocchio-land-of-toys-es",
+    "baseSlug": "pinocchio-land-of-toys",
+    "seoSlug": "la-tierra-de-los-juguetes",
+    "title": "La Tierra de los Juguetes"
+  },
+  {
+    "id": "pinocchio-school-days-es",
+    "baseSlug": "pinocchio-school-days",
+    "seoSlug": "dias-de-escuela",
+    "title": "Días de Escuela"
+  },
+  {
+    "id": "pinocchio-talking-cricket-es",
+    "baseSlug": "pinocchio-talking-cricket",
+    "seoSlug": "el-grillo-parlante",
+    "title": "El Grillo Parlante"
+  },
+  {
+    "id": "pocahontas-es",
+    "baseSlug": "pocahontas",
+    "seoSlug": "pocahontas-puente-entre-dos-mundos",
+    "title": "Pocahontas: Puente Entre Dos Mundos"
+  },
+  {
+    "id": "prometheus-en",
+    "baseSlug": "prometheus",
+    "seoSlug": "la-historia-de-prometeo-el-titan-que-robo-el-fuego-para-la-humanidad",
+    "title": "La Historia de Prometeo: El Titán que Robó el Fuego para la Humanidad"
+  },
+  {
+    "id": "pucks-mischief-in-the-magic-forest-es",
+    "baseSlug": "pucks-mischief-in-the-magic-forest",
+    "seoSlug": "las-travesuras-de-puck-en-el-bosque-magico",
+    "title": "Las travesuras de Puck en el Bosque Mágico"
+  },
+  {
+    "id": "puss-in-boots-es",
+    "baseSlug": "puss-in-boots",
+    "seoSlug": "el-gato-con-botas",
+    "title": "El Gato con Botas"
+  },
+  {
+    "id": "queen-esther-saves-her-people-es",
+    "baseSlug": "queen-esther-saves-her-people",
+    "seoSlug": "la-reina-esther-salva-a-su-pueblo",
+    "title": "La Reina Esther Salva a Su Pueblo"
+  },
+  {
+    "id": "quetzalcoatl-and-the-maize-es",
+    "baseSlug": "quetzalcoatl-and-the-maize",
+    "seoSlug": "quetzalcoatl-y-el-maiz",
+    "title": "Quetzalcóatl y el Maíz"
+  },
+  {
+    "id": "ra-and-the-sun-boat-es",
+    "baseSlug": "ra-and-the-sun-boat",
+    "seoSlug": "ra-y-el-barco-del-sol",
+    "title": "Ra y el Barco del Sol"
+  },
+  {
+    "id": "ragnarok-es",
+    "baseSlug": "ragnarok",
+    "seoSlug": "ragnarok-el-fin-de-los-dioses",
+    "title": "Ragnarök: El Fin de los Dioses"
+  },
+  {
+    "id": "rapunzel-es",
+    "baseSlug": "rapunzel",
+    "seoSlug": "rapunzel",
+    "title": "Rapunzel"
+  },
+  {
+    "id": "rikki-tikki-tavi-es",
+    "baseSlug": "rikki-tikki-tavi",
+    "seoSlug": "rikki-tikki-tavi",
+    "title": "Rikki-Tikki-Tavi"
+  },
+  {
+    "id": "rip-van-winkle-es",
+    "baseSlug": "rip-van-winkle",
+    "seoSlug": "rip-van-winkle",
+    "title": "Rip Van Winkle"
+  },
+  {
+    "id": "riquet-with-the-tuft-es",
+    "baseSlug": "riquet-with-the-tuft",
+    "seoSlug": "riquet-el-del-copete",
+    "title": "Riquet el del Copete"
+  },
+  {
+    "id": "robin-hood-hero-of-sherwood-forest-es",
+    "baseSlug": "robin-hood-hero-of-sherwood-forest",
+    "seoSlug": "robin-hood-el-heroe-del-bosque-de-sherwood",
+    "title": "Robin Hood: El Héroe del Bosque de Sherwood"
+  },
+  {
+    "id": "robur-the-conqueror-es",
+    "baseSlug": "robur-the-conqueror",
+    "seoSlug": "robur-el-conquistador",
+    "title": "Robur el Conquistador"
+  },
+  {
+    "id": "romeo-and-juliet-es",
+    "baseSlug": "romeo-and-juliet",
+    "seoSlug": "romeo-y-julieta",
+    "title": "Romeo y Julieta"
+  },
+  {
+    "id": "romulus-and-remus-es",
+    "baseSlug": "romulus-and-remus",
+    "seoSlug": "romulo-y-remo",
+    "title": "Rómulo y Remo"
+  },
+  {
+    "id": "rumpelstiltskin-es",
+    "baseSlug": "rumpelstiltskin",
+    "seoSlug": "rumpelstiltskin",
+    "title": "La Reina y Rumpelstiltskin: Aventura Mágica"
+  },
+  {
+    "id": "saci-perere-es",
+    "baseSlug": "saci-perere",
+    "seoSlug": "saci-perere-el-travieso-de-una-pierna",
+    "title": "Saci-Pererê: El Travieso de Una Pierna"
+  },
+  {
+    "id": "samsons-secret-strength-es",
+    "baseSlug": "samsons-secret-strength",
+    "seoSlug": "el-secreto-de-la-fuerza-de-sanson",
+    "title": "El Secreto de la Fuerza de Sansón"
+  },
+  {
+    "id": "sannen-netaro-es",
+    "baseSlug": "sannen-netaro",
+    "seoSlug": "netaro-el-nino-que-durmio-por-tres-anos",
+    "title": "Netaro, el Niño que Durmió por Tres Años"
+  },
+  {
+    "id": "saru-kani-gassen-es",
+    "baseSlug": "saru-kani-gassen",
+    "seoSlug": "la-batalla-del-mono-y-el-cangrejo",
+    "title": "La Batalla del Mono y el Cangrejo"
+  },
+  {
+    "id": "scheherazade-es",
+    "baseSlug": "scheherazade",
+    "seoSlug": "scheherazade-y-las-1001-noches",
+    "title": "Scheherazade y las 1001 Noches"
+  },
+  {
+    "id": "sekhmet-and-the-red-lake-es",
+    "baseSlug": "sekhmet-and-the-red-lake",
+    "seoSlug": "sekhmet-y-el-lago-rojo",
+    "title": "Sekhmet y el Lago Rojo"
+  },
+  {
+    "id": "sigurd-the-dragon-slayer-es",
+    "baseSlug": "sigurd-the-dragon-slayer",
+    "seoSlug": "sigurd-y-el-dragon-fafnir",
+    "title": "Sigurd y el Dragón Fafnir"
+  },
+  {
+    "id": "silver-blaze-es",
+    "baseSlug": "silver-blaze",
+    "seoSlug": "silver-blaze",
+    "title": "Silver Blaze"
+  },
+  {
+    "id": "sinbad-the-sailor-es",
+    "baseSlug": "sinbad-the-sailor",
+    "seoSlug": "simbad-el-marino-la-leyenda-de-los-siete-mares",
+    "title": "Simbad el Marino: La Leyenda de los Siete Mares"
+  },
+  {
+    "id": "sisyphus-es",
+    "baseSlug": "sisyphus",
+    "seoSlug": "sisifo",
+    "title": "La Historia de Sísifo: El Hombre que Engañó a los Dioses"
+  },
+  {
+    "id": "sleeping-beauty-es",
+    "baseSlug": "sleeping-beauty",
+    "seoSlug": "la-bella-durmiente",
+    "title": "La Bella Durmiente"
+  },
+  {
+    "id": "sleeping-beauty-little-briar-rose-es",
+    "baseSlug": "sleeping-beauty-little-briar-rose",
+    "seoSlug": "pequena-rosa-de-espino",
+    "title": "La Bella Durmiente (Pequeña Rosa de Espino)"
+  },
+  {
+    "id": "snow-white-es",
+    "baseSlug": "snow-white",
+    "seoSlug": "blancanieves",
+    "title": "Blancanieves"
+  },
+  {
+    "id": "spring-and-her-helpers-es",
+    "baseSlug": "spring-and-her-helpers",
+    "seoSlug": "la-primavera-y-sus-ayudantes",
+    "title": "La Primavera y Sus Ayudantes"
+  },
+  {
+    "id": "squirrel-nutkin-es",
+    "baseSlug": "squirrel-nutkin",
+    "seoSlug": "el-cuento-de-la-ardilla-nutkin",
+    "title": "El Cuento de la Ardilla Nutkin"
+  },
+  {
+    "id": "straw-coal-and-bean-es",
+    "baseSlug": "straw-coal-and-bean",
+    "seoSlug": "paja-carbon-y-frijol",
+    "title": "Paja, Carbón y Frijol"
+  },
+  {
+    "id": "tanabata-es",
+    "baseSlug": "tanabata",
+    "seoSlug": "tanabata-el-festival-de-las-estrellas",
+    "title": "Tanabata (El Festival de las Estrellas)"
+  },
+  {
+    "id": "the-acorn-and-the-pumpkin-es",
+    "baseSlug": "the-acorn-and-the-pumpkin",
+    "seoSlug": "la-bellota-y-la-calabaza",
+    "title": "La Bellota y la Calabaza"
+  },
+  {
+    "id": "the-adventure-of-the-blue-carbuncle-es",
+    "baseSlug": "the-adventure-of-the-blue-carbuncle",
+    "seoSlug": "la-aventura-del-carbunclo-azul",
+    "title": "La Aventura del Carbunclo Azul"
+  },
+  {
+    "id": "the-adventure-of-the-dancing-men-es",
+    "baseSlug": "the-adventure-of-the-dancing-men",
+    "seoSlug": "la-aventura-de-los-hombres-bailarines",
+    "title": "La Aventura de los Hombres Bailarines"
+  },
+  {
+    "id": "the-adventure-of-the-empty-house-es",
+    "baseSlug": "the-adventure-of-the-empty-house",
+    "seoSlug": "la-aventura-de-la-casa-vacia",
+    "title": "La Aventura de la Casa Vacía"
+  },
+  {
+    "id": "the-adventure-of-the-speckled-band-es",
+    "baseSlug": "the-adventure-of-the-speckled-band",
+    "seoSlug": "la-aventura-de-la-banda-moteada",
+    "title": "La Aventura de la Banda Moteada"
+  },
+  {
+    "id": "the-adventures-of-huckleberry-finn-es",
+    "baseSlug": "the-adventures-of-huckleberry-finn",
+    "seoSlug": "las-aventuras-de-huckleberry-finn",
+    "title": "Las Aventuras de Huckleberry Finn"
+  },
+  {
+    "id": "the-adventures-of-maya-the-bee-es",
+    "baseSlug": "the-adventures-of-maya-the-bee",
+    "seoSlug": "las-aventuras-de-maya-la-abeja-el-viaje-de-una-abejita-valiente",
+    "title": "Las Aventuras de Maya la Abeja: El Viaje de una Abejita Valiente"
+  },
+  {
+    "id": "the-adventures-of-tom-sawyer-es",
+    "baseSlug": "the-adventures-of-tom-sawyer",
+    "seoSlug": "las-aventuras-de-tom-sawyer",
+    "title": "Las Aventuras de Tom Sawyer"
+  },
+  {
+    "id": "the-almond-tree-es",
+    "baseSlug": "the-almond-tree",
+    "seoSlug": "el-almendro",
+    "title": "El Almendro"
+  },
+  {
+    "id": "the-animals-and-the-plague-es",
+    "baseSlug": "the-animals-and-the-plague",
+    "seoSlug": "los-animales-y-la-plaga",
+    "title": "Los Animales y la Plaga"
+  },
+  {
+    "id": "the-animals-sick-of-the-plague-es",
+    "baseSlug": "the-animals-sick-of-the-plague",
+    "seoSlug": "los-animales-enfermos-de-la-plaga",
+    "title": "Los Animales Enfermos de la Plaga"
+  },
+  {
+    "id": "the-ant-and-the-dove-es",
+    "baseSlug": "the-ant-and-the-dove",
+    "seoSlug": "la-hormiga-y-la-paloma",
+    "title": "La Hormiga y la Paloma"
+  },
+  {
+    "id": "the-ant-and-the-grasshopper-es",
+    "baseSlug": "the-ant-and-the-grasshopper",
+    "seoSlug": "la-hormiga-y-el-saltamontes",
+    "title": "La Hormiga y el Saltamontes"
+  },
+  {
+    "id": "the-ants-and-the-grasshopper-es",
+    "baseSlug": "the-ants-and-the-grasshopper",
+    "seoSlug": "las-hormigas-y-el-saltamontes",
+    "title": "Las Hormigas y el Saltamontes"
+  },
+  {
+    "id": "the-ass-and-his-driver-es",
+    "baseSlug": "the-ass-and-his-driver",
+    "seoSlug": "el-burro-y-su-conductor",
+    "title": "El Burro y Su Conductor"
+  },
+  {
+    "id": "the-ass-and-his-shadow-es",
+    "baseSlug": "the-ass-and-his-shadow",
+    "seoSlug": "el-asno-y-su-sombra",
+    "title": "El Asno y Su Sombra"
+  },
+  {
+    "id": "the-ass-and-the-grasshoppers-es",
+    "baseSlug": "the-ass-and-the-grasshoppers",
+    "seoSlug": "el-burro-y-los-saltamontes",
+    "title": "El Burro y los Saltamontes"
+  },
+  {
+    "id": "the-ass-and-the-lap-dog-es",
+    "baseSlug": "the-ass-and-the-lap-dog",
+    "seoSlug": "el-burro-y-el-perro-faldero",
+    "title": "El Burro y el Perro Faldero"
+  },
+  {
+    "id": "the-ass-and-the-load-of-salt-es",
+    "baseSlug": "the-ass-and-the-load-of-salt",
+    "seoSlug": "el-burro-y-la-carga-de-sal",
+    "title": "El Burro y la Carga de Sal"
+  },
+  {
+    "id": "the-ass-carrying-the-image-es",
+    "baseSlug": "the-ass-carrying-the-image",
+    "seoSlug": "el-burro-que-llevaba-la-imagen",
+    "title": "El Burro que Llevaba la Imagen"
+  },
+  {
+    "id": "the-ass-in-the-lions-skin-es",
+    "baseSlug": "the-ass-in-the-lions-skin",
+    "seoSlug": "el-asno-con-la-piel-de-leon",
+    "title": "El Asno con la Piel de León"
+  },
+  {
+    "id": "the-ass-the-fox-and-the-lion-es",
+    "baseSlug": "the-ass-the-fox-and-the-lion",
+    "seoSlug": "el-burro-el-zorro-y-el-leon",
+    "title": "El Burro, el Zorro y el León"
+  },
+  {
+    "id": "the-astrologer-es",
+    "baseSlug": "the-astrologer",
+    "seoSlug": "el-astrologo",
+    "title": "El Astrólogo"
+  },
+  {
+    "id": "the-bat-and-the-weasels-es",
+    "baseSlug": "the-bat-and-the-weasels",
+    "seoSlug": "el-murcielago-y-las-mustelidos",
+    "title": "El Murciélago y las Mustélidos"
+  },
+  {
+    "id": "the-battle-of-life-es",
+    "baseSlug": "the-battle-of-life",
+    "seoSlug": "la-batalla-de-la-vida",
+    "title": "La Batalla de la Vida"
+  },
+  {
+    "id": "the-bear-and-the-bees-es",
+    "baseSlug": "the-bear-and-the-bees",
+    "seoSlug": "el-oso-y-las-abejas",
+    "title": "El Oso y las Abejas"
+  },
+  {
+    "id": "the-bear-and-the-garden-lover-es",
+    "baseSlug": "the-bear-and-the-garden-lover",
+    "seoSlug": "el-oso-y-el-amante-del-jardin",
+    "title": "El Oso y el Amante del Jardín"
+  },
+  {
+    "id": "the-bees-and-wasps-and-the-hornet-es",
+    "baseSlug": "the-bees-and-wasps-and-the-hornet",
+    "seoSlug": "las-abejas-y-avispas-y-el-avispon",
+    "title": "Las Abejas y Avispas, y el Avispón"
+  },
+  {
+    "id": "the-beginning-of-the-armadillos-es",
+    "baseSlug": "the-beginning-of-the-armadillos",
+    "seoSlug": "el-comienzo-de-los-armadillos",
+    "title": "El Comienzo de los Armadillos"
+  },
+  {
+    "id": "the-binding-of-fenrir-es",
+    "baseSlug": "the-binding-of-fenrir",
+    "seoSlug": "el-encadenamiento-de-fenrir",
+    "title": "El Encadenamiento de Fenrir"
+  },
+  {
+    "id": "the-birds-the-beasts-and-the-bat-es",
+    "baseSlug": "the-birds-the-beasts-and-the-bat",
+    "seoSlug": "los-pajaros-las-bestias-y-el-murcielago",
+    "title": "Los Pájaros, las Bestias y el Murciélago"
+  },
+  {
+    "id": "the-birth-of-zeus-es",
+    "baseSlug": "the-birth-of-zeus",
+    "seoSlug": "la-historia-de-zeus-el-nino-que-derroto-a-los-titanes",
+    "title": "La Historia de Zeus: El Niño que Derrotó a los Titanes"
+  },
+  {
+    "id": "the-birthday-of-the-infanta-es",
+    "baseSlug": "the-birthday-of-the-infanta",
+    "seoSlug": "el-cumpleanos-de-la-infanta",
+    "title": "El Cumpleaños de la Infanta"
+  },
+  {
+    "id": "the-blue-bird-es",
+    "baseSlug": "the-blue-bird",
+    "seoSlug": "el-pajaro-azul",
+    "title": "El Pájaro Azul"
+  },
+  {
+    "id": "the-book-of-dragons-es",
+    "baseSlug": "the-book-of-dragons",
+    "seoSlug": "el-libro-de-los-dragones",
+    "title": "El Libro de los Dragones"
+  },
+  {
+    "id": "the-boy-and-the-filberts-es",
+    "baseSlug": "the-boy-and-the-filberts",
+    "seoSlug": "el-nino-y-las-avellanas",
+    "title": "El Niño y las Avellanas"
+  },
+  {
+    "id": "the-boy-and-the-nettle-es",
+    "baseSlug": "the-boy-and-the-nettle",
+    "seoSlug": "el-nino-y-la-ortiga",
+    "title": "El Niño y la Ortiga"
+  },
+  {
+    "id": "the-boy-from-bryne-es",
+    "baseSlug": "the-boy-from-bryne",
+    "seoSlug": "el-nino-de-bryne-la-historia-de-erling-haaland",
+    "title": "El Niño de Bryne: La Historia de Erling Haaland"
+  },
+  {
+    "id": "the-boy-who-cried-wolf-es",
+    "baseSlug": "the-boy-who-cried-wolf",
+    "seoSlug": "el-pastorcillo-mentiroso",
+    "title": "El pastorcillo mentiroso"
+  },
+  {
+    "id": "the-boys-and-the-frogs-es",
+    "baseSlug": "the-boys-and-the-frogs",
+    "seoSlug": "los-ninos-y-las-ranas",
+    "title": "Los Niños y las Ranas"
+  },
+  {
+    "id": "the-brave-little-rabbit-es",
+    "baseSlug": "the-brave-little-rabbit",
+    "seoSlug": "la-conejita-valiente",
+    "title": "La Conejita Valiente"
+  },
+  {
+    "id": "the-bremen-town-musicians-es",
+    "baseSlug": "the-bremen-town-musicians",
+    "seoSlug": "los-musicos-de-bremen",
+    "title": "Los Músicos de Bremen"
+  },
+  {
+    "id": "the-bull-and-the-goat-es",
+    "baseSlug": "the-bull-and-the-goat",
+    "seoSlug": "el-toro-y-la-cabra",
+    "title": "El Toro y la Cabra"
+  },
+  {
+    "id": "the-bundle-of-sticks-es",
+    "baseSlug": "the-bundle-of-sticks",
+    "seoSlug": "el-haz-de-lena",
+    "title": "El Haz de Leña"
+  },
+  {
+    "id": "the-canary-prince-es",
+    "baseSlug": "the-canary-prince",
+    "seoSlug": "el-principe-canario",
+    "title": "El Príncipe Canario"
+  },
+  {
+    "id": "the-canterville-ghost-es",
+    "baseSlug": "the-canterville-ghost",
+    "seoSlug": "el-fantasma-de-canterville",
+    "title": "El Fantasma de Canterville: Un Encuentro con la Eternidad"
+  },
+  {
+    "id": "the-cat-and-the-birds-es",
+    "baseSlug": "the-cat-and-the-birds",
+    "seoSlug": "el-gato-y-los-pajaros",
+    "title": "El Gato y los Pájaros"
+  },
+  {
+    "id": "the-cat-and-the-fox-es",
+    "baseSlug": "the-cat-and-the-fox",
+    "seoSlug": "el-gato-y-el-zorro",
+    "title": "El Zorro y el Gato"
+  },
+  {
+    "id": "the-cat-and-the-old-rat-es",
+    "baseSlug": "the-cat-and-the-old-rat",
+    "seoSlug": "el-gato-y-el-viejo-rata",
+    "title": "El Gato y el Viejo Rata"
+  },
+  {
+    "id": "the-cat-that-walked-by-himself-es",
+    "baseSlug": "the-cat-that-walked-by-himself",
+    "seoSlug": "el-gato-que-caminaba-solo",
+    "title": "El Gato Que Caminaba Solo"
+  },
+  {
+    "id": "the-cat-the-cock-and-the-young-mouse-es",
+    "baseSlug": "the-cat-the-cock-and-the-young-mouse",
+    "seoSlug": "el-gato-el-gallo-y-el-ratoncito",
+    "title": "El Gato, el Gallo y el Ratón Joven"
+  },
+  {
+    "id": "the-cat-the-weasel-and-the-rabbit-es",
+    "baseSlug": "the-cat-the-weasel-and-the-rabbit",
+    "seoSlug": "el-gato-la-comadreja-y-el-conejo",
+    "title": "El Gato, la Comadreja y el Conejo"
+  },
+  {
+    "id": "the-celebrated-jumping-frog-es",
+    "baseSlug": "the-celebrated-jumping-frog",
+    "seoSlug": "la-famosa-rana-saltarina",
+    "title": "La Famosa Rana Saltarina"
+  },
+  {
+    "id": "the-children-of-lir-es",
+    "baseSlug": "the-children-of-lir",
+    "seoSlug": "los-hijos-de-lir",
+    "title": "Los Hijos de Lir"
+  },
+  {
+    "id": "the-chimes-es",
+    "baseSlug": "the-chimes",
+    "seoSlug": "las-campanas",
+    "title": "Las Campanas"
+  },
+  {
+    "id": "the-coach-and-the-fly-es",
+    "baseSlug": "the-coach-and-the-fly",
+    "seoSlug": "el-carruaje-y-la-mosca",
+    "title": "El Carruaje y la Mosca"
+  },
+  {
+    "id": "the-cobbler-and-the-financier-es",
+    "baseSlug": "the-cobbler-and-the-financier",
+    "seoSlug": "el-zapatero-y-el-financiero",
+    "title": "El Zapatero y el Financiero"
+  },
+  {
+    "id": "the-cock-and-the-fox-es",
+    "baseSlug": "the-cock-and-the-fox",
+    "seoSlug": "el-gallo-y-el-zorro",
+    "title": "El Gallo y el Zorro"
+  },
+  {
+    "id": "the-cock-and-the-jewel-es",
+    "baseSlug": "the-cock-and-the-jewel",
+    "seoSlug": "el-gallo-y-la-joya",
+    "title": "El Gallo y la Joya"
+  },
+  {
+    "id": "the-cowardly-lion-and-the-hungry-tiger-es",
+    "baseSlug": "the-cowardly-lion-and-the-hungry-tiger",
+    "seoSlug": "el-leon-cobarde-y-el-tigre-hambriento",
+    "title": "El León Cobarde y el Tigre Hambriento"
+  },
+  {
+    "id": "the-crab-prince-es",
+    "baseSlug": "the-crab-prince",
+    "seoSlug": "el-principe-cangrejo",
+    "title": "El Príncipe Cangrejo"
+  },
+  {
+    "id": "the-crane-wife-es",
+    "baseSlug": "the-crane-wife",
+    "seoSlug": "la-esposa-grulla",
+    "title": "La Esposa Grulla"
+  },
+  {
+    "id": "the-creation-of-the-world-egypt-es",
+    "baseSlug": "the-creation-of-the-world-egypt",
+    "seoSlug": "la-creacion-del-mundo",
+    "title": "La Creación del Mundo"
+  },
+  {
+    "id": "the-creation-of-the-world-norse-es",
+    "baseSlug": "the-creation-of-the-world-norse",
+    "seoSlug": "como-se-creo-el-mundo-nordico",
+    "title": "Cómo se Creó el Mundo Nórdico"
+  },
+  {
+    "id": "the-creation-story-es",
+    "baseSlug": "the-creation-story",
+    "seoSlug": "la-historia-de-la-creacion",
+    "title": "La Historia de la Creación"
+  },
+  {
+    "id": "the-cricket-on-the-hearth-es",
+    "baseSlug": "the-cricket-on-the-hearth",
+    "seoSlug": "el-grillo-en-el-hogar",
+    "title": "El Grillo en el Hogar"
+  },
+  {
+    "id": "the-crow-and-the-pitcher-es",
+    "baseSlug": "the-crow-and-the-pitcher",
+    "seoSlug": "el-cuervo-y-la-jarra",
+    "title": "El Cuervo y la Jarra"
+  },
+  {
+    "id": "the-crystal-ball-es",
+    "baseSlug": "the-crystal-ball",
+    "seoSlug": "la-bola-de-cristal",
+    "title": "La Bola de Cristal"
+  },
+  {
+    "id": "the-dagdas-magic-harp-es",
+    "baseSlug": "the-dagdas-magic-harp",
+    "seoSlug": "el-arpa-magica-del-dagda",
+    "title": "El Arpa Mágica del Dagda"
+  },
+  {
+    "id": "the-dairymaid-and-the-pot-of-milk-es",
+    "baseSlug": "the-dairymaid-and-the-pot-of-milk",
+    "seoSlug": "la-lechera-y-el-cantaro-de-leche",
+    "title": "La Lechera y el Cántaro de Leche"
+  },
+  {
+    "id": "the-devil-with-three-golden-hairs-es",
+    "baseSlug": "the-devil-with-three-golden-hairs",
+    "seoSlug": "el-diablo-con-los-tres-pelos-de-oro",
+    "title": "El Diablo con los Tres Pelos de Oro"
+  },
+  {
+    "id": "the-devoted-friend-es",
+    "baseSlug": "the-devoted-friend",
+    "seoSlug": "el-amigo-devoto",
+    "title": "El Amigo Devoto"
+  },
+  {
+    "id": "the-discontented-pendulum-es",
+    "baseSlug": "the-discontented-pendulum",
+    "seoSlug": "el-pendulo-descontento",
+    "title": "El Péndulo Descontento"
+  },
+  {
+    "id": "the-dog-and-his-masters-dinner-es",
+    "baseSlug": "the-dog-and-his-masters-dinner",
+    "seoSlug": "el-perro-y-la-cena-de-su-amo",
+    "title": "El Perro y la Cena de su Amo"
+  },
+  {
+    "id": "the-dog-and-his-reflection-es",
+    "baseSlug": "the-dog-and-his-reflection",
+    "seoSlug": "el-perro-y-su-reflejo",
+    "title": "El Perro y Su Reflejo"
+  },
+  {
+    "id": "the-dog-and-the-oyster-es",
+    "baseSlug": "the-dog-and-the-oyster",
+    "seoSlug": "el-perro-y-la-ostra",
+    "title": "El Perro y la Ostra"
+  },
+  {
+    "id": "the-dog-and-the-shadow-es",
+    "baseSlug": "the-dog-and-the-shadow",
+    "seoSlug": "el-perro-y-la-sombra",
+    "title": "El Perro y su Reflejo"
+  },
+  {
+    "id": "the-dog-in-the-manger-es",
+    "baseSlug": "the-dog-in-the-manger",
+    "seoSlug": "el-perro-en-el-pesebre",
+    "title": "El Perro en el Pesebre"
+  },
+  {
+    "id": "the-dog-the-cock-and-the-fox-es",
+    "baseSlug": "the-dog-the-cock-and-the-fox",
+    "seoSlug": "el-perro-el-gallo-y-el-zorro",
+    "title": "El Perro, el Gallo y el Zorro"
+  },
+  {
+    "id": "the-dogs-and-and-the-hides-es",
+    "baseSlug": "the-dogs-and-and-the-hides",
+    "seoSlug": "los-perros-y-las-pieles",
+    "title": "Los Perros y las Pieles"
+  },
+  {
+    "id": "the-dogs-and-the-fox-es",
+    "baseSlug": "the-dogs-and-the-fox",
+    "seoSlug": "los-perros-y-el-zorro",
+    "title": "Los Perros y el Zorro"
+  },
+  {
+    "id": "the-donkey-es",
+    "baseSlug": "the-donkey",
+    "seoSlug": "el-burro",
+    "title": "El Burro"
+  },
+  {
+    "id": "the-donkey-master-es",
+    "baseSlug": "the-donkey-master",
+    "seoSlug": "el-maestro-burro",
+    "title": "El Maestro Burro"
+  },
+  {
+    "id": "the-drum-of-the-north-es",
+    "baseSlug": "the-drum-of-the-north",
+    "seoSlug": "el-tambor-del-norte-magnus-el-abuelo-y-el-partido-de-su-vida",
+    "title": "El Tambor del Norte: Magnus, el Abuelo y el Partido de su Vida"
+  },
+  {
+    "id": "the-eagle-and-the-beetle-es",
+    "baseSlug": "the-eagle-and-the-beetle",
+    "seoSlug": "el-aguila-y-el-escarabajo",
+    "title": "El Águila y el Escarabajo"
+  },
+  {
+    "id": "the-eagle-and-the-fox-es",
+    "baseSlug": "the-eagle-and-the-fox",
+    "seoSlug": "el-aguila-y-el-zorro",
+    "title": "El Águila y el Zorro"
+  },
+  {
+    "id": "the-eagle-and-the-jackdaw-es",
+    "baseSlug": "the-eagle-and-the-jackdaw",
+    "seoSlug": "el-aguila-y-el-grajo",
+    "title": "El Águila y la Grajilla"
+  },
+  {
+    "id": "the-eagle-and-the-kite-es",
+    "baseSlug": "the-eagle-and-the-kite",
+    "seoSlug": "el-aguila-y-el-halcon",
+    "title": "El Águila y el Halcón"
+  },
+  {
+    "id": "the-easter-story-es",
+    "baseSlug": "the-easter-story",
+    "seoSlug": "la-historia-de-pascua",
+    "title": "La Historia de Pascua"
+  },
+  {
+    "id": "the-eatyoup-es",
+    "baseSlug": "the-eatyoup",
+    "seoSlug": "el-cometepatos",
+    "title": "El Cometepatos"
+  },
+  {
+    "id": "the-elves-es",
+    "baseSlug": "the-elves",
+    "seoSlug": "los-duendes",
+    "title": "Los Duendes"
+  },
+  {
+    "id": "the-emperors-new-clothes-es",
+    "baseSlug": "the-emperors-new-clothes",
+    "seoSlug": "la-nueva-ropa-del-emperador",
+    "title": "La Nueva Ropa del Emperador"
+  },
+  {
+    "id": "the-enchanted-castle-es",
+    "baseSlug": "the-enchanted-castle",
+    "seoSlug": "el-castillo-encantado",
+    "title": "El Castillo Encantado"
+  },
+  {
+    "id": "the-fairies-es",
+    "baseSlug": "the-fairies",
+    "seoSlug": "las-hadas",
+    "title": "Las Hadas"
+  },
+  {
+    "id": "the-fairies-and-the-dandelion-es",
+    "baseSlug": "the-fairies-and-the-dandelion",
+    "seoSlug": "las-hadas-y-el-diente-de-leon",
+    "title": "Las Hadas y el Diente de León"
+  },
+  {
+    "id": "the-fairy-mound-and-the-stolen-child-es",
+    "baseSlug": "the-fairy-mound-and-the-stolen-child",
+    "seoSlug": "el-monticulo-de-las-hadas-y-el-nino-robado",
+    "title": "El Montículo de las Hadas y el Niño Robado"
+  },
+  {
+    "id": "the-farmer-and-his-sons-es",
+    "baseSlug": "the-farmer-and-his-sons",
+    "seoSlug": "el-granjero-y-sus-hijos",
+    "title": "El Granjero y Sus Hijos"
+  },
+  {
+    "id": "the-farmer-and-the-cranes-es",
+    "baseSlug": "the-farmer-and-the-cranes",
+    "seoSlug": "el-granjero-y-las-grullas",
+    "title": "El Granjero y las Grullas"
+  },
+  {
+    "id": "the-farmer-and-the-snake-es",
+    "baseSlug": "the-farmer-and-the-snake",
+    "seoSlug": "el-granjero-y-la-serpiente",
+    "title": "El Granjero y la Serpiente"
+  },
+  {
+    "id": "the-farmer-and-the-stork-es",
+    "baseSlug": "the-farmer-and-the-stork",
+    "seoSlug": "el-granjero-y-la-ciguena",
+    "title": "El Granjero y la Cigüeña"
+  },
+  {
+    "id": "the-fighting-bulls-and-the-frog-es",
+    "baseSlug": "the-fighting-bulls-and-the-frog",
+    "seoSlug": "los-toros-peleadores-y-la-rana",
+    "title": "Los Toros Peleadores y la Rana"
+  },
+  {
+    "id": "the-fighting-cocks-and-the-eagle-es",
+    "baseSlug": "the-fighting-cocks-and-the-eagle",
+    "seoSlug": "los-gallos-luchadores-y-el-aguila",
+    "title": "Los Gallos Luchadores y el Águila"
+  },
+  {
+    "id": "the-final-problem-es",
+    "baseSlug": "the-final-problem",
+    "seoSlug": "el-problema-final",
+    "title": "El Problema Final"
+  },
+  {
+    "id": "the-first-christmas-es",
+    "baseSlug": "the-first-christmas",
+    "seoSlug": "la-primera-navidad",
+    "title": "La Primera Navidad"
+  },
+  {
+    "id": "the-fisherman-and-his-wife-es",
+    "baseSlug": "the-fisherman-and-his-wife",
+    "seoSlug": "el-pescador-y-su-esposa",
+    "title": "El Pescador y su Esposa"
+  },
+  {
+    "id": "the-fisherman-and-the-little-fish-es",
+    "baseSlug": "the-fisherman-and-the-little-fish",
+    "seoSlug": "el-pescador-y-el-pececito",
+    "title": "El Pescador y el Pequeño Pez"
+  },
+  {
+    "id": "the-flies-and-the-honey-es",
+    "baseSlug": "the-flies-and-the-honey",
+    "seoSlug": "las-moscas-y-la-miel",
+    "title": "Las Moscas y la Miel"
+  },
+  {
+    "id": "the-flopsy-bunnies-es",
+    "baseSlug": "the-flopsy-bunnies",
+    "seoSlug": "el-cuento-de-los-conejitos-flopsy",
+    "title": "El Cuento de los Conejitos Flopsy"
+  },
+  {
+    "id": "the-foolish-wishes-es",
+    "baseSlug": "the-foolish-wishes",
+    "seoSlug": "los-deseos-tontos",
+    "title": "Los Deseos Tontos"
+  },
+  {
+    "id": "the-forest-and-the-woodsman-es",
+    "baseSlug": "the-forest-and-the-woodsman",
+    "seoSlug": "el-bosque-y-el-lenador",
+    "title": "El Bosque y el Leñador"
+  },
+  {
+    "id": "the-four-apple-trees-es",
+    "baseSlug": "the-four-apple-trees",
+    "seoSlug": "los-cuatro-manzanos",
+    "title": "Los Cuatro Manzanos"
+  },
+  {
+    "id": "the-fox-and-the-crab-es",
+    "baseSlug": "the-fox-and-the-crab",
+    "seoSlug": "el-zorro-y-el-cangrejo",
+    "title": "El Zorro y el Cangrejo"
+  },
+  {
+    "id": "the-fox-and-the-crow-es",
+    "baseSlug": "the-fox-and-the-crow",
+    "seoSlug": "el-zorro-y-el-cuervo",
+    "title": "El Zorro y el Cuervo"
+  },
+  {
+    "id": "the-fox-and-the-goat-es",
+    "baseSlug": "the-fox-and-the-goat",
+    "seoSlug": "el-zorro-y-la-cabra",
+    "title": "El Zorro y la Cabra"
+  },
+  {
+    "id": "the-fox-and-the-grapes-es",
+    "baseSlug": "the-fox-and-the-grapes",
+    "seoSlug": "el-zorro-y-las-uvas",
+    "title": "El Zorro y las Uvas"
+  },
+  {
+    "id": "the-fox-and-the-hedgehog-es",
+    "baseSlug": "the-fox-and-the-hedgehog",
+    "seoSlug": "el-zorro-y-el-erizo",
+    "title": "El Zorro y el Erizo"
+  },
+  {
+    "id": "the-fox-and-the-leopard-es",
+    "baseSlug": "the-fox-and-the-leopard",
+    "seoSlug": "el-zorro-y-el-leopardo",
+    "title": "El Zorro y el Leopardo"
+  },
+  {
+    "id": "the-fox-and-the-lion-es",
+    "baseSlug": "the-fox-and-the-lion",
+    "seoSlug": "el-zorro-y-el-leon",
+    "title": "El Zorro y el León"
+  },
+  {
+    "id": "the-fox-and-the-monkey-es",
+    "baseSlug": "the-fox-and-the-monkey",
+    "seoSlug": "el-zorro-y-el-mono",
+    "title": "El Zorro y el Mono"
+  },
+  {
+    "id": "the-fox-and-the-pheasants-es",
+    "baseSlug": "the-fox-and-the-pheasants",
+    "seoSlug": "el-zorro-y-los-faisanes",
+    "title": "El Zorro y los Faisanes"
+  },
+  {
+    "id": "the-fox-and-the-stork-es",
+    "baseSlug": "the-fox-and-the-stork",
+    "seoSlug": "el-zorro-y-la-ciguena",
+    "title": "El Zorro y la Cigüeña"
+  },
+  {
+    "id": "the-fox-and-the-wolf-tuscan-es",
+    "baseSlug": "the-fox-and-the-wolf-tuscan",
+    "seoSlug": "el-zorro-y-el-lobo-toscano",
+    "title": "El Zorro y el Lobo (Toscano)"
+  },
+  {
+    "id": "the-fox-without-a-tail-es",
+    "baseSlug": "the-fox-without-a-tail",
+    "seoSlug": "el-zorro-sin-cola",
+    "title": "El Zorro Sin Cola"
+  },
+  {
+    "id": "the-frog-and-the-mouse-es",
+    "baseSlug": "the-frog-and-the-mouse",
+    "seoSlug": "la-rana-y-el-raton",
+    "title": "La Rana y el Ratón"
+  },
+  {
+    "id": "the-frog-prince-es",
+    "baseSlug": "the-frog-prince",
+    "seoSlug": "el-principe-rana",
+    "title": "El Príncipe Rana"
+  },
+  {
+    "id": "the-frogs-and-the-ox-es",
+    "baseSlug": "the-frogs-and-the-ox",
+    "seoSlug": "la-rana-y-el-buey",
+    "title": "Las Ranas y el Buey"
+  },
+  {
+    "id": "the-frogs-who-wished-for-a-king-es",
+    "baseSlug": "the-frogs-who-wished-for-a-king",
+    "seoSlug": "las-ranas-que-deseaban-un-rey",
+    "title": "Las Ranas que Deseaban un Rey"
+  },
+  {
+    "id": "the-gift-of-the-magi-es",
+    "baseSlug": "the-gift-of-the-magi",
+    "seoSlug": "el-regalo-de-los-reyes-magos",
+    "title": "El Regalo de los Reyes Magos"
+  },
+  {
+    "id": "the-gingerbread-man-es",
+    "baseSlug": "the-gingerbread-man",
+    "seoSlug": "el-hombre-de-jengibre",
+    "title": "El Hombre de Jengibre"
+  },
+  {
+    "id": "the-girl-with-the-rose-red-slippers-es",
+    "baseSlug": "the-girl-with-the-rose-red-slippers",
+    "seoSlug": "la-nina-con-las-zapatillas-rojas",
+    "title": "La Niña con las Zapatillas Rojas"
+  },
+  {
+    "id": "the-gnat-and-the-bull-es",
+    "baseSlug": "the-gnat-and-the-bull",
+    "seoSlug": "el-mosquito-y-el-toro",
+    "title": "El Mosquito y el Toro"
+  },
+  {
+    "id": "the-goal-that-touched-the-sky-es",
+    "baseSlug": "the-goal-that-touched-the-sky",
+    "seoSlug": "el-gol-que-toco-el-cielo",
+    "title": "El gol que tocó el cielo"
+  },
+  {
+    "id": "the-goatherd-and-the-goat-es",
+    "baseSlug": "the-goatherd-and-the-goat",
+    "seoSlug": "el-cabrero-y-la-cabra",
+    "title": "El Cabrero y la Cabra"
+  },
+  {
+    "id": "the-goatherd-and-the-wild-goats-es",
+    "baseSlug": "the-goatherd-and-the-wild-goats",
+    "seoSlug": "el-cabrero-y-las-cabras-salvajes",
+    "title": "El Cabrero y las Cabras Salvajes"
+  },
+  {
+    "id": "the-goblins-feast-es",
+    "baseSlug": "the-goblins-feast",
+    "seoSlug": "el-banquete-de-los-duendes",
+    "title": "El Banquete de los Duendes"
+  },
+  {
+    "id": "the-golden-apple-war-en",
+    "baseSlug": "the-golden-apple-war",
+    "seoSlug": "la-historia-de-la-manzana-dorada-como-una-fruta-inicio-una-guerra",
+    "title": "La Historia de la Manzana Dorada: Cómo una Fruta Inició una Guerra"
+  },
+  {
+    "id": "the-golden-bird-es",
+    "baseSlug": "the-golden-bird",
+    "seoSlug": "el-pajaro-dorado",
+    "title": "El Pájaro Dorado"
+  },
+  {
+    "id": "the-golden-egg-es",
+    "baseSlug": "the-golden-egg",
+    "seoSlug": "el-huevo-dorado",
+    "title": "El Huevo Dorado"
+  },
+  {
+    "id": "the-golden-goose-es",
+    "baseSlug": "the-golden-goose",
+    "seoSlug": "el-ganso-de-oro",
+    "title": "El Ganso Dorado"
+  },
+  {
+    "id": "the-good-bargain-es",
+    "baseSlug": "the-good-bargain",
+    "seoSlug": "el-buen-trato",
+    "title": "El Buen Trato"
+  },
+  {
+    "id": "the-good-samaritan-es",
+    "baseSlug": "the-good-samaritan",
+    "seoSlug": "el-buen-samaritano",
+    "title": "El Buen Samaritano"
+  },
+  {
+    "id": "the-good-sea-monster-es",
+    "baseSlug": "the-good-sea-monster",
+    "seoSlug": "el-buen-monstruo-marino",
+    "title": "El Buen Monstruo Marino"
+  },
+  {
+    "id": "the-good-shepherd-es",
+    "baseSlug": "the-good-shepherd",
+    "seoSlug": "el-buen-pastor",
+    "title": "El Buen Pastor"
+  },
+  {
+    "id": "the-goose-and-the-golden-egg-es",
+    "baseSlug": "the-goose-and-the-golden-egg",
+    "seoSlug": "la-oca-y-el-huevo-de-oro",
+    "title": "La Oca y el Huevo de Oro"
+  },
+  {
+    "id": "the-hare-and-his-ears-es",
+    "baseSlug": "the-hare-and-his-ears",
+    "seoSlug": "la-liebre-y-sus-orejas",
+    "title": "La Liebre y Sus Orejas"
+  },
+  {
+    "id": "the-hare-and-the-tortoise-es",
+    "baseSlug": "the-hare-and-the-tortoise",
+    "seoSlug": "la-liebre-y-la-tortuga",
+    "title": "La liebre y la tortuga"
+  },
+  {
+    "id": "the-hares-and-the-frogs-es",
+    "baseSlug": "the-hares-and-the-frogs",
+    "seoSlug": "las-liebres-y-las-ranas",
+    "title": "Las Liebres y las Ranas"
+  },
+  {
+    "id": "the-haunted-man-es",
+    "baseSlug": "the-haunted-man",
+    "seoSlug": "el-hombre-embrujado",
+    "title": "El Hombre Embrujado"
+  },
+  {
+    "id": "the-heron-es",
+    "baseSlug": "the-heron",
+    "seoSlug": "la-garza",
+    "title": "La Garza"
+  },
+  {
+    "id": "the-horse-and-the-ass-es",
+    "baseSlug": "the-horse-and-the-ass",
+    "seoSlug": "el-caballo-y-el-burro",
+    "title": "El Caballo y el Burro"
+  },
+  {
+    "id": "the-hound-of-the-baskervilles-es",
+    "baseSlug": "the-hound-of-the-baskervilles",
+    "seoSlug": "el-sabueso-de-los-baskerville",
+    "title": "El Sabueso de los Baskerville"
+  },
+  {
+    "id": "the-house-on-the-rock-es",
+    "baseSlug": "the-house-on-the-rock",
+    "seoSlug": "la-casa-en-la-roca",
+    "title": "La Casa en la Roca"
+  },
+  {
+    "id": "the-judgment-of-solomon-es",
+    "baseSlug": "the-judgment-of-solomon",
+    "seoSlug": "el-juicio-de-salomon",
+    "title": "El Juicio de Salomón"
+  },
+  {
+    "id": "the-kid-and-the-wolf-es",
+    "baseSlug": "the-kid-and-the-wolf",
+    "seoSlug": "el-cabrito-y-el-lobo",
+    "title": "El Cabrito y el Lobo"
+  },
+  {
+    "id": "the-lark-and-her-young-ones-es",
+    "baseSlug": "the-lark-and-her-young-ones",
+    "seoSlug": "la-alondra-y-sus-crias",
+    "title": "La Alondra y Sus Crías"
+  },
+  {
+    "id": "the-leap-at-rhodes-es",
+    "baseSlug": "the-leap-at-rhodes",
+    "seoSlug": "el-salto-en-rodas",
+    "title": "El Salto en Rodas"
+  },
+  {
+    "id": "the-legend-of-iara-es",
+    "baseSlug": "the-legend-of-iara",
+    "seoSlug": "la-leyenda-de-iara-la-sirena-del-amazonas",
+    "title": "La Leyenda de Iara: La Sirena del Amazonas"
+  },
+  {
+    "id": "the-legend-of-nanduti-es",
+    "baseSlug": "the-legend-of-nanduti",
+    "seoSlug": "la-leyenda-del-encaje-nanduti",
+    "title": "La Leyenda del Encaje Ñandutí"
+  },
+  {
+    "id": "the-legend-of-yerba-mate-es",
+    "baseSlug": "the-legend-of-yerba-mate",
+    "seoSlug": "la-leyenda-de-la-yerba-mate",
+    "title": "La Leyenda de la Yerba Mate"
+  },
+  {
+    "id": "the-lion-and-the-ass-es",
+    "baseSlug": "the-lion-and-the-ass",
+    "seoSlug": "el-leon-y-el-burro",
+    "title": "El León y el Burro"
+  },
+  {
+    "id": "the-lion-and-the-gnat-es",
+    "baseSlug": "the-lion-and-the-gnat",
+    "seoSlug": "el-leon-y-el-mosquito",
+    "title": "El León y el Mosquito"
+  },
+  {
+    "id": "the-lion-and-the-mouse-es",
+    "baseSlug": "the-lion-and-the-mouse",
+    "seoSlug": "el-leon-y-el-raton",
+    "title": "El León y el Ratón"
+  },
+  {
+    "id": "the-lion-the-ass-and-the-fox-es",
+    "baseSlug": "the-lion-the-ass-and-the-fox",
+    "seoSlug": "el-leon-el-asno-y-el-zorro",
+    "title": "El León, el Asno y el Zorro"
+  },
+  {
+    "id": "the-lion-the-bear-and-the-fox-es",
+    "baseSlug": "the-lion-the-bear-and-the-fox",
+    "seoSlug": "el-leon-el-oso-y-el-zorro",
+    "title": "El León, el Oso y el Zorro"
+  },
+  {
+    "id": "the-lions-share-es",
+    "baseSlug": "the-lions-share",
+    "seoSlug": "la-parte-del-leon",
+    "title": "La Parte del León"
+  },
+  {
+    "id": "the-little-dove-es",
+    "baseSlug": "the-little-dove",
+    "seoSlug": "la-pequena-paloma",
+    "title": "La Pequeña Paloma"
+  },
+  {
+    "id": "the-little-match-seller-es",
+    "baseSlug": "the-little-match-seller",
+    "seoSlug": "la-vendedora-de-cerillas",
+    "title": "La Pequeña Vendedora de Fósforos"
+  },
+  {
+    "id": "the-little-mermaid-es",
+    "baseSlug": "the-little-mermaid",
+    "seoSlug": "la-sirenita",
+    "title": "La Sirenita"
+  },
+  {
+    "id": "the-little-plant-es",
+    "baseSlug": "the-little-plant",
+    "seoSlug": "la-pequena-planta",
+    "title": "La Pequeña Planta"
+  },
+  {
+    "id": "the-little-prince-es",
+    "baseSlug": "the-little-prince",
+    "seoSlug": "el-principito",
+    "title": "El Principito"
+  },
+  {
+    "id": "the-little-red-hen-es",
+    "baseSlug": "the-little-red-hen",
+    "seoSlug": "la-pequena-gallina-roja",
+    "title": "La Pequeña Gallina Roja"
+  },
+  {
+    "id": "the-loaves-and-fishes-es",
+    "baseSlug": "the-loaves-and-fishes",
+    "seoSlug": "los-panes-y-los-peces",
+    "title": "Los Panes y los Peces"
+  },
+  {
+    "id": "the-loch-ness-monster-es",
+    "baseSlug": "the-loch-ness-monster",
+    "seoSlug": "el-monstruo-del-lago-ness",
+    "title": "El Monstruo del Lago Ness"
+  },
+  {
+    "id": "the-lost-coin-es",
+    "baseSlug": "the-lost-coin",
+    "seoSlug": "la-moneda-perdida",
+    "title": "La Moneda Perdida"
+  },
+  {
+    "id": "the-lost-sheep-es",
+    "baseSlug": "the-lost-sheep",
+    "seoSlug": "la-oveja-perdida",
+    "title": "La Oveja Perdida"
+  },
+  {
+    "id": "the-lost-star-es",
+    "baseSlug": "the-lost-star",
+    "seoSlug": "la-estrella-perdida",
+    "title": "La Estrella Perdida"
+  },
+  {
+    "id": "the-lost-world-es",
+    "baseSlug": "the-lost-world",
+    "seoSlug": "el-mundo-perdido",
+    "title": "El Mundo Perdido"
+  },
+  {
+    "id": "the-magic-fishbone-es",
+    "baseSlug": "the-magic-fishbone",
+    "seoSlug": "el-hueso-de-pescado-magico",
+    "title": "El Hueso de Pescado Mágico"
+  },
+  {
+    "id": "the-man-and-the-lion-es",
+    "baseSlug": "the-man-and-the-lion",
+    "seoSlug": "el-hombre-y-el-leon",
+    "title": "El Hombre y el León"
+  },
+  {
+    "id": "the-man-and-the-satyr-es",
+    "baseSlug": "the-man-and-the-satyr",
+    "seoSlug": "el-hombre-y-el-satiro",
+    "title": "El Hombre y el Sátiro"
+  },
+  {
+    "id": "the-meeting-of-the-winds-es",
+    "baseSlug": "the-meeting-of-the-winds",
+    "seoSlug": "el-encuentro-de-los-vientos",
+    "title": "El Encuentro de los Vientos"
+  },
+  {
+    "id": "the-mice-and-the-weasels-es",
+    "baseSlug": "the-mice-and-the-weasels",
+    "seoSlug": "los-ratones-y-las-comadrejas",
+    "title": "Los Ratones y las Comadrejas"
+  },
+  {
+    "id": "the-milkmaid-and-her-pail-es",
+    "baseSlug": "the-milkmaid-and-her-pail",
+    "seoSlug": "la-lechera-y-su-cubo",
+    "title": "La Lechera y su Cubo"
+  },
+  {
+    "id": "the-miller-his-son-and-the-ass-es",
+    "baseSlug": "the-miller-his-son-and-the-ass",
+    "seoSlug": "el-molinero-su-hijo-y-el-burro",
+    "title": "El Molinero, Su Hijo y el Burro"
+  },
+  {
+    "id": "the-million-pound-bank-note-es",
+    "baseSlug": "the-million-pound-bank-note",
+    "seoSlug": "el-billete-de-un-millon-de-libras",
+    "title": "El Billete de Un Millón de Libras"
+  },
+  {
+    "id": "the-miraculous-catch-of-fish-es",
+    "baseSlug": "the-miraculous-catch-of-fish",
+    "seoSlug": "la-pesca-milagrosa",
+    "title": "La Pesca Milagrosa"
+  },
+  {
+    "id": "the-mischievous-dog-es",
+    "baseSlug": "the-mischievous-dog",
+    "seoSlug": "el-perro-travieso",
+    "title": "El Perro Travieso"
+  },
+  {
+    "id": "the-miser-es",
+    "baseSlug": "the-miser",
+    "seoSlug": "el-avaro",
+    "title": "El Avaro"
+  },
+  {
+    "id": "the-mole-and-his-mother-es",
+    "baseSlug": "the-mole-and-his-mother",
+    "seoSlug": "la-topo-y-su-madre",
+    "title": "La Topo y su Madre"
+  },
+  {
+    "id": "the-monkey-and-the-camel-es",
+    "baseSlug": "the-monkey-and-the-camel",
+    "seoSlug": "el-mono-y-el-camello",
+    "title": "El Mono y el Camello"
+  },
+  {
+    "id": "the-monkey-and-the-cat-es",
+    "baseSlug": "the-monkey-and-the-cat",
+    "seoSlug": "el-mono-y-el-gato",
+    "title": "El Mono y el Gato"
+  },
+  {
+    "id": "the-monkey-and-the-crocodile-es",
+    "baseSlug": "the-monkey-and-the-crocodile",
+    "seoSlug": "el-mono-y-el-cocodrilo",
+    "title": "El Mono y el Cocodrilo"
+  },
+  {
+    "id": "the-monkey-and-the-dolphin-es",
+    "baseSlug": "the-monkey-and-the-dolphin",
+    "seoSlug": "el-mono-y-el-delfin",
+    "title": "El Mono y el Delfín"
+  },
+  {
+    "id": "the-monster-cat-es",
+    "baseSlug": "the-monster-cat",
+    "seoSlug": "el-gato-monstruo",
+    "title": "El Gato Monstruo"
+  },
+  {
+    "id": "the-mother-and-the-wolf-es",
+    "baseSlug": "the-mother-and-the-wolf",
+    "seoSlug": "la-madre-y-el-lobo",
+    "title": "La Madre y el Lobo"
+  },
+  {
+    "id": "the-mouse-and-the-weasel-es",
+    "baseSlug": "the-mouse-and-the-weasel",
+    "seoSlug": "el-raton-y-la-comadreja",
+    "title": "El Ratón y la Comadreja"
+  },
+  {
+    "id": "the-mouse-the-bird-and-the-sausage-es",
+    "baseSlug": "the-mouse-the-bird-and-the-sausage",
+    "seoSlug": "el-raton-el-pajaro-y-la-salchicha",
+    "title": "El Ratón, el Pájaro y la Salchicha"
+  },
+  {
+    "id": "the-mouses-wedding-es",
+    "baseSlug": "the-mouses-wedding",
+    "seoSlug": "la-boda-del-raton",
+    "title": "La Boda del Ratón"
+  },
+  {
+    "id": "the-mule-es",
+    "baseSlug": "the-mule",
+    "seoSlug": "la-mula",
+    "title": "La Mula"
+  },
+  {
+    "id": "the-mysterious-island-es",
+    "baseSlug": "the-mysterious-island",
+    "seoSlug": "la-isla-misteriosa",
+    "title": "La Isla Misteriosa"
+  },
+  {
+    "id": "the-night-before-christmas-es",
+    "baseSlug": "the-night-before-christmas",
+    "seoSlug": "la-noche-antes-de-navidad",
+    "title": "La Noche Antes de Navidad"
+  },
+  {
+    "id": "the-night-of-the-goalkeeper-es",
+    "baseSlug": "the-night-of-the-goalkeeper",
+    "seoSlug": "la-noche-del-portero-el-heroe-silencioso-de-noruega",
+    "title": "La Noche del Portero: El Héroe Silencioso de Noruega"
+  },
+  {
+    "id": "the-nightingale-es",
+    "baseSlug": "the-nightingale",
+    "seoSlug": "el-ruisenor",
+    "title": "El Ruiseñor"
+  },
+  {
+    "id": "the-north-wind-and-the-sun-es",
+    "baseSlug": "the-north-wind-and-the-sun",
+    "seoSlug": "el-viento-del-norte-y-el-sol",
+    "title": "El Viento del Norte y el Sol"
+  },
+  {
+    "id": "the-oak-and-the-reeds-es",
+    "baseSlug": "the-oak-and-the-reeds",
+    "seoSlug": "el-roble-y-los-juncos",
+    "title": "El Roble y los Juncos"
+  },
+  {
+    "id": "the-old-house-es",
+    "baseSlug": "the-old-house",
+    "seoSlug": "la-casa-antigua",
+    "title": "La Casa Antigua"
+  },
+  {
+    "id": "the-old-lion-es",
+    "baseSlug": "the-old-lion",
+    "seoSlug": "el-viejo-leon",
+    "title": "El Viejo León"
+  },
+  {
+    "id": "the-old-lion-and-the-fox-es",
+    "baseSlug": "the-old-lion-and-the-fox",
+    "seoSlug": "el-viejo-leon-y-el-zorro",
+    "title": "El Viejo León y el Zorro"
+  },
+  {
+    "id": "the-old-man-and-the-three-young-men-es",
+    "baseSlug": "the-old-man-and-the-three-young-men",
+    "seoSlug": "el-viejo-y-los-tres-jovenes",
+    "title": "El Viejo y los Tres Jóvenes"
+  },
+  {
+    "id": "the-old-man-who-made-flowers-bloom-es",
+    "baseSlug": "the-old-man-who-made-flowers-bloom",
+    "seoSlug": "el-viejo-que-hacia-florecer-las-flores",
+    "title": "El Viejo Que Hacía Florecer las Flores"
+  },
+  {
+    "id": "the-owl-es",
+    "baseSlug": "the-owl",
+    "seoSlug": "el-buho",
+    "title": "El Búho"
+  },
+  {
+    "id": "the-owl-and-the-grasshopper-es",
+    "baseSlug": "the-owl-and-the-grasshopper",
+    "seoSlug": "el-buho-y-el-saltamontes",
+    "title": "El Búho y el Saltamontes"
+  },
+  {
+    "id": "the-oxen-and-the-wheels-es",
+    "baseSlug": "the-oxen-and-the-wheels",
+    "seoSlug": "los-bueyes-y-las-ruedas",
+    "title": "Los Bueyes y las Ruedas"
+  },
+  {
+    "id": "the-parable-of-the-sower-es",
+    "baseSlug": "the-parable-of-the-sower",
+    "seoSlug": "la-parabola-del-sembrador",
+    "title": "La Parábola del Sembrador"
+  },
+  {
+    "id": "the-parable-of-the-talents-es",
+    "baseSlug": "the-parable-of-the-talents",
+    "seoSlug": "la-parabola-de-los-talentos",
+    "title": "La Parábola de los Talentos"
+  },
+  {
+    "id": "the-peacock-es",
+    "baseSlug": "the-peacock",
+    "seoSlug": "el-pavo-real",
+    "title": "El Pavo Real"
+  },
+  {
+    "id": "the-peacock-and-the-crane-es",
+    "baseSlug": "the-peacock-and-the-crane",
+    "seoSlug": "el-pavo-real-y-la-grulla",
+    "title": "El Pavo Real y la Grulla"
+  },
+  {
+    "id": "the-phoenix-and-the-carpet-es",
+    "baseSlug": "the-phoenix-and-the-carpet",
+    "seoSlug": "el-fenix-y-la-alfombra",
+    "title": "El Fénix y la Alfombra"
+  },
+  {
+    "id": "the-phoenix-the-bird-of-fire-and-rebirth-es",
+    "baseSlug": "the-phoenix-the-bird-of-fire-and-rebirth",
+    "seoSlug": "historia-del-fenix-mitologia",
+    "title": "El Fénix: El Ave de Fuego y Renacimiento"
+  },
+  {
+    "id": "the-pie-and-the-patty-pan-es",
+    "baseSlug": "the-pie-and-the-patty-pan",
+    "seoSlug": "el-cuento-de-la-empanada-y-el-molde",
+    "title": "El Cuento de la Empanada y el Molde"
+  },
+  {
+    "id": "the-pied-piper-of-hamelin-es",
+    "baseSlug": "the-pied-piper-of-hamelin",
+    "seoSlug": "el-flautista-de-hamelin",
+    "title": "El Flautista de Hamelín"
+  },
+  {
+    "id": "the-pig-king-es",
+    "baseSlug": "the-pig-king",
+    "seoSlug": "el-rey-cerdito",
+    "title": "El Rey Cerdito"
+  },
+  {
+    "id": "the-plane-tree-es",
+    "baseSlug": "the-plane-tree",
+    "seoSlug": "el-platano",
+    "title": "El Plátano"
+  },
+  {
+    "id": "the-plant-household-es",
+    "baseSlug": "the-plant-household",
+    "seoSlug": "la-familia-de-la-planta",
+    "title": "La Familia de la Planta"
+  },
+  {
+    "id": "the-porcupine-and-the-snakes-es",
+    "baseSlug": "the-porcupine-and-the-snakes",
+    "seoSlug": "el-puercoespin-y-las-serpientes",
+    "title": "El Puercoespín y las Serpientes"
+  },
+  {
+    "id": "the-power-of-fables-es",
+    "baseSlug": "the-power-of-fables",
+    "seoSlug": "el-poder-de-las-fabulas",
+    "title": "El Poder de las Fábulas"
+  },
+  {
+    "id": "the-prince-and-the-pauper-es",
+    "baseSlug": "the-prince-and-the-pauper",
+    "seoSlug": "el-principe-y-el-mendigo",
+    "title": "El Príncipe y el Mendigo"
+  },
+  {
+    "id": "the-prince-and-the-sphinx-es",
+    "baseSlug": "the-prince-and-the-sphinx",
+    "seoSlug": "el-principe-y-la-esfinge",
+    "title": "El Príncipe y la Esfinge"
+  },
+  {
+    "id": "the-princess-and-the-pea-es",
+    "baseSlug": "the-princess-and-the-pea",
+    "seoSlug": "la-princesa-y-el-guisante",
+    "title": "La Princesa y el Guisante"
+  },
+  {
+    "id": "the-prodigal-son-es",
+    "baseSlug": "the-prodigal-son",
+    "seoSlug": "el-hijo-prodigo",
+    "title": "El Hijo Pródigo"
+  },
+  {
+    "id": "the-quack-toad-es",
+    "baseSlug": "the-quack-toad",
+    "seoSlug": "el-sapo-cuac",
+    "title": "El Sapo Cuac"
+  },
+  {
+    "id": "the-queen-of-the-sea-es",
+    "baseSlug": "the-queen-of-the-sea",
+    "seoSlug": "la-reina-del-mar",
+    "title": "La Reina del Mar"
+  },
+  {
+    "id": "the-quest-for-mjolnir-es",
+    "baseSlug": "the-quest-for-mjolnir",
+    "seoSlug": "la-busqueda-de-mjolnir",
+    "title": "La Búsqueda de Mjolnir"
+  },
+  {
+    "id": "the-rabbit-the-weasel-and-the-cat-es",
+    "baseSlug": "the-rabbit-the-weasel-and-the-cat",
+    "seoSlug": "el-conejo-la-comadreja-y-el-gato",
+    "title": "El Conejo, la Comadreja y el Gato"
+  },
+  {
+    "id": "the-rabbits-ears-es",
+    "baseSlug": "the-rabbits-ears",
+    "seoSlug": "las-orejas-del-conejo",
+    "title": "Las Orejas del Conejo"
+  },
+  {
+    "id": "the-railway-children-es",
+    "baseSlug": "the-railway-children",
+    "seoSlug": "los-ninos-del-ferrocarril",
+    "title": "Los Niños del Ferrocarril"
+  },
+  {
+    "id": "the-rain-elves-es",
+    "baseSlug": "the-rain-elves",
+    "seoSlug": "los-duendecillos-de-la-lluvia",
+    "title": "Los Duendecillos de la Lluvia"
+  },
+  {
+    "id": "the-rat-and-the-elephant-es",
+    "baseSlug": "the-rat-and-the-elephant",
+    "seoSlug": "el-raton-y-el-elefante",
+    "title": "La Rata y el Elefante"
+  },
+  {
+    "id": "the-raven-and-the-swan-es",
+    "baseSlug": "the-raven-and-the-swan",
+    "seoSlug": "el-cuervo-y-el-cisne",
+    "title": "El Cuervo y el Cisne"
+  },
+  {
+    "id": "the-red-headed-league-es",
+    "baseSlug": "the-red-headed-league",
+    "seoSlug": "la-liga-de-los-pelirrojos",
+    "title": "La Liga de los Pelirrojos"
+  },
+  {
+    "id": "the-remarkable-rocket-es",
+    "baseSlug": "the-remarkable-rocket",
+    "seoSlug": "el-cohete-notable",
+    "title": "El Cohete Notable: Una Historia de Vanidad"
+  },
+  {
+    "id": "the-revenge-of-the-fireflies-es",
+    "baseSlug": "the-revenge-of-the-fireflies",
+    "seoSlug": "la-venganza-de-las-luciernagas",
+    "title": "La Venganza de las Luciérnagas"
+  },
+  {
+    "id": "the-riddle-es",
+    "baseSlug": "the-riddle",
+    "seoSlug": "el-acertijo",
+    "title": "El Acertijo"
+  },
+  {
+    "id": "the-robber-bridegroom-es",
+    "baseSlug": "the-robber-bridegroom",
+    "seoSlug": "el-novio-bandido",
+    "title": "El Novio Bandido"
+  },
+  {
+    "id": "the-rose-and-the-butterfly-es",
+    "baseSlug": "the-rose-and-the-butterfly",
+    "seoSlug": "la-rosa-y-la-mariposa",
+    "title": "La Rosa y la Mariposa"
+  },
+  {
+    "id": "the-sabine-women-es",
+    "baseSlug": "the-sabine-women",
+    "seoSlug": "las-mujeres-sabinas",
+    "title": "Las Mujeres Sabinas"
+  },
+  {
+    "id": "the-salmon-of-knowledge-es",
+    "baseSlug": "the-salmon-of-knowledge",
+    "seoSlug": "el-salmon-del-conocimiento",
+    "title": "El Salmón del Conocimiento"
+  },
+  {
+    "id": "the-sandman-es",
+    "baseSlug": "the-sandman",
+    "seoSlug": "pegaojos",
+    "title": "El Hombre de Arena: El Hombre que Trae Dulces Sueños"
+  },
+  {
+    "id": "the-scarecrow-and-the-tin-woodman-es",
+    "baseSlug": "the-scarecrow-and-the-tin-woodman",
+    "seoSlug": "el-espantapajaros-y-el-hombre-de-hojalata",
+    "title": "El Espantapájaros y el Hombre de Hojalata"
+  },
+  {
+    "id": "the-selfish-giant-es",
+    "baseSlug": "the-selfish-giant",
+    "seoSlug": "el-gigante-egoista",
+    "title": "El Gigante Egoísta y la Amistad Mágica"
+  },
+  {
+    "id": "the-selkie-and-the-fisherman-es",
+    "baseSlug": "the-selkie-and-the-fisherman",
+    "seoSlug": "la-selkie-y-el-pescador",
+    "title": "La Selkie y el Pescador"
+  },
+  {
+    "id": "the-serpent-and-the-eagle-es",
+    "baseSlug": "the-serpent-and-the-eagle",
+    "seoSlug": "la-serpiente-y-el-aguila",
+    "title": "La Serpiente y el Águila"
+  },
+  {
+    "id": "the-seven-ravens-es",
+    "baseSlug": "the-seven-ravens",
+    "seoSlug": "los-siete-cuervos",
+    "title": "Los Siete Cuervos"
+  },
+  {
+    "id": "the-sheep-and-the-pig-es",
+    "baseSlug": "the-sheep-and-the-pig",
+    "seoSlug": "las-ovejas-y-el-cerdo",
+    "title": "Las Ovejas y el Cerdo"
+  },
+  {
+    "id": "the-shepherd-and-the-lion-es",
+    "baseSlug": "the-shepherd-and-the-lion",
+    "seoSlug": "el-pastor-y-el-leon",
+    "title": "El Pastor y el León"
+  },
+  {
+    "id": "the-shepherd-boy-and-the-wolf-es",
+    "baseSlug": "the-shepherd-boy-and-the-wolf",
+    "seoSlug": "el-pastor-y-el-lobo",
+    "title": "El Pastor y el Lobo"
+  },
+  {
+    "id": "the-shipwrecked-sailor-es",
+    "baseSlug": "the-shipwrecked-sailor",
+    "seoSlug": "el-marinero-naufrago",
+    "title": "El Marinero Náufrago"
+  },
+  {
+    "id": "the-shoes-that-were-danced-to-pieces-es",
+    "baseSlug": "the-shoes-that-were-danced-to-pieces",
+    "seoSlug": "los-zapatos-que-se-desgastaron-de-tanto-bailar",
+    "title": "Los zapatos que se desgastaron de tanto bailar"
+  },
+  {
+    "id": "the-sick-stag-es",
+    "baseSlug": "the-sick-stag",
+    "seoSlug": "el-ciervo-enfermo",
+    "title": "El Ciervo Enfermo"
+  },
+  {
+    "id": "the-singing-bone-es",
+    "baseSlug": "the-singing-bone",
+    "seoSlug": "el-hueso-cantante",
+    "title": "El Hueso Cantante"
+  },
+  {
+    "id": "the-six-who-went-far-es",
+    "baseSlug": "the-six-who-went-far",
+    "seoSlug": "los-seis-que-aventuraron-en-el-mundo",
+    "title": "Los Seis que Aventuraron en el Mundo"
+  },
+  {
+    "id": "the-sleeping-apple-es",
+    "baseSlug": "the-sleeping-apple",
+    "seoSlug": "la-manzana-dormida",
+    "title": "La Manzana Dormida"
+  },
+  {
+    "id": "the-snow-queen-es",
+    "baseSlug": "the-snow-queen",
+    "seoSlug": "la-reina-de-las-nieves",
+    "title": "La Reina de las Nieves"
+  },
+  {
+    "id": "the-spendthrift-and-the-swallow-es",
+    "baseSlug": "the-spendthrift-and-the-swallow",
+    "seoSlug": "el-derrochador-y-la-golondrina",
+    "title": "El Derrochador y la Golondrina"
+  },
+  {
+    "id": "the-stag-and-his-reflection-es",
+    "baseSlug": "the-stag-and-his-reflection",
+    "seoSlug": "el-ciervo-y-su-reflejo",
+    "title": "El Ciervo y Su Reflejo"
+  },
+  {
+    "id": "the-stag-the-sheep-and-the-wolf-es",
+    "baseSlug": "the-stag-the-sheep-and-the-wolf",
+    "seoSlug": "el-ciervo-la-oveja-y-el-lobo",
+    "title": "El Ciervo, la Oveja y el Lobo"
+  },
+  {
+    "id": "the-star-money-es",
+    "baseSlug": "the-star-money",
+    "seoSlug": "el-dinero-de-las-estrellas",
+    "title": "El dinero de las estrellas"
+  },
+  {
+    "id": "el-soldadito-de-plomo",
+    "baseSlug": "the-steadfast-tin-soldier",
+    "seoSlug": "el-soldadito-de-plomo",
+    "title": "El Soldadito de Plomo Firme: Amor y Aventura"
+  },
+  {
+    "id": "the-stolen-white-elephant-es",
+    "baseSlug": "the-stolen-white-elephant",
+    "seoSlug": "el-elefante-blanco-robado",
+    "title": "El Elefante Blanco Robado"
+  },
+  {
+    "id": "the-story-girl-es",
+    "baseSlug": "the-story-girl",
+    "seoSlug": "la-chica-de-los-cuentos",
+    "title": "La Chica de los Cuentos"
+  },
+  {
+    "id": "the-story-of-achilles-en",
+    "baseSlug": "the-story-of-achilles",
+    "seoSlug": "la-historia-de-aquiles-el-heroe-con-el-talon-fatal",
+    "title": "La Historia de Aquiles: El Héroe con el Talón Fatal"
+  },
+  {
+    "id": "the-story-of-arachne-es",
+    "baseSlug": "the-story-of-arachne",
+    "seoSlug": "la-historia-de-aracne",
+    "title": "La Historia de Arachne: La Tejedora que Desafió a una Diosa"
+  },
+  {
+    "id": "the-story-of-hercules-the-strongest-hero-es",
+    "baseSlug": "the-story-of-hercules-the-strongest-hero",
+    "seoSlug": "la-historia-de-hercules-el-heroe-mas-fuerte",
+    "title": "La Historia de Hércules: El Héroe Más Fuerte"
+  },
+  {
+    "id": "the-story-of-lazarus-es",
+    "baseSlug": "the-story-of-lazarus",
+    "seoSlug": "la-historia-de-lazaro",
+    "title": "La Historia de Lázaro"
+  },
+  {
+    "id": "the-story-of-medusa-and-perseus-the-hero-and-the-mirror-shield-es",
+    "baseSlug": "the-story-of-medusa-and-perseus-the-hero-and-the-mirror-shield",
+    "seoSlug": "medusa-y-perseo-mitologia-griega",
+    "title": "La Historia de Medusa y Perseo: El Héroe y el Escudo Espejo"
+  },
+  {
+    "id": "the-story-of-night-and-day-es",
+    "baseSlug": "the-story-of-night-and-day",
+    "seoSlug": "la-historia-de-la-noche-y-el-dia-el-caballo-estrellado",
+    "title": "La Historia de la Noche y el Día: El Caballo Estrellado"
+  },
+  {
+    "id": "the-story-of-odysseus-and-the-cyclops-es",
+    "baseSlug": "the-story-of-odysseus-and-the-cyclops",
+    "seoSlug": "la-historia-de-odiseo-y-el-ciclope-el-monstruo-y-nadie",
+    "title": "La Historia de Odiseo y el Cíclope: El Monstruo y 'Nadie'"
+  },
+  {
+    "id": "the-story-of-pandoras-box-curiosity-and-the-tiny-light-es",
+    "baseSlug": "the-story-of-pandoras-box-curiosity-and-the-tiny-light",
+    "seoSlug": "la-caja-de-pandora-mitologia-griega",
+    "title": "La Historia de la Caja de Pandora: Curiosidad y la Pequeña Luz"
+  },
+  {
+    "id": "the-story-of-pegasus-es",
+    "baseSlug": "the-story-of-pegasus",
+    "seoSlug": "la-historia-de-pegaso-el-caballo-alado-y-el-heroe-belerofonte",
+    "title": "La Historia de Pegaso: El Caballo Alado y el Héroe Belerofonte"
+  },
+  {
+    "id": "the-story-of-persephone-and-hades-es",
+    "baseSlug": "the-story-of-persephone-and-hades",
+    "seoSlug": "la-historia-de-persefone-y-hades",
+    "title": "La Historia de Perséfone y Hades"
+  },
+  {
+    "id": "the-story-of-the-treasure-seekers-es",
+    "baseSlug": "the-story-of-the-treasure-seekers",
+    "seoSlug": "la-historia-de-los-buscadores-de-tesoros",
+    "title": "La Historia de los Buscadores de Tesoros"
+  },
+  {
+    "id": "the-story-of-the-trojan-horse-greatest-trick-es",
+    "baseSlug": "the-story-of-the-trojan-horse-greatest-trick",
+    "seoSlug": "la-historia-del-caballo-de-troya-el-mayor-truco-de-la-historia",
+    "title": "La Historia del Caballo de Troya: El Mayor Truco de la Historia"
+  },
+  {
+    "id": "the-swallow-and-the-crow-es",
+    "baseSlug": "the-swallow-and-the-crow",
+    "seoSlug": "la-golondrina-y-el-cuervo",
+    "title": "La Golondrina y el Cuervo"
+  },
+  {
+    "id": "the-tailor-of-gloucester-es",
+    "baseSlug": "the-tailor-of-gloucester",
+    "seoSlug": "el-sastre-de-gloucester",
+    "title": "El Sastre de Gloucester"
+  },
+  {
+    "id": "the-tale-of-peter-rabbit-es",
+    "baseSlug": "the-tale-of-peter-rabbit",
+    "seoSlug": "el-cuento-de-perico-el-conejo",
+    "title": "El cuento de Peter Rabbit"
+  },
+  {
+    "id": "the-tale-of-samuel-whiskers-es",
+    "baseSlug": "the-tale-of-samuel-whiskers",
+    "seoSlug": "el-cuento-de-samuel-bigotes",
+    "title": "El Cuento de Samuel Bigotes"
+  },
+  {
+    "id": "the-tale-of-sinuhe-es",
+    "baseSlug": "the-tale-of-sinuhe",
+    "seoSlug": "el-cuento-de-sinuhe",
+    "title": "El Cuento de Sinuhe"
+  },
+  {
+    "id": "the-taming-of-the-shrew-es",
+    "baseSlug": "the-taming-of-the-shrew",
+    "seoSlug": "la-domesticacion-de-la-fiera",
+    "title": "La Domesticación de la Fiera"
+  },
+  {
+    "id": "the-tempest-es",
+    "baseSlug": "the-tempest",
+    "seoSlug": "la-tempestad-la-isla-magica-de-prospero",
+    "title": "La Tempestad: La Isla Mágica de Próspero"
+  },
+  {
+    "id": "the-ten-commandments-es",
+    "baseSlug": "the-ten-commandments",
+    "seoSlug": "los-diez-mandamientos-la-montana-de-fuego",
+    "title": "Los Diez Mandamientos: La Montaña de Fuego"
+  },
+  {
+    "id": "the-theft-of-iduns-apples-es",
+    "baseSlug": "the-theft-of-iduns-apples",
+    "seoSlug": "el-robo-de-las-manzanas-de-idun",
+    "title": "El Robo de las Manzanas de Idun"
+  },
+  {
+    "id": "the-three-billy-goats-gruff-es",
+    "baseSlug": "the-three-billy-goats-gruff",
+    "seoSlug": "los-tres-chivitos-gruff",
+    "title": "Los Tres Chivitos Gruff"
+  },
+  {
+    "id": "the-three-little-pigs-es",
+    "baseSlug": "the-three-little-pigs",
+    "seoSlug": "los-tres-cerditos",
+    "title": "Los Tres Cerditos"
+  },
+  {
+    "id": "the-three-wise-men-es",
+    "baseSlug": "the-three-wise-men",
+    "seoSlug": "los-tres-reyes-magos",
+    "title": "Los Tres Reyes Magos"
+  },
+  {
+    "id": "the-tinderbox-es",
+    "baseSlug": "the-tinderbox",
+    "seoSlug": "el-yesquero-magico",
+    "title": "El Yesquero Mágico"
+  },
+  {
+    "id": "the-tongue-cut-sparrow-es",
+    "baseSlug": "the-tongue-cut-sparrow",
+    "seoSlug": "el-gorrion-de-la-lengua-cortada",
+    "title": "El Gorrión de la Lengua Cortada"
+  },
+  {
+    "id": "the-tooth-mouse-perez-es",
+    "baseSlug": "the-tooth-mouse-perez",
+    "seoSlug": "el-raton-perez-las-aventuras-secretas-de-perez",
+    "title": "El Ratón Pérez: Las Aventuras Secretas de Pérez"
+  },
+  {
+    "id": "the-tortoise-and-the-ducks-es",
+    "baseSlug": "the-tortoise-and-the-ducks",
+    "seoSlug": "la-tortuga-y-los-patos",
+    "title": "La Tortuga y los Patos"
+  },
+  {
+    "id": "the-tower-of-babel-es",
+    "baseSlug": "the-tower-of-babel",
+    "seoSlug": "la-torre-de-babel",
+    "title": "La Torre de Babel"
+  },
+  {
+    "id": "the-town-mouse-and-the-country-mouse-es",
+    "baseSlug": "the-town-mouse-and-the-country-mouse",
+    "seoSlug": "el-raton-de-ciudad-y-el-raton-de-campo",
+    "title": "El Ratón de Ciudad y el Ratón de Campo"
+  },
+  {
+    "id": "the-trailing-arbutus-es",
+    "baseSlug": "the-trailing-arbutus",
+    "seoSlug": "la-arbutus-rastrera",
+    "title": "La Arbutus Rastrera"
+  },
+  {
+    "id": "the-travelers-and-the-purse-es",
+    "baseSlug": "the-travelers-and-the-purse",
+    "seoSlug": "los-viajeros-y-la-bolsa",
+    "title": "Los Viajeros y la Bolsa"
+  },
+  {
+    "id": "the-travelers-and-the-sea-es",
+    "baseSlug": "the-travelers-and-the-sea",
+    "seoSlug": "los-viajeros-y-el-mar",
+    "title": "Los Viajeros y el Mar"
+  },
+  {
+    "id": "the-tree-poulsson-es",
+    "baseSlug": "the-tree-poulsson",
+    "seoSlug": "el-arbol",
+    "title": "El Árbol"
+  },
+  {
+    "id": "the-twelve-brothers-es",
+    "baseSlug": "the-twelve-brothers",
+    "seoSlug": "los-doce-hermanos",
+    "title": "Los Doce Hermanos"
+  },
+  {
+    "id": "the-two-friends-es",
+    "baseSlug": "the-two-friends",
+    "seoSlug": "los-dos-amigos",
+    "title": "Los Dos Amigos"
+  },
+  {
+    "id": "the-two-goats-es",
+    "baseSlug": "the-two-goats",
+    "seoSlug": "las-dos-cabras",
+    "title": "Las Dos Cabras"
+  },
+  {
+    "id": "the-two-pigeons-es",
+    "baseSlug": "the-two-pigeons",
+    "seoSlug": "los-dos-palomos",
+    "title": "Los Dos Palomos"
+  },
+  {
+    "id": "the-two-pots-es",
+    "baseSlug": "the-two-pots",
+    "seoSlug": "las-dos-ollas",
+    "title": "Las Dos Ollas"
+  },
+  {
+    "id": "the-ugly-duckling-es",
+    "baseSlug": "the-ugly-duckling",
+    "seoSlug": "el-patito-feo",
+    "title": "El patito feo"
+  },
+  {
+    "id": "the-vain-jackdaw-es",
+    "baseSlug": "the-vain-jackdaw",
+    "seoSlug": "el-cuervo-vanidoso",
+    "title": "La Vanidosa Grajilla y sus Plumas Prestadas"
+  },
+  {
+    "id": "the-vain-little-mouse-es",
+    "baseSlug": "the-vain-little-mouse",
+    "seoSlug": "la-ratita-presumida",
+    "title": "La Ratita Presumida"
+  },
+  {
+    "id": "the-valiant-little-tailor-es",
+    "baseSlug": "the-valiant-little-tailor",
+    "seoSlug": "el-valiente-sastrecillo",
+    "title": "El Valiente Sastre"
+  },
+  {
+    "id": "the-valkyries-es",
+    "baseSlug": "the-valkyries",
+    "seoSlug": "las-valquirias-y-valhalla",
+    "title": "Las Valquirias y Valhalla"
+  },
+  {
+    "id": "the-velveteen-rabbit-es",
+    "baseSlug": "the-velveteen-rabbit",
+    "seoSlug": "el-conejo-de-terciopelo",
+    "title": "El Conejo de Terciopelo"
+  },
+  {
+    "id": "the-voyage-of-bran-es",
+    "baseSlug": "the-voyage-of-bran",
+    "seoSlug": "el-viaje-de-bran",
+    "title": "El Viaje de Bran"
+  },
+  {
+    "id": "the-war-prayer-es",
+    "baseSlug": "the-war-prayer",
+    "seoSlug": "la-oracion-de-guerra",
+    "title": "La Oración de Guerra"
+  },
+  {
+    "id": "the-water-bloom-es",
+    "baseSlug": "the-water-bloom",
+    "seoSlug": "la-flor-de-agua",
+    "title": "La Flor de Agua"
+  },
+  {
+    "id": "the-water-of-life-es",
+    "baseSlug": "the-water-of-life",
+    "seoSlug": "el-agua-de-la-vida",
+    "title": "El agua de la vida"
+  },
+  {
+    "id": "the-wedding-at-cana-es",
+    "baseSlug": "the-wedding-at-cana",
+    "seoSlug": "la-boda-en-cana",
+    "title": "La Boda en Caná"
+  },
+  {
+    "id": "the-white-cadejo-es",
+    "baseSlug": "the-white-cadejo",
+    "seoSlug": "el-cadejo-blanco",
+    "title": "El Cadejo Blanco"
+  },
+  {
+    "id": "the-white-snake-es",
+    "baseSlug": "the-white-snake",
+    "seoSlug": "la-serpiente-blanca",
+    "title": "La Serpiente Blanca"
+  },
+  {
+    "id": "the-widows-offering-es",
+    "baseSlug": "the-widows-offering",
+    "seoSlug": "la-ofrenda-de-la-viuda",
+    "title": "La Ofrenda de la Viuda"
+  },
+  {
+    "id": "the-wild-boar-and-the-fox-es",
+    "baseSlug": "the-wild-boar-and-the-fox",
+    "seoSlug": "el-jabali-y-el-zorro",
+    "title": "El Jabalí y el Zorro"
+  },
+  {
+    "id": "the-wild-swans-es",
+    "baseSlug": "the-wild-swans",
+    "seoSlug": "los-cisnes-salvajes",
+    "title": "Los Cisnes Salvajes"
+  },
+  {
+    "id": "the-wind-and-the-sun-poulsson-es",
+    "baseSlug": "the-wind-and-the-sun-poulsson",
+    "seoSlug": "el-viento-y-el-sol",
+    "title": "El Viento y el Sol"
+  },
+  {
+    "id": "the-winters-tale-es",
+    "baseSlug": "the-winters-tale",
+    "seoSlug": "el-cuento-de-invierno",
+    "title": "El Cuento de Invierno"
+  },
+  {
+    "id": "the-wise-old-gander-es",
+    "baseSlug": "the-wise-old-gander",
+    "seoSlug": "el-sabio-viejo-ganso",
+    "title": "El Sabio Viejo Ganso"
+  },
+  {
+    "id": "the-wishing-table-gold-ass-cudgel-es",
+    "baseSlug": "the-wishing-table-gold-ass-cudgel",
+    "seoSlug": "la-mesa-de-los-deseos-el-asno-de-oro-y-el-garrote-en-el-saco",
+    "title": "La Mesa de los Deseos, el Asno de Oro y el Garrote en el Saco"
+  },
+  {
+    "id": "the-wizard-of-oz-es",
+    "baseSlug": "the-wizard-of-oz",
+    "seoSlug": "el-mago-de-oz",
+    "title": "El Mago de Oz"
+  },
+  {
+    "id": "the-wolf-and-the-ass-es",
+    "baseSlug": "the-wolf-and-the-ass",
+    "seoSlug": "el-lobo-y-el-burro",
+    "title": "El Lobo y el Burro"
+  },
+  {
+    "id": "the-wolf-and-the-crane-es",
+    "baseSlug": "the-wolf-and-the-crane",
+    "seoSlug": "el-lobo-y-la-grulla",
+    "title": "El Lobo y la Grulla"
+  },
+  {
+    "id": "the-wolf-and-the-goat-es",
+    "baseSlug": "the-wolf-and-the-goat",
+    "seoSlug": "el-lobo-y-la-cabra",
+    "title": "El Lobo y la Cabra"
+  },
+  {
+    "id": "the-wolf-and-the-house-dog-es",
+    "baseSlug": "the-wolf-and-the-house-dog",
+    "seoSlug": "el-lobo-y-el-perro-de-casa",
+    "title": "El Lobo y el Perro de Casa"
+  },
+  {
+    "id": "the-wolf-and-the-kid-es",
+    "baseSlug": "the-wolf-and-the-kid",
+    "seoSlug": "el-lobo-y-el-cabrito",
+    "title": "El Lobo y el Cabrito"
+  },
+  {
+    "id": "the-wolf-and-the-lamb-es",
+    "baseSlug": "the-wolf-and-the-lamb",
+    "seoSlug": "el-lobo-y-el-corderito",
+    "title": "El Lobo y el Corderito"
+  },
+  {
+    "id": "the-wolf-and-the-lean-dog-es",
+    "baseSlug": "the-wolf-and-the-lean-dog",
+    "seoSlug": "el-lobo-y-el-perro-flaco",
+    "title": "El Lobo y el Perro Flaco"
+  },
+  {
+    "id": "the-wolf-and-the-lion-es",
+    "baseSlug": "the-wolf-and-the-lion",
+    "seoSlug": "el-lobo-y-el-leon",
+    "title": "El Lobo y el León"
+  },
+  {
+    "id": "the-wolf-and-the-seven-young-kids-es",
+    "baseSlug": "the-wolf-and-the-seven-young-kids",
+    "seoSlug": "el-lobo-y-los-siete-cabritillos",
+    "title": "El Lobo y los Siete Cabritillos"
+  },
+  {
+    "id": "the-wolf-and-the-sheep-es",
+    "baseSlug": "the-wolf-and-the-sheep",
+    "seoSlug": "el-lobo-y-la-oveja",
+    "title": "El Lobo y la Oveja"
+  },
+  {
+    "id": "the-wolf-and-the-shepherd-es",
+    "baseSlug": "the-wolf-and-the-shepherd",
+    "seoSlug": "el-lobo-y-el-pastor",
+    "title": "El Lobo y el Pastor"
+  },
+  {
+    "id": "the-wolf-in-sheeps-clothing-es",
+    "baseSlug": "the-wolf-in-sheeps-clothing",
+    "seoSlug": "el-lobo-con-piel-de-oveja",
+    "title": "El Lobo con Piel de Oveja"
+  },
+  {
+    "id": "the-wolf-the-kid-and-the-goat-es",
+    "baseSlug": "the-wolf-the-kid-and-the-goat",
+    "seoSlug": "el-lobo-el-cabrito-y-la-cabra",
+    "title": "El Lobo, el Cabrito y la Cabra"
+  },
+  {
+    "id": "the-wolves-and-the-sheep-es",
+    "baseSlug": "the-wolves-and-the-sheep",
+    "seoSlug": "los-lobos-y-las-ovejas",
+    "title": "Los Lobos y las Ovejas"
+  },
+  {
+    "id": "the-wonderful-musician-es",
+    "baseSlug": "the-wonderful-musician",
+    "seoSlug": "el-musico-maravilloso",
+    "title": "El Músico Maravilloso"
+  },
+  {
+    "id": "the-young-crab-and-his-mother-es",
+    "baseSlug": "the-young-crab-and-his-mother",
+    "seoSlug": "el-joven-cangrejo-y-su-madre",
+    "title": "El Joven Cangrejo y Su Madre"
+  },
+  {
+    "id": "the-young-king-es",
+    "baseSlug": "the-young-king",
+    "seoSlug": "el-joven-rey",
+    "title": "El Joven Rey"
+  },
+  {
+    "id": "theseus-and-the-minotaur-terror-in-the-labyrinth-es",
+    "baseSlug": "theseus-and-the-minotaur-terror-in-the-labyrinth",
+    "seoSlug": "teseo-y-el-minotauro-mitologia-griega",
+    "title": "Teseo y el Minotauro: Terror en el Laberinto"
+  },
+  {
+    "id": "thor-and-the-giants-es",
+    "baseSlug": "thor-and-the-giants",
+    "seoSlug": "thor-y-los-gigantes",
+    "title": "Thor y los Gigantes"
+  },
+  {
+    "id": "thoth-and-the-gift-of-writing-es",
+    "baseSlug": "thoth-and-the-gift-of-writing",
+    "seoSlug": "thoth-y-el-regalo-de-la-escritura",
+    "title": "Thoth y el Regalo de la Escritura"
+  },
+  {
+    "id": "three-bullocks-and-a-lion-es",
+    "baseSlug": "three-bullocks-and-a-lion",
+    "seoSlug": "tres-bueyes-y-un-leon",
+    "title": "Tres bueyes y un león"
+  },
+  {
+    "id": "three-princes-es",
+    "baseSlug": "three-princes",
+    "seoSlug": "los-tres-principes-y-la-princesa",
+    "title": "Los Tres Príncipes y la Princesa"
+  },
+  {
+    "id": "thumbelina-es",
+    "baseSlug": "thumbelina",
+    "seoSlug": "pulgarcita",
+    "title": "Pulgarcita"
+  },
+  {
+    "id": "tiktok-and-the-nome-king-es",
+    "baseSlug": "tiktok-and-the-nome-king",
+    "seoSlug": "tiktok-y-el-rey-nome",
+    "title": "Tiktok y el Rey Nome"
+  },
+  {
+    "id": "timun-mas-y-el-entrenador-de-madera-es",
+    "baseSlug": "timun-mas-y-el-entrenador-de-madera",
+    "seoSlug": "tung-tung-sahur-y-timun-mas",
+    "title": "Timun Mas y el Entrenador de Madera"
+  },
+  {
+    "id": "toads-and-diamonds-es",
+    "baseSlug": "toads-and-diamonds",
+    "seoSlug": "sapos-y-diamantes",
+    "title": "Sapos y Diamantes"
+  },
+  {
+    "id": "tom-kitten-es",
+    "baseSlug": "tom-kitten",
+    "seoSlug": "el-cuento-de-tomas-gatito",
+    "title": "El Cuento de Tomás Gatito"
+  },
+  {
+    "id": "tom-sawyer-detective-es",
+    "baseSlug": "tom-sawyer-detective",
+    "seoSlug": "tom-sawyer-detective",
+    "title": "Tom Sawyer, Detective"
+  },
+  {
+    "id": "tom-thumb-es",
+    "baseSlug": "tom-thumb",
+    "seoSlug": "pulgarcito",
+    "title": "Pulgarcito"
+  },
+  {
+    "id": "toomai-of-the-elephants-es",
+    "baseSlug": "toomai-of-the-elephants",
+    "seoSlug": "toomai-de-los-elefantes",
+    "title": "Toomai de los Elefantes"
+  },
+  {
+    "id": "tung-tung-sahur-es",
+    "baseSlug": "tung-tung-sahur",
+    "seoSlug": "el-tambor-del-mundial-la-historia-de-tung-tung-sahur",
+    "title": "El Tambor del Mundial: La Historia de Tung-Tung Sahur"
+  },
+  {
+    "id": "tung-tung-sahur-pandilla-caos-es",
+    "baseSlug": "tung-tung-sahur-pandilla-caos",
+    "seoSlug": "el-cuento-de-tung-tung-sahur-y-la-pandilla-del-caos",
+    "title": "El Cuento de Tung Tung Sahur y la Pandilla del Caos"
+  },
+  {
+    "id": "twelfth-night-es",
+    "baseSlug": "twelfth-night",
+    "seoSlug": "noche-de-reyes",
+    "title": "Noche de Reyes"
+  },
+  {
+    "id": "twenty-thousand-leagues-under-the-sea-es",
+    "baseSlug": "twenty-thousand-leagues-under-the-sea",
+    "seoSlug": "veinte-mil-leguas-de-viaje-submarino",
+    "title": "Veinte Mil Leguas de Viaje Submarino"
+  },
+  {
+    "id": "two-bad-mice-es",
+    "baseSlug": "two-bad-mice",
+    "seoSlug": "el-cuento-de-los-dos-ratones-traviesos",
+    "title": "El Cuento de los Dos Ratones Traviesos"
+  },
+  {
+    "id": "two-travelers-and-a-bear-es",
+    "baseSlug": "two-travelers-and-a-bear",
+    "seoSlug": "dos-viajeros-y-un-oso",
+    "title": "Dos Viajeros y un Oso"
+  },
+  {
+    "id": "urashima-taro-es",
+    "baseSlug": "urashima-taro",
+    "seoSlug": "urashima-taro",
+    "title": "Urashima Taro"
+  },
+  {
+    "id": "uriko-hime-es",
+    "baseSlug": "uriko-hime",
+    "seoSlug": "la-princesa-del-melon",
+    "title": "La Princesa del Melón"
+  },
+  {
+    "id": "vikings-of-the-green-field-es",
+    "baseSlug": "vikings-of-the-green-field",
+    "seoSlug": "los-vikingos-del-campo-verde-la-saga-del-mundial-de-noruega",
+    "title": "Los Vikingos del Campo Verde: La Saga del Mundial de Noruega"
+  },
+  {
+    "id": "vitoria-regia-es",
+    "baseSlug": "vitoria-regia",
+    "seoSlug": "vitoria-regia-la-estrella-que-se-convirtio-en-flor",
+    "title": "Vitoria Regia: La Estrella que se Convirtió en Flor"
+  },
+  {
+    "id": "walking-on-water-es",
+    "baseSlug": "walking-on-water",
+    "seoSlug": "caminando-sobre-el-agua",
+    "title": "Caminando sobre el Agua"
+  },
+  {
+    "id": "what-the-clock-told-dolly-es",
+    "baseSlug": "what-the-clock-told-dolly",
+    "seoSlug": "lo-que-el-reloj-le-conto-a-dolly",
+    "title": "Lo que el Reloj le Contó a Dolly"
+  },
+  {
+    "id": "white-fang-es",
+    "baseSlug": "white-fang",
+    "seoSlug": "colmillo-blanco",
+    "title": "Colmillo Blanco"
+  },
+  {
+    "id": "winnie-the-pooh-es",
+    "baseSlug": "winnie-the-pooh",
+    "seoSlug": "winnie-el-pooh",
+    "title": "Winnie el Pooh"
+  },
+  {
+    "id": "winnie-the-pooh-honey-trap-es",
+    "baseSlug": "winnie-the-pooh-honey-trap",
+    "seoSlug": "winnie-pooh-y-la-trampa-de-miel",
+    "title": "Winnie the Pooh y la trampa de miel: Una historia de un apretón ajustado"
+  },
+  {
+    "id": "yamata-no-orochi-es",
+    "baseSlug": "yamata-no-orochi",
+    "seoSlug": "yamata-no-orochi-la-serpiente-de-ocho-cabezas",
+    "title": "Yamata no Orochi (La Serpiente de Ocho Cabezas)"
+  },
+  {
+    "id": "yggdrasil-the-world-tree-es",
+    "baseSlug": "yggdrasil-the-world-tree",
+    "seoSlug": "yggdrasil-los-nueve-mundos",
+    "title": "Yggdrasil: Los Nueve Mundos"
+  },
+  {
+    "id": "yuki-onna-es",
+    "baseSlug": "yuki-onna",
+    "seoSlug": "la-mujer-de-nieve",
+    "title": "La Mujer de Nieve"
+  },
+  {
+    "id": "zacchaeus-the-tax-collector-es",
+    "baseSlug": "zacchaeus-the-tax-collector",
+    "seoSlug": "zaqueo-el-recaudador-de-impuestos",
+    "title": "Zaqueo el Recaudador de Impuestos"
+  }
+]
