@@ -58,6 +58,60 @@ the old numbers. Opening the findings shows why:
 A deterministic rule cannot tell a quoted invented title from invented speech.
 That distinction needs the labels (milestone 4) and the judge (milestone 5).
 
+## Milestone 2 result (11 Dec 2026)
+
+`data/stories-2026-12-11/` holds 10 English masters, their published translations in
+6 languages and the 7 catalogs (id, slug, title), all from the public API.
+`scripts/freeze_stories.py` rebuilds it; `audiorel_evals.stories` holds the rule;
+`tests/test_stories.py` re-runs the rule on the saved metrics and must pick the same ten.
+
+**Target languages**: es, fr, de, ja, ar, hi. Spanish is the human-labelled one; the
+other five keep the scripts of the 23 Nov run (Latin, Japanese, Arabic RTL,
+Devanagari). Turkish from that run made room for Spanish.
+
+**Selection rule** (code, not judgement):
+
+1. Eligible: published in English and in all 6 languages (checked against each
+   language's catalog), age 3+, 2,000–8,000 characters of scene text, 4+ scenes,
+   and clearly low (< 6 %) or clearly high (≥ 17 %) dialogue: the bottom and top
+   third of the catalog. 242 of 674 stories.
+2. Six cells: age 3–5, 6–8, 9+ × low/high dialogue. Each cell takes the story
+   closest to its median length; 3–5 and 6–8, the two big groups, also take their
+   longest. One story per author. Ties break by slug.
+
+| Age | Dialogue | Story | Chars | Scenes |
+|---|---|---|---|---|
+| 3–5 | low | annie-oakley | 3,882 | 12 |
+| 3–5 | low | mother-hulda | 5,478 | 8 |
+| 3–5 | high | the-pie-and-the-patty-pan | 4,139 | 5 |
+| 3–5 | high | the-velveteen-rabbit | 6,807 | 10 |
+| 6–8 | low | how-odin-got-wisdom | 5,209 | 12 |
+| 6–8 | low | a-study-in-scarlet | 7,563 | 12 |
+| 6–8 | high | odysseus-and-the-sirens | 4,652 | 16 |
+| 6–8 | high | the-little-prince | 7,966 | 25 |
+| 9+ | low | legend-of-sleepy-hollow | 6,024 | 12 |
+| 9+ | high | bluebeard | 5,132 | 15 |
+
+60 cases from about 57,000 characters of English, so about 340,000 characters
+translated per arm.
+
+**Each master is exactly what production sends** to `translateStoryLiterary`:
+title, synopsis (short, else long), age range and scenes with id, number, text and
+`keyMoment`. Published scenes carry no `keyMoment` or `summary`, so production
+sends none and neither does the dataset. `the-little-prince` has no synopsis in
+production; it is kept that way.
+
+**Found while freezing**: an English document can list a language in
+`translations` whose document is not published (`the-lambkin-and-the-little-fish`,
+es: 404). The first draft of the rule trusted `translations`; it now reads each
+language catalog, and a test keeps it that way.
+
+**What was checked**: 23 tests pass. Three parts were broken on purpose after
+committing, and each turned a test red: the published-in-every-language check, the
+median-length choice, and the closing-punctuation rule of the dialogue detector.
+The last one stayed green the first time, because no test covered scare quotes
+('old days'); the test was added and the break repeated until it went red.
+
 ## Arms for milestone 3
 
 One variable per arm, everything else frozen (prompt, glossary, author style,

@@ -46,7 +46,8 @@ Read [docs/DESIGN.md](docs/DESIGN.md) for the decisions behind each box.
 | Core types, runner, report | skeleton, tested |
 | Checks ported from the 23-Nov eval | structure, extra quotes, added numbers, length ratio |
 | Reproduce 23 Nov (milestone 1) | done: the 72 frozen outputs re-scored, verdict reproduced; see `docs/PLAN.md` |
-| First real run: story translation (`gpt-4o`, never measured) | next |
+| Story dataset (milestone 2) | done: 10 English stories × 6 languages (Spanish included), chosen by a rule in code; see `docs/PLAN.md` |
+| First real run: story translation (`gpt-4o`, never measured) | next, after a cost estimate and an OK |
 | LLM judge + calibration against labels | after that |
 
 ## Run
@@ -54,4 +55,5 @@ Read [docs/DESIGN.md](docs/DESIGN.md) for the decisions behind each box.
 ```bash
 uv run --extra dev pytest
 uv run python scripts/reproduce_2026_11_23.py   # the 23 Nov report, from data/2026-11-23
+uv run python scripts/freeze_stories.py         # re-freeze the story dataset (public API, ~1 min)
 ```
