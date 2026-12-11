@@ -32,6 +32,11 @@ swap("import { z } from 'genkit';",
 swap("import ai from './ai.js';",
   "const ai = { defineFlow: (_c, fn) => fn, generate: async () => { throw new Error('shim: no model calls'); } };");
 swap('const __dirname = dirname(__filename);', `const __dirname = ${JSON.stringify(join(backend, 'src/genkit'))};`);
+// Any other relative import (e.g. ../utils/translationLengthRatio.js, #3432) would
+// resolve against the temp dir: point it at the backend file instead.
+src = src.replace(/from '(\.{1,2}\/[^']+)'/g, (_m, rel) =>
+  `from ${JSON.stringify(pathToFileURL(join(backend, 'src/genkit', rel)).href)}`);
+if (/from '\.{1,2}\//.test(src)) throw new Error('shim: a relative import is left');
 src += '\nexport { buildLiteraryPrompt, getAuthorForLanguage, getGlossaryForLanguage, parseGPTResponse };\n';
 
 const tmp = join(mkdtempSync(join(tmpdir(), 'prodprompt-')), 'flow.mjs');
