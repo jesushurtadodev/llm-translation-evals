@@ -91,3 +91,34 @@ Whole plan: **under $50**.
 Milestone 1 → 2 can run now at no cost. Milestone 3 waits for the budget OK.
 Milestone 4 needs about an hour from Jesús. Milestones 7 and 8 can go after the
 decision.
+
+## How the judge is shown: knitting
+
+The engineering guides on audiorel.com are illustrated in a knitted style. The
+judge uses the same visual language, because a translation checked against its
+source maps closely onto knitting checked against its pattern:
+
+| Knitting | Translation eval |
+|---|---|
+| The pattern | the English master |
+| The knitted piece | a translation |
+| A dropped stitch | an omission (`length_ratio`, judge: missing meaning) |
+| An extra stitch | something added (`added_numbers`, `extra_quotes`, judge: invented content) |
+| The wrong colour of yarn | a wrong term or a catalog title that doesn't match |
+| A pattern repeat that comes out a row short | broken structure (`structure`) |
+| A flaw that is in the pattern itself | an inherited error: every knitter copies it |
+| Two inspectors comparing notes | judge calibration against labels |
+
+What gets made:
+
+- **The report as a knitted swatch.** Each arm is a strip: one row per scene,
+  each finding a visible flaw in the stitch where it happened. Hovering on a flaw
+  shows the finding (scene, check, evidence). A clean arm is a clean strip.
+- **The judge as an inspector** holding a magnifying glass over the swatch,
+  with its agreement with the labels shown as "agrees with the human inspector
+  N of M times".
+- **One image per milestone result** for the write-up and the LinkedIn post, in
+  the same style as the guide diagrams.
+
+It is a presentation layer over the same findings, never a replacement: every
+flaw in the swatch opens to the exact finding behind it.
