@@ -1,0 +1,123 @@
+{
+ "assembleError": "tr: sections[2].paragraphs cambia de longitud (1 → 2)",
+ "assembled": null,
+ "input_tokens": 2309,
+ "linked": [
+  {
+   "href": "/tr/uyku-hikayeleri/imparatorun-yeni-giysileri/",
+   "index": 0,
+   "title": "İmparatorun Yeni Giysileri"
+  },
+  {
+   "href": "/tr/uyku-hikayeleri/mutlu-prens/",
+   "index": 2,
+   "title": "Mutlu Prens"
+  },
+  {
+   "href": "/tr/uyku-hikayeleri/cirkin-ordek-yavrusu/",
+   "index": 3,
+   "title": "Çirkin Ördek Yavrusu"
+  },
+  {
+   "href": "/tr/uyku-hikayeleri/iki-arkadas/",
+   "index": 4,
+   "title": "İki Arkadaş"
+  },
+  {
+   "href": "/tr/uyku-hikayeleri/uc-kucuk-domuz/",
+   "index": 5,
+   "title": "Üç Küçük Domuz"
+  }
+ ],
+ "output_tokens": 2092,
+ "raw": {
+  "actionLabel": "Bir değer hakkında hikaye oluştur",
+  "answer": "Değer öğreten kısa hikayeler, karakteri bir seçimin önüne koyar: paylaşmak ya da paylaşmamak, gerçeği söylemek ya da sessiz kalmak gibi. Devamında olanlar ise bunun neden önemli olduğunu gösterir. Bir fabl gibi, ders genellikle sonunda yazılı değildir: karakterlerin yaptıklarında görürsünüz. Altı klasik öykü örneği: İmparatorun Yeni Giysileri (dürüstlük), Bencil Dev ve Sihirli Arkadaşlık (paylaşmak), Mutlu Prens (nezaket), Çirkin Ördek Yavrusu (saygı), İki Arkadaş (arkadaşlık) ve Üç Küçük Domuz (çalışkanlık). Hikayeyi bir derse dönüştüren şey, sonrasında yapacağınız konuşmadır: bir ya da iki soru, dersi açıklamadan.",
+  "description": "Çocuklara yönelik değer öğreten kısa öyküler: dürüstlük, arkadaşlık, nezaket ve paylaşım hakkında altı klasik ve sonrası konuşma önerileri.",
+  "faq": [
+   {
+    "a": "Dürüstlük, paylaşmak veya saygı gibi bir değerin etrafında kurulan hikayelerdir. Çocuk bunu kimsenin açıklamasına gerek kalmadan karakterlere ne olduğu üzerinden anlar.",
+    "q": "Değer öğreten hikayeler nedir?"
+   },
+   {
+    "a": "Fabl çok kısadır ve genellikle hayvanlar içerir. Değer öğreten hikaye daha uzun olabilir ve insan karakterler barındırır, onları ne yaptıkları üzerinden konuşmaya daha uygundur.",
+    "q": "Bir değer öğreten hikaye ile bir fabl arasındaki fark nedir?"
+   },
+   {
+    "a": "Evet. Üç Küçük Domuz ve Çirkin Ördek Yavrusu kolay takip edilir ve tek net bir değer üzerine yoğunlaşır. Uzun ya da üzücü olanlar, Mutlu Prens veya Bencil Dev ve Sihirli Arkadaşlık gibi, çocukların karakterlerin neden böyle davrandığını konuşabilme aşamasına geçtiğinde daha iyi çalışır.",
+    "q": "Küçük çocuklar için değer öğreten kısa hikayeler var mı?"
+   },
+   {
+    "a": "Gerek yok. Genellikle çocuğunuzun anladığını sormak ve kendi kelimeleriyle ifade etmesine izin vermek daha iyi sonuç verir. Eğer mesajı kaçırmışlarsa, karakterin ne yaptığına dair bir soru daha sormak sağlanan doğru cevaptan daha etkili olacaktır.",
+    "q": "Hikaye bittiğinde dersi açıklamalı mıyız?"
+   }
+  ],
+  "heroAlt": "Bahçede beyaz çiçekler arasında dev, küçük bir çocuğu nazikçe tutuyor; etrafta çiçek açmış ağaçlar",
+  "lead": "Çocuğunuzun paylaşmasını, doğruyu söylemesini, farklı olana nazik davranmasını istiyorsunuz ama anlattıklarınız yeterli olmuyor. Bir öykü anlatın: Bu, değerleri hatırlatıcı bir şeyin içine yerleştirir. İşte size altı klasik, her birinin içerdiği değer ve sonrasında nasıl konuşabileceğiniz.",
+  "metaTitle": "Değer Öğreten Kısa Öyküler: 6 Klasik",
+  "sections": [
+   {
+    "heading": "Değer öğreten kısa hikayeler: kısa cevap",
+    "paragraphs": [
+     "Bu altı değer öğreten kısa hikaye, Hans Christian Andersen'den Oscar Wilde'a farklı yazarlar ve geleneklerden gelir ve her biri üzerinde açıklama yapmadan görebileceğiniz bir değer üzerine kuruludur. Bu nedenle kullanışlıdırlar: çocuk karakterlere ne olduğunu izleyerek fikri anlar.",
+     "Zorluktan basite doğru sıralanmıştır."
+    ],
+    "steps": [
+     "Üç Küçük Domuz (çalışkanlık). İki domuz hızlıca evlerini yapıp oynamaya gitmek isterken, üçüncü domuz günlerce bir tuğla ev üzerinde çalışır. Kurt geldiğinde sadece bu ev dayanır ve üçüncü domuz kardeşlerine kapıyı açar.",
+     "Çirkin Ördek Yavrusu (saygı). Büyük bir gri ördek, diğerlerinden farklı olduğu için çiftlikte alay edilir ve uzaklara gitmek zorunda kalır, bir kuğu olduğunu öğrenene kadar. Farklı olana nasıl davrandığımız hakkında konuşma başlatır.",
+     "İmparatorun Yeni Giysileri (dürüstlük). İki dolandırıcı, imparatora aptalların göremediği bir kumaş satar. Hiç kimse hiçbir şey göremediğini söyleyecek cesareti gösteremez, bir çocuk dışında.",
+     "İki Arkadaş (arkadaşlık). Bir adam kötü bir rüyadan uyanır ve gece arkadaşının evine koşar, arkadaşı da neye ihtiyacı varsa yardıma hazırdır. Kötü bir rüya olduğu ortaya çıkar ve sabaha kadar ateşin başında otururlar.",
+     "Bencil Dev ve Sihirli Arkadaşlık (paylaşmak). Dev, bahçesine çocukların girmesini engellemek için duvar örer ve kış bahçede kalır. Ancak çocuklar duvardaki bir delikten girdiğinde bahara kavuşur; dev hatasını görür, bir çocuğu ağaca kaldırır ve duvarı yıkar. Sonu da üzücüdür, bu yüzden önce kendiniz dinlemeye değer.",
+     "Mutlu Prens (nezaket). Bir prens heykeli, yüksekten şehrin yoksulluğunu görür ve bir kırlangıçtan mücevherlerini ve altınlarını ihtiyacı olanlara vermesini ister. Hafif büyük çocuklar için uygun, hüzünlü ve güzel bir hikayedir."
+    ]
+   },
+   {
+    "heading": "Arkadaşlık, dürüstlük, nezaket ve paylaşım hikayeleri",
+    "paragraphs": [
+     "Arkadaşlık hakkında hikayeler arıyorsanız, İki Arkadaş adeta bir tanımdır: bir arkadaş, ne olursa olsun, ihtiyaç duyduğunuz anda orada olandır. Bencil Dev ve Sihirli Arkadaşlık ise hata yaptıktan sonra arkadaş olmayı öğretir.",
+     "Dürüstlük hikayeleri arasında, İmparatorun Yeni Giysileri bir avantaja sahiptir: Gerçeği söyleyen bir çocuktur. Bu, herkesin başka bir şey gibi davrandığı bir anda gerçeği söylemenin cesaret istediği hakkında konuşmanızı sağlar.",
+     "Nezaket hikayeleri arasında, Mutlu Prens en fazla sohbete yol açar: Başkalarının yaşadıklarını fark eden ve elindekileri feda ederek bir şeyler yapmaya karar veren bir karakter.",
+     "Paylaşım hikayeleri arasında ise, Bencil Dev ve Sihirli Arkadaşlık dev çocukları bahçeye alınca neler değişti diye sormakla en iyi sonuç verir. Çirkin Ördek Yavrusu ise gri yavru bir ördekken ona nasıl davranıldığını okumaya değer, sadece kuğu olduğu zaman değil."
+    ],
+    "steps": []
+   },
+   {
+    "heading": "Değer öğreten hikayeler mi yoksa fabllar mı",
+    "paragraphs": [
+     "Değer öğreten hikayeler arasında en bilinenleri fabllardır ve sonunda hatırlanacak bir cümle bırakır; daha uzun bir hikaye ise üzerinde konuşulacak bir durum bırakır. İkisi de işe yarar: basit bir değer için kısa bir fabl, bir karakterin neden böyle davrandığını konuşmak için daha uzun bir hikaye.",
+     "steps"
+    ],
+    "steps": []
+   },
+   {
+    "heading": "Hikaye sonrası değeri nasıl ders vermeden konuşabilirsiniz",
+    "paragraphs": [
+     "Hikayeyi baştan sona duraksamadan okuyun veya dinleyin. Dersi önceden vermek çocuğun hikayeyi takip etmekten vazgeçip dersi beklemesine neden olur.",
+     "Bittiğinde, tek bir açık uçlu soru sorun: Üçüncü domuzun kardeşler oynarken çalışmaya devam etmesini neden düşünüyorsun? İmparatorun geçit töreninde olsaydın ne yapardın? Çocuğunuzun kendi kelimeleriyle ne dediği sizin hazır cevabınızdan daha değerlidir.",
+     "Ardından değeri günlük yaşantılarına taşıyın. Paylaşmak, devin duvarı ve ertesi günkü oyun saati hakkında konuşurken soyut değildir. Her hikaye dersi gerektirmez: birlikte dinlenmiş olması yeterlidir ve zamanı geldiğinde yeniden gündeme gelebilir.",
+     "steps"
+    ],
+    "steps": []
+   }
+  ],
+  "slug": "deger-ogreten-kisa-oykuler-alti-klasik",
+  "sourceLabels": [
+   "Moral (Vikipedi)",
+   "İmparatorun Yeni Giysileri (Vikipedi)",
+   "Bencil Dev (Vikipedi)"
+  ],
+  "storyLabels": [
+   "gördüğünü söylemek",
+   "başkalarının yaşadıklarını fark etmek",
+   "farklı olana saygı göstermek",
+   "gerçekten önemli anlarda yanında olmak",
+   "dayanan sıkı çalışma"
+  ],
+  "title": "Değer Öğreten Kısa Öyküler: Altı Klasik",
+  "verdict": {
+   "body": "Aşağıda bağlantılı olarak verilen hikayeler, AudioRel'de resimlendirilmiş ve doğal seslerle anlatılmıştır, böylece evde ya da sınıfta konuşma öncesinde dinleyebilirsiniz. Çocuğunuzla bir değeri çalışmak istiyorsanız, kendi oluşturacağınız ve çocuğunuzun kahraman olduğu bir hikaye yaratabilir, onlara atıştırmalığını paylaşmayı, gerçeği söylemeyi ya da bir arkadaşa yardım etmeyi seçtirebilirsiniz.",
+   "heading": "AudioRel'de dinleyebileceğiniz değer öğreten hikayeler"
+  }
+ },
+ "seconds": 17.9
+}

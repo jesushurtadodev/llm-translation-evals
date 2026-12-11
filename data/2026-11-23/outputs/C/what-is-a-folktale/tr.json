@@ -1,0 +1,232 @@
+{
+ "assembleError": null,
+ "assembled": {
+  "answer": "Masal, geleneksel, anonim bir hikayedir ve nesiller boyunca kulaktan kulağa aktarıldıktan sonra yazıya geçirilmiştir. Her anlatıcı ona kendi yorumunu kattığı için birçok versiyonu vardır, aynı masal farklı ülkelerde aynı şekilde ortaya çıkar. Karakterler basittir, yer ve zaman belirsizdir («bir zamanlar», «uzak bir krallıkta») ve hatırlaması kolay olsun diye üçlü tekrarları kullanır. Masalları yayımlayanlar onları icat etmedi: Grimm Kardeşler hikayeleri genellikle anlatıcılardan derlediler, Italo Calvino ise daha önceki folkloristlerin topladığı masalları seçti ve yeniden anlattı.",
+  "description": "Masal nedir: Masal tanımı, masalların özellikleri ve türleri, masal örnekleri ve masal ile peri masalı farkları açıklandı.",
+  "faq": [
+   {
+    "a": "Kimse özellikle. Onlar uydurulmuş ve anlatılarak aktarılmışlardır, çok sonra birisi onları yazıya geçirmiştir: Almanya'da Grimm Kardeşler, anlatıcılardan ve diğer kaynaklardan derleyen kişilerdi; İtalya'da, Italo Calvino, 19. yüzyılda folklorcuların topladıklarını seçip yeniden anlattı. Onlar koleksiyonculardı, yazar değil.",
+    "q": "Masalları kim yazdı?"
+   },
+   {
+    "a": "Tam olarak değil. Birçok peri masalı, büyülü masal türü masallardan olsa da, hayvan hikayeleri veya mizahi hikayeler gibi sihirsiz masallar ve Andersen'in yazdığı gibi bir yazarı olan peri masalları bulunmaktadır.",
+    "q": "Masal ile peri masalı aynı mı?"
+   },
+   {
+    "a": "Tekrarlı masallar ve hayvan masalları: Zencefilli Kurabiye Adam veya Bremen Mızıkacıları, yaklaşık üç-dört yaşlarından itibaren kolayca takip edilebilir çünkü olanlar tekrar eder ve tahmin edilebilir.",
+    "q": "Küçük çocuklar için iyi kısa masallar hangileridir?"
+   },
+   {
+    "a": "Hikayeler, şarkılar, deyimler ve bilgiler yazıya dökülmeden, sözlü olarak bir nesilden diğerine aktarıldığı yoldur. Masallar, ninniler ve efsaneler bize bu sayede erişmiştir.",
+    "q": "Sözlü gelenek nedir?"
+   }
+  ],
+  "heroAlt": "Tahtında oturan gökyüzü kralı önünde bir yaprak üzerinde örümcek, savanada bir piton, leopar ve yaban arılarının olduğu bir manzara",
+  "lead": "Hiç okumadan bildiğiniz bir hikaye: size birinin anlattığı, sizin de çocuklarınıza kendi sözlerinizle anlattığınız bir hikaye. Kitapsız anlatmak, bir hikayeyi masal yapan şeydir.",
+  "metaTitle": "Masal Nedir? Tanım ve Masal Örnekleri",
+  "sections": [
+   {
+    "heading": "Masal Nedir: Kısa Cevap",
+    "paragraphs": [
+     "Masal, onu anlatan herkese ait olan bir hikayedir. Bilinen bir yazarı yoktur, yüksek sesle söylenmesi için oluşturulmuştur ve bize ulaşması, insanların onu ateş başında, tarlalarda ya da yatak zamanında anlatamaya devam etmesi sayesinde olmuştur. Masalın tanımı bu kadar basittir: halkın hikayesi, sözlü gelenekle canlı kalmış bir hikaye.",
+     "Masalın özellikleri beş soru ile kontrol edilebilir:"
+    ],
+    "steps": [
+     "Onu kimin uydurduğunu biliyor muyuz? Bilmiyorsak ve sadece kimin derlediğini biliyorsak, anonimdir.",
+     "Birçok versiyonu var mı? Masalda isimler, detaylar ve bazen sonlar farklı ülkelerde veya ailelerde değişiklik gösterir.",
+     "Nerede ve ne zaman geçiyor? Belirli bir yerde değil: orman, kale, köy, uzun zaman önce.",
+     "Karakterler nasıldır? Basit ve belirgindir: en küçük kardeş, cesur olan, zeki olan, kurnaz hayvan. Onların ne düşündüğü hakkında pek bir şey öğrenmeyiz.",
+     "Bir şeyler tekrar ediyor mu? Üçlü görevler, tekrar eden bir cümle ve kapanış bir son, dinleyicilerin kağıt olmadan hatırlamasına yardımcı olur."
+    ]
+   },
+   {
+    "heading": "Masal Türleri ve Masal Örnekleri",
+    "paragraphs": [
+     "Folklor uzmanları, masalları içerdikleri olaylara göre sınıflandırır ve uluslararası dizin, dünya çapındaki versiyonları aynı masal türü altında gruplandırır. Evde veya sınıfta dört grup yeterlidir. Bu, bir masalda tekrar tekrar duyacağınız unsurlardır.",
+     "Hayvan hikayeleri, konuşan ve düşünen hayvanları konu alır. Bremen Mızıkacıları'nda yaşlı bir eşek, köpek, kedi ve horoz birlikte kaçar. Batı Afrika'nın Asante halkının örümceği Anansi, bu masalların çoğunda kahramandır ve Anansi ve Gökyüzü Tanrısının Hikayeleri'nde, gökyüzü tanrısının kendisine sakladığı hikayeleri kazanmak için zekasını kullanır.",
+     "Macera masalları büyü, sınavlar ve fantastik varlıklar getirir: büyülü şatolar, sihirli nesneler, dönüşümler. Japon folklorundan Yuvarlanan Pirinç Topu'nda, nazik yaşlı bir adam farelerin salonuna düşer ve eve bir hazineyle döner; açgözlü komşusu aynı şeyi dener ve eli boş döner. Peri masalları bu gruba aittir, ancak her peri masalı bir masal değildir.",
+     "Yığılı ya da formül masalları, büyüyen bir tekrar üzerine kuruludur: Zencefilli Kurabiye Adam'da her yeni takipçi aynı kafiyeyi duyar. Bunlar, ilk iki seferden sonra en küçük dinleyicilerin katılımıyla en iyi çalışan kısa hikayelerdir. Ve günlük yaşam ve mizah masalları, aptallıklarla, zeki kişiler ve hilebazlarla alay eder, hiç sihir olmadan. Dünyanın dört bir yanındaki masallar bu dört gruba da uyar."
+    ]
+   },
+   {
+    "heading": "Masal ve Peri Masalı Arasındaki Fark",
+    "paragraphs": [
+     "Masal ile peri masalı arasındaki en sık sorulan sorudur ve cevap hikayenin nereden geldiğiyle ilgilidir. Bir edebi masal, bir yazarı olan ve her seferinde aynı şekilde okunan bir hikayedir: Çirkin Ördek Yavrusu Andersen'e aittir ve bir peri masalıdır. Masalların sahibi yoktur: Almanya'da Grimm Kardeşler ve İtalya'da Italo Calvino, onları yazıya geçiren derleyicilerdi.",
+     "Bu yüzden aynı masal farklı yerlere yayılır. Grimm koleksiyonundan Korkusuz Can'da korkunun ne olduğunu bilmeyen bir çocuk, korkmayı öğrenmek için evden ayrılır ve büyülü bir kalede üç gece geçirir, her gece farklı bir sınavla: üçlü masal kuralı. Calvino'nun İtalyan masallarından aldığımız Korkusuz Giovanni'de, cesur bir başka çocuk aynı yolculuğu yapar ve hayaletlere güler. İki ülkede anlatılan aynı hikaye.",
+     "Bir masal bir efsane de değildir, ki bu, gerçek bir yerde olan bir şey gibi sunulur; ya da dünya düzenini tanrılar aracılığıyla açıklayan bir mit de değildir; ya da bir ahlak öğretmeyi amaçlayan bir fabl de değildir. Her halkın geleneksel hikayeleri genellikle bunların bir karışımını içerir."
+    ]
+   },
+   {
+    "heading": "Masallar Nasıl Anlatılır: Evde ve Sınıfta Sözlü Gelenek",
+    "paragraphs": [
+     "Sözlü gelenek yaparak öğrenilen bir şeydir: biri anlattıkça bir masal canlı kalır. Bir çocuk \"masal nedir\" diye sorduğunda da en iyi cevap bu gelenekten bir masal anlatmaktır. Bu etkinlikler bir çocukla da bir sınıfla da aynı şekilde işlemektedir:"
+    ],
+    "steps": [
+     "Bir masal dinleyin ve ertesi gün çocuktan hiçbir şeye bakmadan anlatmasını isteyin. Ne değiştiyse hata değildir: bu onların versiyonudur.",
+     "Aynı masalın iki versiyonunu karşılaştırın, örneğin Korkusuz Can ve Korkusuz Giovanni gibi: hangi unsurlar kalmış, hangileri değişmiş.",
+     "Tekrarları arayın: aynı satırın veya aynı sınavın ne kadar sık geldiğini ve bunun hafızanızı nasıl güçlendirdiğini keşfedin.",
+     "Evde büyüklerin anlattığı hikayeleri sorun. Birçok masal sadece bu şekilde korunur.",
+     "Son olarak, bir detayı (yer, hayvan, son) değiştirin ve yeniden anlatın. Her versiyon böyle ortaya çıkmıştır."
+    ]
+   }
+  ],
+  "slug": "masal-nedir-tanim-ozellikler-turler-ve-masal-ornekleri",
+  "sources": [
+   {
+    "label": "Sözlü gelenek (Vikipedi)",
+    "url": "https://tr.wikipedia.org/wiki/S%C3%B6zl%C3%BC_gelenek"
+   },
+   {
+    "label": "Aarne–Thompson–Uther Index (Vikipedi)",
+    "url": "https://en.wikipedia.org/wiki/Aarne%E2%80%93Thompson%E2%80%93Uther_Index"
+   },
+   {
+    "label": "Anansi (Vikipedi)",
+    "url": "https://en.wikipedia.org/wiki/Anansi"
+   }
+  ],
+  "stories": [
+   {
+    "href": "/tr/uyku-hikayeleri/anansi-ve-gokyuzu-tanrisinin-hikayeleri/",
+    "label": "Anansi ve Gökyüzü Tanrısının Hikayeleri: hikayeleri getiren örümcek"
+   },
+   {
+    "href": "/tr/uyku-hikayeleri/korkusuz-can/",
+    "label": "Korkusuz Can: Grimm Kardeşler versiyonu"
+   },
+   {
+    "href": "/tr/uyku-hikayeleri/korkusuz-giovanni/",
+    "label": "Korkusuz Giovanni: aynı masal, İtalyada"
+   },
+   {
+    "href": "/tr/uyku-hikayeleri/zencefilli-kurabiye-adam/",
+    "label": "Zencefilli Kurabiye Adam: tekrar masalı"
+   }
+  ],
+  "title": "Masal Nedir? Tanım, Özellikler, Türler ve Masal Örnekleri",
+  "verdict": {
+   "action": {
+    "href": "/tr/koleksiyon/italyan-halk-masallari/",
+    "label": "İtalyan masallarını dinle"
+   },
+   "body": "AudioRel'de birçok gelenekten masallar bulabilirsiniz: Grimm Kardeşler'in topladığı masallar, Calvino'nun seçip yeniden anlattığı İtalyan masalları, Japon halk masalları, Amerikan halk hikayeleri ve Batı Afrika'dan Anansi gibi karakterlerin yer aldığı hikayeler. Bu masallar doğal seslerle resmedilip anlatılır ki bu, onların her zaman anlatıldığı şekle en yakın olanıdır: yüksek sesle. Başlamak için, Calvino'nun kitabından alınan İtalyan masalları koleksiyonunu deneyin.",
+   "heading": "AudioRel'de Dinleyebileceğiniz Masallar"
+  }
+ },
+ "input_tokens": 2573,
+ "linked": [
+  {
+   "href": "/tr/uyku-hikayeleri/anansi-ve-gokyuzu-tanrisinin-hikayeleri/",
+   "index": 0,
+   "title": "Anansi ve Gökyüzü Tanrısının Hikayeleri"
+  },
+  {
+   "href": "/tr/uyku-hikayeleri/korkusuz-can/",
+   "index": 1,
+   "title": "Korkusuz Can"
+  },
+  {
+   "href": "/tr/uyku-hikayeleri/korkusuz-giovanni/",
+   "index": 2,
+   "title": "Korkusuz Giovanni"
+  },
+  {
+   "href": "/tr/uyku-hikayeleri/zencefilli-kurabiye-adam/",
+   "index": 3,
+   "title": "Zencefilli Kurabiye Adam"
+  }
+ ],
+ "output_tokens": 2257,
+ "raw": {
+  "actionLabel": "İtalyan masallarını dinle",
+  "answer": "Masal, geleneksel, anonim bir hikayedir ve nesiller boyunca kulaktan kulağa aktarıldıktan sonra yazıya geçirilmiştir. Her anlatıcı ona kendi yorumunu kattığı için birçok versiyonu vardır, aynı masal farklı ülkelerde aynı şekilde ortaya çıkar. Karakterler basittir, yer ve zaman belirsizdir («bir zamanlar», «uzak bir krallıkta») ve hatırlaması kolay olsun diye üçlü tekrarları kullanır. Masalları yayımlayanlar onları icat etmedi: Grimm Kardeşler hikayeleri genellikle anlatıcılardan derlediler, Italo Calvino ise daha önceki folkloristlerin topladığı masalları seçti ve yeniden anlattı.",
+  "description": "Masal nedir: Masal tanımı, masalların özellikleri ve türleri, masal örnekleri ve masal ile peri masalı farkları açıklandı.",
+  "faq": [
+   {
+    "a": "Kimse özellikle. Onlar uydurulmuş ve anlatılarak aktarılmışlardır, çok sonra birisi onları yazıya geçirmiştir: Almanya'da Grimm Kardeşler, anlatıcılardan ve diğer kaynaklardan derleyen kişilerdi; İtalya'da, Italo Calvino, 19. yüzyılda folklorcuların topladıklarını seçip yeniden anlattı. Onlar koleksiyonculardı, yazar değil.",
+    "q": "Masalları kim yazdı?"
+   },
+   {
+    "a": "Tam olarak değil. Birçok peri masalı, büyülü masal türü masallardan olsa da, hayvan hikayeleri veya mizahi hikayeler gibi sihirsiz masallar ve Andersen'in yazdığı gibi bir yazarı olan peri masalları bulunmaktadır.",
+    "q": "Masal ile peri masalı aynı mı?"
+   },
+   {
+    "a": "Tekrarlı masallar ve hayvan masalları: Zencefilli Kurabiye Adam veya Bremen Mızıkacıları, yaklaşık üç-dört yaşlarından itibaren kolayca takip edilebilir çünkü olanlar tekrar eder ve tahmin edilebilir.",
+    "q": "Küçük çocuklar için iyi kısa masallar hangileridir?"
+   },
+   {
+    "a": "Hikayeler, şarkılar, deyimler ve bilgiler yazıya dökülmeden, sözlü olarak bir nesilden diğerine aktarıldığı yoldur. Masallar, ninniler ve efsaneler bize bu sayede erişmiştir.",
+    "q": "Sözlü gelenek nedir?"
+   }
+  ],
+  "heroAlt": "Tahtında oturan gökyüzü kralı önünde bir yaprak üzerinde örümcek, savanada bir piton, leopar ve yaban arılarının olduğu bir manzara",
+  "lead": "Hiç okumadan bildiğiniz bir hikaye: size birinin anlattığı, sizin de çocuklarınıza kendi sözlerinizle anlattığınız bir hikaye. Kitapsız anlatmak, bir hikayeyi masal yapan şeydir.",
+  "metaTitle": "Masal Nedir? Tanım ve Masal Örnekleri",
+  "sections": [
+   {
+    "heading": "Masal Nedir: Kısa Cevap",
+    "paragraphs": [
+     "Masal, onu anlatan herkese ait olan bir hikayedir. Bilinen bir yazarı yoktur, yüksek sesle söylenmesi için oluşturulmuştur ve bize ulaşması, insanların onu ateş başında, tarlalarda ya da yatak zamanında anlatamaya devam etmesi sayesinde olmuştur. Masalın tanımı bu kadar basittir: halkın hikayesi, sözlü gelenekle canlı kalmış bir hikaye.",
+     "Masalın özellikleri beş soru ile kontrol edilebilir:"
+    ],
+    "steps": [
+     "Onu kimin uydurduğunu biliyor muyuz? Bilmiyorsak ve sadece kimin derlediğini biliyorsak, anonimdir.",
+     "Birçok versiyonu var mı? Masalda isimler, detaylar ve bazen sonlar farklı ülkelerde veya ailelerde değişiklik gösterir.",
+     "Nerede ve ne zaman geçiyor? Belirli bir yerde değil: orman, kale, köy, uzun zaman önce.",
+     "Karakterler nasıldır? Basit ve belirgindir: en küçük kardeş, cesur olan, zeki olan, kurnaz hayvan. Onların ne düşündüğü hakkında pek bir şey öğrenmeyiz.",
+     "Bir şeyler tekrar ediyor mu? Üçlü görevler, tekrar eden bir cümle ve kapanış bir son, dinleyicilerin kağıt olmadan hatırlamasına yardımcı olur."
+    ]
+   },
+   {
+    "heading": "Masal Türleri ve Masal Örnekleri",
+    "paragraphs": [
+     "Folklor uzmanları, masalları içerdikleri olaylara göre sınıflandırır ve uluslararası dizin, dünya çapındaki versiyonları aynı masal türü altında gruplandırır. Evde veya sınıfta dört grup yeterlidir. Bu, bir masalda tekrar tekrar duyacağınız unsurlardır.",
+     "Hayvan hikayeleri, konuşan ve düşünen hayvanları konu alır. Bremen Mızıkacıları'nda yaşlı bir eşek, köpek, kedi ve horoz birlikte kaçar. Batı Afrika'nın Asante halkının örümceği Anansi, bu masalların çoğunda kahramandır ve Anansi ve Gökyüzü Tanrısının Hikayeleri'nde, gökyüzü tanrısının kendisine sakladığı hikayeleri kazanmak için zekasını kullanır.",
+     "Macera masalları büyü, sınavlar ve fantastik varlıklar getirir: büyülü şatolar, sihirli nesneler, dönüşümler. Japon folklorundan Yuvarlanan Pirinç Topu'nda, nazik yaşlı bir adam farelerin salonuna düşer ve eve bir hazineyle döner; açgözlü komşusu aynı şeyi dener ve eli boş döner. Peri masalları bu gruba aittir, ancak her peri masalı bir masal değildir.",
+     "Yığılı ya da formül masalları, büyüyen bir tekrar üzerine kuruludur: Zencefilli Kurabiye Adam'da her yeni takipçi aynı kafiyeyi duyar. Bunlar, ilk iki seferden sonra en küçük dinleyicilerin katılımıyla en iyi çalışan kısa hikayelerdir. Ve günlük yaşam ve mizah masalları, aptallıklarla, zeki kişiler ve hilebazlarla alay eder, hiç sihir olmadan. Dünyanın dört bir yanındaki masallar bu dört gruba da uyar."
+    ],
+    "steps": []
+   },
+   {
+    "heading": "Masal ve Peri Masalı Arasındaki Fark",
+    "paragraphs": [
+     "Masal ile peri masalı arasındaki en sık sorulan sorudur ve cevap hikayenin nereden geldiğiyle ilgilidir. Bir edebi masal, bir yazarı olan ve her seferinde aynı şekilde okunan bir hikayedir: Çirkin Ördek Yavrusu Andersen'e aittir ve bir peri masalıdır. Masalların sahibi yoktur: Almanya'da Grimm Kardeşler ve İtalya'da Italo Calvino, onları yazıya geçiren derleyicilerdi.",
+     "Bu yüzden aynı masal farklı yerlere yayılır. Grimm koleksiyonundan Korkusuz Can'da korkunun ne olduğunu bilmeyen bir çocuk, korkmayı öğrenmek için evden ayrılır ve büyülü bir kalede üç gece geçirir, her gece farklı bir sınavla: üçlü masal kuralı. Calvino'nun İtalyan masallarından aldığımız Korkusuz Giovanni'de, cesur bir başka çocuk aynı yolculuğu yapar ve hayaletlere güler. İki ülkede anlatılan aynı hikaye.",
+     "Bir masal bir efsane de değildir, ki bu, gerçek bir yerde olan bir şey gibi sunulur; ya da dünya düzenini tanrılar aracılığıyla açıklayan bir mit de değildir; ya da bir ahlak öğretmeyi amaçlayan bir fabl de değildir. Her halkın geleneksel hikayeleri genellikle bunların bir karışımını içerir."
+    ],
+    "steps": []
+   },
+   {
+    "heading": "Masallar Nasıl Anlatılır: Evde ve Sınıfta Sözlü Gelenek",
+    "paragraphs": [
+     "Sözlü gelenek yaparak öğrenilen bir şeydir: biri anlattıkça bir masal canlı kalır. Bir çocuk \"masal nedir\" diye sorduğunda da en iyi cevap bu gelenekten bir masal anlatmaktır. Bu etkinlikler bir çocukla da bir sınıfla da aynı şekilde işlemektedir:"
+    ],
+    "steps": [
+     "Bir masal dinleyin ve ertesi gün çocuktan hiçbir şeye bakmadan anlatmasını isteyin. Ne değiştiyse hata değildir: bu onların versiyonudur.",
+     "Aynı masalın iki versiyonunu karşılaştırın, örneğin Korkusuz Can ve Korkusuz Giovanni gibi: hangi unsurlar kalmış, hangileri değişmiş.",
+     "Tekrarları arayın: aynı satırın veya aynı sınavın ne kadar sık geldiğini ve bunun hafızanızı nasıl güçlendirdiğini keşfedin.",
+     "Evde büyüklerin anlattığı hikayeleri sorun. Birçok masal sadece bu şekilde korunur.",
+     "Son olarak, bir detayı (yer, hayvan, son) değiştirin ve yeniden anlatın. Her versiyon böyle ortaya çıkmıştır."
+    ]
+   }
+  ],
+  "slug": "masal-nedir-tanim-ozellikler-turler-ve-masal-ornekleri",
+  "sourceLabels": [
+   "Sözlü gelenek (Vikipedi)",
+   "Aarne–Thompson–Uther Dizini (Vikipedi)",
+   "Anansi (Vikipedi)"
+  ],
+  "storyLabels": [
+   "hikayeleri getiren örümcek",
+   "Grimm Kardeşler versiyonu",
+   "aynı masal, İtalyada",
+   "tekrar masalı"
+  ],
+  "title": "Masal Nedir? Tanım, Özellikler, Türler ve Masal Örnekleri",
+  "verdict": {
+   "body": "AudioRel'de birçok gelenekten masallar bulabilirsiniz: Grimm Kardeşler'in topladığı masallar, Calvino'nun seçip yeniden anlattığı İtalyan masalları, Japon halk masalları, Amerikan halk hikayeleri ve Batı Afrika'dan Anansi gibi karakterlerin yer aldığı hikayeler. Bu masallar doğal seslerle resmedilip anlatılır ki bu, onların her zaman anlatıldığı şekle en yakın olanıdır: yüksek sesle. Başlamak için, Calvino'nun kitabından alınan İtalyan masalları koleksiyonunu deneyin.",
+   "heading": "AudioRel'de Dinleyebileceğiniz Masallar"
+  }
+ },
+ "seconds": 18.9
+}

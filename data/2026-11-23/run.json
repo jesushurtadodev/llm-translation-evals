@@ -1,0 +1,38 @@
+{
+ "arms": {
+  "A": "claude-opus-5-5 + current prompt",
+  "B": "gpt-4o + previous prompt",
+  "C": "gpt-4o + current prompt"
+ },
+ "date": "2026-11-23",
+ "guides": [
+  "iliad-summary",
+  "fable-examples-with-morals",
+  "stories-with-values",
+  "what-is-a-folktale"
+ ],
+ "langs": [
+  "fr",
+  "de",
+  "ja",
+  "ar",
+  "tr",
+  "hi"
+ ],
+ "masters_commit": "1706f8e2",
+ "outputs": 72,
+ "prices_usd_per_mtok": {
+  "A": [
+   4,
+   20
+  ],
+  "B": [
+   2.5,
+   10
+  ],
+  "C": [
+   2.5,
+   10
+  ]
+ }
+}

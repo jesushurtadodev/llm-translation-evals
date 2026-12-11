@@ -1,0 +1,231 @@
+{
+ "assembleError": null,
+ "assembled": {
+  "answer": "Ders veren kısa hikayeler, bir karakteri paylaşmak ya da paylaşmamak, doğruyu söylemek ya da susmak gibi bir seçimle karşı karşıya bırakır; sonrasında olanlar da bunun neden önemli olduğunu gösterir. Fablın aksine, ders genellikle sonunda açıkça yazılmaz: onu karakterlerin yaptıklarında görürsünüz. İyi işleyen altı klasik şunlardır: İmparatorun Yeni Giysileri (dürüstlük), Bencil Dev ve Büyülü Dostluk (paylaşma), Mutlu Prens (iyilik), Çirkin Ördek Yavrusu (saygı), İki Arkadaş (dostluk) ve Üç Küçük Domuz (çalışkanlık). Bir hikayeyi derse dönüştüren şey, ardından yapılan sohbettir: ahlaki dersi açıklamadan, bir iki soru sormak.",
+  "description": "Çocuklar için ders veren kısa hikayeler: dürüstlük, dostluk, iyilik ve paylaşma üzerine altı klasik ve sonrasında değer hakkında nasıl konuşulur.",
+  "faq": [
+   {
+    "a": "Dürüstlük, paylaşma ya da saygı gibi bir değer etrafında kurulan hikayelerdir. Çocuk bu değeri biri ona açıkladığı için değil, karakterlerin başına gelenlerden anlar.",
+    "q": "Ders veren hikayeler nedir?"
+   },
+   {
+    "a": "Fabl çok kısadır ve genellikle hayvanlar içerir. Ders veren bir hikaye daha uzun olabilir, insan karakterleri olabilir ve karakterlerin yaptıkları üzerine konuşmaya daha uygundur.",
+    "q": "Ders veren bir hikaye ile fabl arasındaki fark nedir?"
+   },
+   {
+    "a": "Evet. Üç Küçük Domuz ve Çirkin Ördek Yavrusu kolay takip edilir ve tek, net bir değeri işler. Mutlu Prens ya da Bencil Dev ve Büyülü Dostluk gibi daha uzun ya da daha hüzünlü olanlar, çocuk karakterlerin neden öyle davrandığını konuşabildiğinde daha iyi işler.",
+    "q": "Küçük çocuklar için ders veren kısa hikayeler var mı?"
+   },
+   {
+    "a": "Gerek yok. Genellikle çocuğunuza ne anladığını sormak ve bunu kendi sözleriyle söylemesine izin vermek daha iyi sonuç verir. Asıl noktayı kaçırırsa, karakterin ne yaptığına dair bir soru daha doğru cevaptan daha çok işe yarar.",
+    "q": "Hikaye bitince ahlaki dersi açıklamak gerekir mi?"
+   }
+  ],
+  "heroAlt": "Çiçek açmış ağaçlarla dolu bir bahçede, beyaz çiçeklerin arasında küçük bir çocuğu şefkatle tutan bir dev",
+  "lead": "Çocuğunuzun paylaşmasını, doğruyu söylemesini, kendinden farklı birine iyi davranmasını istiyorsunuz ve nasihatin işe yaramayacağını biliyorsunuz. Hikaye ise işe yarar: değeri, çocuğun hatırladığı bir şeyin içine yerleştirir. İşte altı klasik, her birinin taşıdığı değer ve sonrasında bu konuda nasıl konuşabileceğiniz.",
+  "metaTitle": "Ders Veren Kısa Hikayeler: Değerleri Öğreten 6 Klasik",
+  "sections": [
+   {
+    "heading": "Ders veren kısa hikayeler: kısa cevap",
+    "paragraphs": [
+     "Ders veren bu altı kısa hikaye, Hans Christian Andersen'den Oscar Wilde'a kadar farklı yazarlardan ve geleneklerden geliyor ve her biri, açıklanmasına gerek kalmadan görülebilen bir değer etrafında dönüyor. Onları faydalı kılan da bu: çocuk fikri anlıyor, çünkü karakterlerin başına gelenleri izlemiş oluyor.",
+     "En basitinden daha fazla konuşma gerektirenlere doğru sıralandılar."
+    ],
+    "steps": [
+     "Üç Küçük Domuz (çalışkanlık). İki domuz gidip oynayabilmek için evlerini aceleyle yapar; üçüncüsü ise günlerce tuğladan bir ev üzerinde çalışır. Kurt geldiğinde yalnızca o ev dayanır ve üçüncü domuz kapısını kardeşlerine açar.",
+     "Çirkin Ördek Yavrusu (saygı). İri, gri bir ördek yavrusu diğerlerine benzemediği için kümeste alay konusu olur ve bir kuğu olduğunu öğrenmeden önce çok uzaklara gitmek zorunda kalır. Farklı olan birine nasıl davrandığımız üzerine bir sohbet başlatır.",
+     "İmparatorun Yeni Giysileri (dürüstlük). İki dolandırıcı imparatora, dediklerine göre aptalların göremediği bir kumaş satar. Bir çocuk herkesin gördüğünü yüksek sesle söyleyene kadar kimse hiçbir şey görmediğini söylemeye cesaret edemez.",
+     "İki Arkadaş (dostluk). Bir adam bir kâbustan uyanır ve gecenin içinde koşarak arkadaşının evine gider; arkadaşı da neye ihtiyacı varsa yardım etmeye hazır bir şekilde kapıyı açar. Bu sadece kötü bir rüyadır ve sabaha kadar ateşin başında birlikte otururlar.",
+     "Bencil Dev ve Büyülü Dostluk (paylaşma). Bir dev, çocukları bahçesinden uzak tutmak için bir duvar örer ve bahçede kış hiç bitmez. Bahar ancak çocuklar duvardaki bir delikten gizlice içeri girince geri gelir; o zaman dev hatasını anlar, küçük bir çocuğu bir ağaca çıkarır ve duvarı yıkar. Sonu da hüzünlüdür, bu yüzden önce sizin dinlemeniz iyi olur.",
+     "Mutlu Prens (iyilik). Bir prensin heykeli, şehrindeki yoksulluğu yukarıdan görür ve bir kırlangıçtan mücevherlerini ve altınlarını ihtiyacı olanlara dağıtmasını ister. Hüzünlü ve güzel bir hikayedir, biraz daha büyük çocuklar için daha uygundur."
+    ]
+   },
+   {
+    "heading": "Dostluk, dürüstlük, iyilik ve paylaşma üzerine hikayeler",
+    "paragraphs": [
+     "Dostluk üzerine hikayeler arıyorsanız, İki Arkadaş neredeyse bir tanım gibidir: arkadaş, gecenin ortasında bile olsa ihtiyacınız olduğu anda yanınızda olan, ne gerekiyorsa yardım etmeye hazır olandır. Bencil Dev ve Büyülü Dostluk ise başka bir yön ekler: hata yaptıktan sonra arkadaş olmayı öğrenmek.",
+     "Dürüstlük üzerine hikayeler arasında İmparatorun Yeni Giysileri'nin bir avantajı var: doğruyu söyleyen bir çocuktur. Bu da zor bir konuyu konuşmanızı sağlar: herkes başka türlü davranırken gördüğünü söylemek de cesaret ister.",
+     "İyilik üzerine hikayeler arasında en çok sohbet başlatan Mutlu Prens'tir: başkalarının yaşadıklarını fark eden ve elindekilere mal olsa bile bir şey yapmaya karar veren bir karakter.",
+     "Paylaşma üzerine hikayeler içinse Bencil Dev ve Büyülü Dostluk, dev çocukları içeri aldığında bahçede neyin değiştiğini sorarsanız en iyi sonucu verir. Çirkin Ördek Yavrusu ise yalnızca sondaki kuğu için değil, o daha gri bir ördek yavrusuyken diğerlerinin ona nasıl davrandığı için de okunmaya değer."
+    ]
+   },
+   {
+    "heading": "Ders veren hikayeler mi, fabllar mı?",
+    "paragraphs": [
+     "Ders veren hikayelerin en bilineni olan fabllar size akılda kalacak bir cümle bırakır; daha uzun bir hikaye ise üzerine konuşulacak bir durum bırakır. İkisi de işe yarar: basit bir değer için kısa bir fabl, çocuğunuz bir karakterin yaptığını neden yaptığını konuşabildiğinde ise daha uzun bir hikaye."
+    ]
+   },
+   {
+    "heading": "Hikayeden sonra nasihat etmeden değer hakkında nasıl konuşulur",
+    "paragraphs": [
+     "Hikayenin tamamını açıklama yapmak için durmadan dinleyin ya da okuyun. Dersi erkenden söylerseniz, çocuk hikayeyi takip etmeyi bırakır ve nasihati beklemeye başlar.",
+     "Hikaye bitince tek bir açık uçlu soru sorun: Sence kardeşleri oynarken üçüncü domuz neden çalışmaya devam etti? İmparatorun geçit töreninde sen ne yapardın? Çocuğunuzun kendi sözleriyle söyledikleri, sizin hazırladığınız cümleden daha değerlidir.",
+     "Sonra değeri onun gününe taşıyın. Devin duvarından ve yarınki teneffüsten bahsettiğinizde paylaşmak soyut bir kavram olmaktan çıkar. Ve her hikayeden bir ders çıkarmak gerekmez: bazen birlikte dinlemiş olmak ve zamanı geldiğinde ona geri dönmek yeterlidir."
+    ]
+   }
+  ],
+  "slug": "ders-veren-kisa-hikayeler-6-klasik",
+  "sources": [
+   {
+    "label": "Moral (Vikipedi)",
+    "url": "https://en.wikipedia.org/wiki/Moral"
+   },
+   {
+    "label": "İmparatorun Yeni Giysileri (Vikipedi)",
+    "url": "https://tr.wikipedia.org/wiki/%C4%B0mparatorun_Yeni_Giysileri"
+   },
+   {
+    "label": "The Selfish Giant (Vikipedi)",
+    "url": "https://en.wikipedia.org/wiki/The_Selfish_Giant"
+   }
+  ],
+  "stories": [
+   {
+    "href": "/tr/uyku-hikayeleri/imparatorun-yeni-giysileri/",
+    "label": "İmparatorun Yeni Giysileri: gördüğünü söylemek"
+   },
+   {
+    "href": "/tr/uyku-hikayeleri/mutlu-prens/",
+    "label": "Mutlu Prens: başkalarının yaşadıklarını fark etmek"
+   },
+   {
+    "href": "/tr/uyku-hikayeleri/cirkin-ordek-yavrusu/",
+    "label": "Çirkin Ördek Yavrusu: farklı olana saygı duymak"
+   },
+   {
+    "href": "/tr/uyku-hikayeleri/iki-arkadas/",
+    "label": "İki Arkadaş: gerektiğinde yanında olmak"
+   },
+   {
+    "href": "/tr/uyku-hikayeleri/uc-kucuk-domuz/",
+    "label": "Üç Küçük Domuz: ayakta kalan emek"
+   }
+  ],
+  "title": "Ders Veren Kısa Hikayeler: Değerleri Öğreten Altı Klasik",
+  "verdict": {
+   "action": {
+    "href": "/tr/create/",
+    "label": "Bir değer hakkında hikaye oluştur"
+   },
+   "body": "AudioRel'de aşağıda bağlantısı verilen hikayeler resimlidir ve doğal seslerle anlatılır; böylece üzerine konuşmadan önce evde ya da sınıfta dinleyebilirsiniz. Çocuğunuzla bir değer üzerinde çalışmak isterseniz, onun kahraman olduğu ve bir seçim yapmak zorunda kaldığı kendi hikayenizi de oluşturabilirsiniz: atıştırmalığını paylaşmak, doğruyu söylemek ya da bir arkadaşına yardım etmek.",
+   "heading": "AudioRel'de dinlenecek ders veren hikayeler"
+  }
+ },
+ "input_tokens": 4085,
+ "linked": [
+  {
+   "href": "/tr/uyku-hikayeleri/imparatorun-yeni-giysileri/",
+   "index": 0,
+   "title": "İmparatorun Yeni Giysileri"
+  },
+  {
+   "href": "/tr/uyku-hikayeleri/mutlu-prens/",
+   "index": 2,
+   "title": "Mutlu Prens"
+  },
+  {
+   "href": "/tr/uyku-hikayeleri/cirkin-ordek-yavrusu/",
+   "index": 3,
+   "title": "Çirkin Ördek Yavrusu"
+  },
+  {
+   "href": "/tr/uyku-hikayeleri/iki-arkadas/",
+   "index": 4,
+   "title": "İki Arkadaş"
+  },
+  {
+   "href": "/tr/uyku-hikayeleri/uc-kucuk-domuz/",
+   "index": 5,
+   "title": "Üç Küçük Domuz"
+  }
+ ],
+ "output_tokens": 4794,
+ "raw": {
+  "actionLabel": "Bir değer hakkında hikaye oluştur",
+  "answer": "Ders veren kısa hikayeler, bir karakteri paylaşmak ya da paylaşmamak, doğruyu söylemek ya da susmak gibi bir seçimle karşı karşıya bırakır; sonrasında olanlar da bunun neden önemli olduğunu gösterir. Fablın aksine, ders genellikle sonunda açıkça yazılmaz: onu karakterlerin yaptıklarında görürsünüz. İyi işleyen altı klasik şunlardır: İmparatorun Yeni Giysileri (dürüstlük), Bencil Dev ve Büyülü Dostluk (paylaşma), Mutlu Prens (iyilik), Çirkin Ördek Yavrusu (saygı), İki Arkadaş (dostluk) ve Üç Küçük Domuz (çalışkanlık). Bir hikayeyi derse dönüştüren şey, ardından yapılan sohbettir: ahlaki dersi açıklamadan, bir iki soru sormak.",
+  "description": "Çocuklar için ders veren kısa hikayeler: dürüstlük, dostluk, iyilik ve paylaşma üzerine altı klasik ve sonrasında değer hakkında nasıl konuşulur.",
+  "faq": [
+   {
+    "a": "Dürüstlük, paylaşma ya da saygı gibi bir değer etrafında kurulan hikayelerdir. Çocuk bu değeri biri ona açıkladığı için değil, karakterlerin başına gelenlerden anlar.",
+    "q": "Ders veren hikayeler nedir?"
+   },
+   {
+    "a": "Fabl çok kısadır ve genellikle hayvanlar içerir. Ders veren bir hikaye daha uzun olabilir, insan karakterleri olabilir ve karakterlerin yaptıkları üzerine konuşmaya daha uygundur.",
+    "q": "Ders veren bir hikaye ile fabl arasındaki fark nedir?"
+   },
+   {
+    "a": "Evet. Üç Küçük Domuz ve Çirkin Ördek Yavrusu kolay takip edilir ve tek, net bir değeri işler. Mutlu Prens ya da Bencil Dev ve Büyülü Dostluk gibi daha uzun ya da daha hüzünlü olanlar, çocuk karakterlerin neden öyle davrandığını konuşabildiğinde daha iyi işler.",
+    "q": "Küçük çocuklar için ders veren kısa hikayeler var mı?"
+   },
+   {
+    "a": "Gerek yok. Genellikle çocuğunuza ne anladığını sormak ve bunu kendi sözleriyle söylemesine izin vermek daha iyi sonuç verir. Asıl noktayı kaçırırsa, karakterin ne yaptığına dair bir soru daha doğru cevaptan daha çok işe yarar.",
+    "q": "Hikaye bitince ahlaki dersi açıklamak gerekir mi?"
+   }
+  ],
+  "heroAlt": "Çiçek açmış ağaçlarla dolu bir bahçede, beyaz çiçeklerin arasında küçük bir çocuğu şefkatle tutan bir dev",
+  "lead": "Çocuğunuzun paylaşmasını, doğruyu söylemesini, kendinden farklı birine iyi davranmasını istiyorsunuz ve nasihatin işe yaramayacağını biliyorsunuz. Hikaye ise işe yarar: değeri, çocuğun hatırladığı bir şeyin içine yerleştirir. İşte altı klasik, her birinin taşıdığı değer ve sonrasında bu konuda nasıl konuşabileceğiniz.",
+  "metaTitle": "Ders Veren Kısa Hikayeler: Değerleri Öğreten 6 Klasik",
+  "sections": [
+   {
+    "heading": "Ders veren kısa hikayeler: kısa cevap",
+    "paragraphs": [
+     "Ders veren bu altı kısa hikaye, Hans Christian Andersen'den Oscar Wilde'a kadar farklı yazarlardan ve geleneklerden geliyor ve her biri, açıklanmasına gerek kalmadan görülebilen bir değer etrafında dönüyor. Onları faydalı kılan da bu: çocuk fikri anlıyor, çünkü karakterlerin başına gelenleri izlemiş oluyor.",
+     "En basitinden daha fazla konuşma gerektirenlere doğru sıralandılar."
+    ],
+    "steps": [
+     "Üç Küçük Domuz (çalışkanlık). İki domuz gidip oynayabilmek için evlerini aceleyle yapar; üçüncüsü ise günlerce tuğladan bir ev üzerinde çalışır. Kurt geldiğinde yalnızca o ev dayanır ve üçüncü domuz kapısını kardeşlerine açar.",
+     "Çirkin Ördek Yavrusu (saygı). İri, gri bir ördek yavrusu diğerlerine benzemediği için kümeste alay konusu olur ve bir kuğu olduğunu öğrenmeden önce çok uzaklara gitmek zorunda kalır. Farklı olan birine nasıl davrandığımız üzerine bir sohbet başlatır.",
+     "İmparatorun Yeni Giysileri (dürüstlük). İki dolandırıcı imparatora, dediklerine göre aptalların göremediği bir kumaş satar. Bir çocuk herkesin gördüğünü yüksek sesle söyleyene kadar kimse hiçbir şey görmediğini söylemeye cesaret edemez.",
+     "İki Arkadaş (dostluk). Bir adam bir kâbustan uyanır ve gecenin içinde koşarak arkadaşının evine gider; arkadaşı da neye ihtiyacı varsa yardım etmeye hazır bir şekilde kapıyı açar. Bu sadece kötü bir rüyadır ve sabaha kadar ateşin başında birlikte otururlar.",
+     "Bencil Dev ve Büyülü Dostluk (paylaşma). Bir dev, çocukları bahçesinden uzak tutmak için bir duvar örer ve bahçede kış hiç bitmez. Bahar ancak çocuklar duvardaki bir delikten gizlice içeri girince geri gelir; o zaman dev hatasını anlar, küçük bir çocuğu bir ağaca çıkarır ve duvarı yıkar. Sonu da hüzünlüdür, bu yüzden önce sizin dinlemeniz iyi olur.",
+     "Mutlu Prens (iyilik). Bir prensin heykeli, şehrindeki yoksulluğu yukarıdan görür ve bir kırlangıçtan mücevherlerini ve altınlarını ihtiyacı olanlara dağıtmasını ister. Hüzünlü ve güzel bir hikayedir, biraz daha büyük çocuklar için daha uygundur."
+    ]
+   },
+   {
+    "heading": "Dostluk, dürüstlük, iyilik ve paylaşma üzerine hikayeler",
+    "paragraphs": [
+     "Dostluk üzerine hikayeler arıyorsanız, İki Arkadaş neredeyse bir tanım gibidir: arkadaş, gecenin ortasında bile olsa ihtiyacınız olduğu anda yanınızda olan, ne gerekiyorsa yardım etmeye hazır olandır. Bencil Dev ve Büyülü Dostluk ise başka bir yön ekler: hata yaptıktan sonra arkadaş olmayı öğrenmek.",
+     "Dürüstlük üzerine hikayeler arasında İmparatorun Yeni Giysileri'nin bir avantajı var: doğruyu söyleyen bir çocuktur. Bu da zor bir konuyu konuşmanızı sağlar: herkes başka türlü davranırken gördüğünü söylemek de cesaret ister.",
+     "İyilik üzerine hikayeler arasında en çok sohbet başlatan Mutlu Prens'tir: başkalarının yaşadıklarını fark eden ve elindekilere mal olsa bile bir şey yapmaya karar veren bir karakter.",
+     "Paylaşma üzerine hikayeler içinse Bencil Dev ve Büyülü Dostluk, dev çocukları içeri aldığında bahçede neyin değiştiğini sorarsanız en iyi sonucu verir. Çirkin Ördek Yavrusu ise yalnızca sondaki kuğu için değil, o daha gri bir ördek yavrusuyken diğerlerinin ona nasıl davrandığı için de okunmaya değer."
+    ],
+    "steps": []
+   },
+   {
+    "heading": "Ders veren hikayeler mi, fabllar mı?",
+    "paragraphs": [
+     "Ders veren hikayelerin en bilineni olan fabllar size akılda kalacak bir cümle bırakır; daha uzun bir hikaye ise üzerine konuşulacak bir durum bırakır. İkisi de işe yarar: basit bir değer için kısa bir fabl, çocuğunuz bir karakterin yaptığını neden yaptığını konuşabildiğinde ise daha uzun bir hikaye."
+    ],
+    "steps": []
+   },
+   {
+    "heading": "Hikayeden sonra nasihat etmeden değer hakkında nasıl konuşulur",
+    "paragraphs": [
+     "Hikayenin tamamını açıklama yapmak için durmadan dinleyin ya da okuyun. Dersi erkenden söylerseniz, çocuk hikayeyi takip etmeyi bırakır ve nasihati beklemeye başlar.",
+     "Hikaye bitince tek bir açık uçlu soru sorun: Sence kardeşleri oynarken üçüncü domuz neden çalışmaya devam etti? İmparatorun geçit töreninde sen ne yapardın? Çocuğunuzun kendi sözleriyle söyledikleri, sizin hazırladığınız cümleden daha değerlidir.",
+     "Sonra değeri onun gününe taşıyın. Devin duvarından ve yarınki teneffüsten bahsettiğinizde paylaşmak soyut bir kavram olmaktan çıkar. Ve her hikayeden bir ders çıkarmak gerekmez: bazen birlikte dinlemiş olmak ve zamanı geldiğinde ona geri dönmek yeterlidir."
+    ],
+    "steps": []
+   }
+  ],
+  "slug": "ders-veren-kisa-hikayeler-6-klasik",
+  "sourceLabels": [
+   "Ahlaki ders (Vikipedi)",
+   "İmparatorun Yeni Giysileri (Vikipedi)",
+   "Bencil Dev (Vikipedi)"
+  ],
+  "storyLabels": [
+   "gördüğünü söylemek",
+   "başkalarının yaşadıklarını fark etmek",
+   "farklı olana saygı duymak",
+   "gerektiğinde yanında olmak",
+   "ayakta kalan emek"
+  ],
+  "title": "Ders Veren Kısa Hikayeler: Değerleri Öğreten Altı Klasik",
+  "verdict": {
+   "body": "AudioRel'de aşağıda bağlantısı verilen hikayeler resimlidir ve doğal seslerle anlatılır; böylece üzerine konuşmadan önce evde ya da sınıfta dinleyebilirsiniz. Çocuğunuzla bir değer üzerinde çalışmak isterseniz, onun kahraman olduğu ve bir seçim yapmak zorunda kaldığı kendi hikayenizi de oluşturabilirsiniz: atıştırmalığını paylaşmak, doğruyu söylemek ya da bir arkadaşına yardım etmek.",
+   "heading": "AudioRel'de dinlenecek ders veren hikayeler"
+  }
+ },
+ "seconds": 42.6
+}

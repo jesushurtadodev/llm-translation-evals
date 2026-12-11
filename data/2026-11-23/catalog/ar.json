@@ -1,0 +1,3102 @@
+[
+ {
+  "baseSlug": "a-childs-dream-of-a-star",
+  "seoSlug": "a-childs-dream-of-a-star",
+  "title": "حلم طفل بنجمة"
+ },
+ {
+  "baseSlug": "a-christmas-carol",
+  "seoSlug": "a-christmas-carol",
+  "title": "أنشودة عيد الميلاد"
+ },
+ {
+  "baseSlug": "a-dogs-tale",
+  "seoSlug": "a-dogs-tale",
+  "title": "حكاية كلب"
+ },
+ {
+  "baseSlug": "a-horses-tale",
+  "seoSlug": "a-horses-tale",
+  "title": "حكاية الحصان"
+ },
+ {
+  "baseSlug": "a-midsummer-nights-dream",
+  "seoSlug": "a-midsummer-nights-dream",
+  "title": "حلم ليلة منتصف الصيف"
+ },
+ {
+  "baseSlug": "a-scandal-in-bohemia",
+  "seoSlug": "a-scandal-in-bohemia",
+  "title": "فضيحة في بوهيميا"
+ },
+ {
+  "baseSlug": "a-study-in-scarlet",
+  "seoSlug": "a-study-in-scarlet",
+  "title": "دراسة في القرمزي"
+ },
+ {
+  "baseSlug": "a-tale-of-two-cities",
+  "seoSlug": "a-tale-of-two-cities",
+  "title": "حكاية مدينتين"
+ },
+ {
+  "baseSlug": "our-ladys-child",
+  "seoSlug": "abna-al-syda-al-adhra",
+  "title": "ابنة السيدة العذراء"
+ },
+ {
+  "baseSlug": "abraham-and-the-stars",
+  "seoSlug": "abraham-and-the-stars",
+  "title": "إبراهيم والنجوم: الرحلة العظيمة"
+ },
+ {
+  "baseSlug": "adam-and-eve-in-the-garden",
+  "seoSlug": "adam-and-eve-in-the-garden",
+  "title": "آدم وحواء في جنة عدن"
+ },
+ {
+  "baseSlug": "the-singing-bone",
+  "seoSlug": "adhm-al-ghna",
+  "title": "عظم الغناء"
+ },
+ {
+  "baseSlug": "campanas-lejanas",
+  "seoSlug": "ajras-baeeda",
+  "title": "أجراس بعيدة"
+ },
+ {
+  "baseSlug": "the-tempest",
+  "seoSlug": "al-aasfa-jzyra-brwsbyrw-al-shrya",
+  "title": "العاصفة: جزيرة بروسبيرو السحرية"
+ },
+ {
+  "baseSlug": "the-shoes-that-were-danced-to-pieces",
+  "seoSlug": "al-ahdhya-al-ty-rqst-hta-taklt",
+  "title": "الأحذية التي رقصت حتى تآكلت"
+ },
+ {
+  "baseSlug": "kobutori-jiisan",
+  "seoSlug": "al-ajouz-allazi-faqada-hadbatahu",
+  "title": "الرجل العجوز الذي فقد ورمه"
+ },
+ {
+  "baseSlug": "the-twelve-brothers",
+  "seoSlug": "al-akhwa-al-athna-ashr",
+  "title": "الأخوة الاثنا عشر"
+ },
+ {
+  "baseSlug": "mother-hulda",
+  "seoSlug": "al-am-hwlda",
+  "title": "الأم هولدا"
+ },
+ {
+  "baseSlug": "the-princess-and-the-pea",
+  "seoSlug": "al-amira-wal-bazilla",
+  "title": "الأميرة والحبة الصغيرة"
+ },
+ {
+  "baseSlug": "the-selfish-giant",
+  "seoSlug": "al-amlaq-al-anani",
+  "title": "العملاق الأناني والصداقة السحرية"
+ },
+ {
+  "baseSlug": "three-princes",
+  "seoSlug": "al-amra-al-thlatha-walamyra",
+  "title": "الأمراء الثلاثة والأميرة"
+ },
+ {
+  "baseSlug": "the-frog-prince",
+  "seoSlug": "al-amyr-al-dfda",
+  "title": "الأمير الضفدع"
+ },
+ {
+  "baseSlug": "the-donkey",
+  "seoSlug": "al-amyr-al-hmar",
+  "title": "الأمير الحمار"
+ },
+ {
+  "baseSlug": "the-canary-prince",
+  "seoSlug": "al-amyr-al-knary",
+  "title": "الأمير الكناري"
+ },
+ {
+  "baseSlug": "happy-prince",
+  "seoSlug": "al-amyr-al-sayd",
+  "title": "الأمير السعيد"
+ },
+ {
+  "baseSlug": "the-little-prince",
+  "seoSlug": "al-amyr-al-sghyr",
+  "title": "الأمير الصغير"
+ },
+ {
+  "baseSlug": "the-crab-prince",
+  "seoSlug": "al-amyr-al-sltawn",
+  "title": "الأمير السلطعون"
+ },
+ {
+  "baseSlug": "sleeping-beauty-little-briar-rose",
+  "seoSlug": "al-amyra-al-naima-wrda-al-shwk-al-sghyra",
+  "title": "الأميرة النائمة (وردة الشوك الصغيرة)"
+ },
+ {
+  "baseSlug": "the-nightingale",
+  "seoSlug": "al-andlyb",
+  "title": "العندليب"
+ },
+ {
+  "baseSlug": "the-elves",
+  "seoSlug": "al-aqzam",
+  "title": "الأقزام"
+ },
+ {
+  "baseSlug": "the-brave-little-rabbit",
+  "seoSlug": "al-arnab-al-shujae-al-saghir",
+  "title": "الأرنب الصغير الشجاع"
+ },
+ {
+  "baseSlug": "the-hare-and-his-ears",
+  "seoSlug": "al-arnb-wadhnah",
+  "title": "الأرنب وأذناه"
+ },
+ {
+  "baseSlug": "the-hare-and-the-tortoise",
+  "seoSlug": "al-arnb-walslhfaa",
+  "title": "الأرنب والسلحفاة"
+ },
+ {
+  "baseSlug": "the-robber-bridegroom",
+  "seoSlug": "al-arys-al-ls",
+  "title": "العريس اللص"
+ },
+ {
+  "baseSlug": "the-old-lion",
+  "seoSlug": "al-asd-al-ajwz",
+  "title": "الأسد العجوز"
+ },
+ {
+  "baseSlug": "the-lion-and-the-gnat",
+  "seoSlug": "al-asd-walbawda",
+  "title": "الأسد والبعوضة"
+ },
+ {
+  "baseSlug": "the-boys-and-the-frogs",
+  "seoSlug": "al-awlad-waldfada",
+  "title": "الأولاد والضفادع"
+ },
+ {
+  "baseSlug": "the-wild-swans",
+  "seoSlug": "al-awz-al-bry",
+  "title": "الأوز البري"
+ },
+ {
+  "baseSlug": "the-quest-for-mjolnir",
+  "seoSlug": "al-bhth-an-mywlnyr",
+  "title": "البحث عن ميولنير"
+ },
+ {
+  "baseSlug": "the-owl",
+  "seoSlug": "al-bwma",
+  "title": "البومة"
+ },
+ {
+  "baseSlug": "the-old-house",
+  "seoSlug": "al-byt-al-qdym",
+  "title": "البيت القديم"
+ },
+ {
+  "baseSlug": "the-frog-and-the-mouse",
+  "seoSlug": "al-dfda-walfar",
+  "title": "الضفدع والفأر"
+ },
+ {
+  "baseSlug": "the-wolf-in-sheeps-clothing",
+  "seoSlug": "al-dhib-fy-thyab-al-hml",
+  "title": "الذئب في ثياب الحمل"
+ },
+ {
+  "baseSlug": "the-wolf-and-the-crane",
+  "seoSlug": "al-dhib-wal-kurki",
+  "title": "الذئب والطائر الكركي"
+ },
+ {
+  "baseSlug": "the-wolf-and-the-seven-young-kids",
+  "seoSlug": "al-dhib-waljdyan-al-sbaa-al-sghar",
+  "title": "الذئب والجديان السبعة الصغار"
+ },
+ {
+  "baseSlug": "the-bear-and-the-bees",
+  "seoSlug": "al-dub-wal-nahl",
+  "title": "الدب والنحل"
+ },
+ {
+  "baseSlug": "the-cock-and-the-fox",
+  "seoSlug": "al-dyk-walthalb",
+  "title": "الديك والثعلب"
+ },
+ {
+  "baseSlug": "the-rat-and-the-elephant",
+  "seoSlug": "al-far-wal-fil",
+  "title": "الفأر والفيل"
+ },
+ {
+  "baseSlug": "the-mouse-the-bird-and-the-sausage",
+  "seoSlug": "al-far-waltair-walnqanq",
+  "title": "الفأر والطائر والنقانق"
+ },
+ {
+  "baseSlug": "the-vain-little-mouse",
+  "seoSlug": "al-fara-al-mtbahya",
+  "title": "الفأرة المتباهية"
+ },
+ {
+  "baseSlug": "the-farmer-and-the-stork",
+  "seoSlug": "al-flah-wallqlq",
+  "title": "الفلاح واللقلق"
+ },
+ {
+  "baseSlug": "the-raven-and-the-swan",
+  "seoSlug": "al-ghrab-walbjaa",
+  "title": "الغراب والبجعة"
+ },
+ {
+  "baseSlug": "the-crow-and-the-pitcher",
+  "seoSlug": "al-ghrab-walibryq",
+  "title": "الغراب والإبريق"
+ },
+ {
+  "baseSlug": "the-little-dove",
+  "seoSlug": "al-hmama-al-sghyra",
+  "title": "الحمامة الصغيرة"
+ },
+ {
+  "baseSlug": "the-ass-and-his-driver",
+  "seoSlug": "al-hmar-wsaiqh",
+  "title": "الحمار وسائقه"
+ },
+ {
+  "baseSlug": "magic-horse",
+  "seoSlug": "al-hsan-al-shry",
+  "title": "الحصان السحري"
+ },
+ {
+  "baseSlug": "the-fairies",
+  "seoSlug": "al-jnyat",
+  "title": "الجنيات"
+ },
+ {
+  "baseSlug": "body-without-soul",
+  "seoSlug": "al-jsd-bla-rwh",
+  "title": "الجسد بلا روح"
+ },
+ {
+  "baseSlug": "the-three-little-pigs",
+  "seoSlug": "al-khnazyr-al-thlatha-al-sghyra",
+  "title": "الخنازير الثلاثة الصغيرة"
+ },
+ {
+  "baseSlug": "the-mischievous-dog",
+  "seoSlug": "al-klb-al-mshaghb",
+  "title": "الكلب المشاغب"
+ },
+ {
+  "baseSlug": "el-kancil-y-los-cocodrilos",
+  "seoSlug": "al-knsyl-al-tmasyh-wjsr-al-bwnks",
+  "title": "الكنسيل، التماسيح وجسر البونكس"
+ },
+ {
+  "baseSlug": "the-crystal-ball",
+  "seoSlug": "al-kra-al-blwrya",
+  "title": "الكرة البلورية"
+ },
+ {
+  "baseSlug": "the-riddle",
+  "seoSlug": "al-lughz",
+  "title": "اللغز"
+ },
+ {
+  "baseSlug": "the-two-goats",
+  "seoSlug": "al-maazatan",
+  "title": "الماعزان العنيدان"
+ },
+ {
+  "baseSlug": "the-wishing-table-gold-ass-cudgel",
+  "seoSlug": "al-maida-al-shrya-al-hmar-al-dhhby-walasa-fy-al-kys",
+  "title": "المائدة السحرية، الحمار الذهبي، والعصا في الكيس"
+ },
+ {
+  "baseSlug": "the-star-money",
+  "seoSlug": "al-mal-al-njmy",
+  "title": "المال النجمي"
+ },
+ {
+  "baseSlug": "the-young-king",
+  "seoSlug": "al-malik-al-shab",
+  "title": "الملك الصغير"
+ },
+ {
+  "baseSlug": "king-lear-and-his-three-daughters",
+  "seoSlug": "al-malik-lir",
+  "title": "الملك لير وبناته الثلاث"
+ },
+ {
+  "baseSlug": "king-thrushbeard",
+  "seoSlug": "al-mlk-dhw-al-dhqn-al-asfwry",
+  "title": "الملك ذو الذقن العصفوري"
+ },
+ {
+  "baseSlug": "the-good-bargain",
+  "seoSlug": "al-mqayda-al-jyda",
+  "title": "المقايضة الجيدة"
+ },
+ {
+  "baseSlug": "the-travelers-and-the-purse",
+  "seoSlug": "al-msafrwn-walmhfdha",
+  "title": "المسافرون والمحفظة"
+ },
+ {
+  "baseSlug": "the-wonderful-musician",
+  "seoSlug": "al-mwsyqy-al-raia",
+  "title": "الموسيقي الرائع"
+ },
+ {
+  "baseSlug": "the-ant-and-the-dove",
+  "seoSlug": "al-namla-wal-hamama",
+  "title": "النملة والحمامة"
+ },
+ {
+  "baseSlug": "the-eagle-and-the-jackdaw",
+  "seoSlug": "al-nasr-wal-ghurab",
+  "title": "النسر والغراب"
+ },
+ {
+  "baseSlug": "the-eagle-and-the-beetle",
+  "seoSlug": "al-nasr-wal-jaal",
+  "title": "النسر والخنفساء"
+ },
+ {
+  "baseSlug": "the-pied-piper-of-hamelin",
+  "seoSlug": "al-nay-al-ajib-fi-hamlin",
+  "title": "عازف الناي في هاميلين"
+ },
+ {
+  "baseSlug": "the-ant-and-the-grasshopper",
+  "seoSlug": "al-nmla-waljrada",
+  "title": "النملة والجرادة"
+ },
+ {
+  "baseSlug": "the-eagle-and-the-fox",
+  "seoSlug": "al-nsr-walthalb",
+  "title": "النسر والثعلب"
+ },
+ {
+  "baseSlug": "the-golden-goose",
+  "seoSlug": "al-ooza-al-dhahabiya",
+  "title": "الإوزة الذهبية"
+ },
+ {
+  "baseSlug": "the-cat-the-cock-and-the-young-mouse",
+  "seoSlug": "al-qitt-wal-dik-wal-far",
+  "title": "القط، الديك، والفأر الصغير"
+ },
+ {
+  "baseSlug": "the-monkey-and-the-dolphin",
+  "seoSlug": "al-qrd-waldlfyn",
+  "title": "القرد والدلفين"
+ },
+ {
+  "baseSlug": "the-monkey-and-the-camel",
+  "seoSlug": "al-qrd-waljml",
+  "title": "القرد والجمل"
+ },
+ {
+  "baseSlug": "straw-coal-and-bean",
+  "seoSlug": "al-qsha-walfhma-walhba",
+  "title": "القشة والفحمة والحبة"
+ },
+ {
+  "baseSlug": "the-monster-cat",
+  "seoSlug": "al-qt-al-whsh",
+  "title": "القط الوحش"
+ },
+ {
+  "baseSlug": "puss-in-boots",
+  "seoSlug": "al-qt-dhw-al-hdha",
+  "title": "القط ذو الحذاء"
+ },
+ {
+  "baseSlug": "cat-and-mouse-partners",
+  "seoSlug": "al-qt-walfar-shraka-hlwa",
+  "title": "القط والفأر: شراكة حلوة"
+ },
+ {
+  "baseSlug": "the-shepherd-boy-and-the-wolf",
+  "seoSlug": "al-raay-waldhib",
+  "title": "الراعي والذئب"
+ },
+ {
+  "baseSlug": "the-old-man-who-made-flowers-bloom",
+  "seoSlug": "al-rajul-allathi-azhar-al-ashjar",
+  "title": "الرجل العجوز الذي جعل الأزهار تتفتح"
+ },
+ {
+  "baseSlug": "the-north-wind-and-the-sun",
+  "seoSlug": "al-riyah-al-shamaliyah-wa-al-shams",
+  "title": "الريح الشمالية والشمس"
+ },
+ {
+  "baseSlug": "the-sandman",
+  "seoSlug": "al-rjl-al-rmly-al-rjl-al-dhy-yjlb-al-ahlam-al-jmyla",
+  "title": "الرجل الرملي: الرجل الذي يجلب الأحلام الجميلة"
+ },
+ {
+  "baseSlug": "the-man-and-the-satyr",
+  "seoSlug": "al-rjl-walsatyr",
+  "title": "الرجل والساطير"
+ },
+ {
+  "baseSlug": "the-remarkable-rocket",
+  "seoSlug": "al-saroukh-al-ra-i",
+  "title": "الصاروخ العجيب: قصة الغرور"
+ },
+ {
+  "baseSlug": "the-fisherman-and-the-little-fish",
+  "seoSlug": "al-sayyad-wal-samaka-al-saghira",
+  "title": "الصياد والسمكة الصغيرة"
+ },
+ {
+  "baseSlug": "the-canterville-ghost",
+  "seoSlug": "al-shbh-fy-qsr-kantrfyl-lqa-ma-al-abdya",
+  "title": "الشبح في قصر كانترفيل: لقاء مع الأبدية"
+ },
+ {
+  "baseSlug": "the-devil-with-three-golden-hairs",
+  "seoSlug": "al-shytan-dhw-al-sharat-al-dhhbya-al-thlath",
+  "title": "الشيطان ذو الشعرات الذهبية الثلاث"
+ },
+ {
+  "baseSlug": "old-sultan",
+  "seoSlug": "al-sltan-al-ajwz",
+  "title": "السلطان العجوز"
+ },
+ {
+  "baseSlug": "the-tortoise-and-the-ducks",
+  "seoSlug": "al-sulhufat-wal-bat",
+  "title": "السلحفاة والبطتان"
+ },
+ {
+  "baseSlug": "fisherman-genie",
+  "seoSlug": "al-syad-waljny",
+  "title": "الصياد والجني"
+ },
+ {
+  "baseSlug": "the-fisherman-and-his-wife",
+  "seoSlug": "al-syad-wzwjth",
+  "title": "الصياد وزوجته"
+ },
+ {
+  "baseSlug": "frau-trude",
+  "seoSlug": "al-syda-trwd",
+  "title": "السيدة ترود"
+ },
+ {
+  "baseSlug": "the-golden-bird",
+  "seoSlug": "al-tair-al-dhhby",
+  "title": "الطائر الذهبي"
+ },
+ {
+  "baseSlug": "the-peacock",
+  "seoSlug": "al-tawus",
+  "title": "الطاووس"
+ },
+ {
+  "baseSlug": "the-white-snake",
+  "seoSlug": "al-thaban-al-abyd",
+  "title": "الثعبان الأبيض"
+ },
+ {
+  "baseSlug": "the-fox-and-the-leopard",
+  "seoSlug": "al-thalab-wal-fahd",
+  "title": "الثعلب والفهد"
+ },
+ {
+  "baseSlug": "the-fox-and-the-grapes",
+  "seoSlug": "al-thalb-walanb",
+  "title": "الثعلب والعنب"
+ },
+ {
+  "baseSlug": "the-fox-and-the-wolf-tuscan",
+  "seoSlug": "al-thalb-waldhib",
+  "title": "الثعلب والذئب"
+ },
+ {
+  "baseSlug": "the-fox-and-the-stork",
+  "seoSlug": "al-thalb-wallqlq",
+  "title": "الثعلب واللقلق"
+ },
+ {
+  "baseSlug": "ice-out-now",
+  "seoSlug": "al-thlj-kharj-al-an",
+  "title": "الثلج خارج الآن"
+ },
+ {
+  "baseSlug": "the-oxen-and-the-wheels",
+  "seoSlug": "al-thyran-walajlat",
+  "title": "الثيران والعجلات"
+ },
+ {
+  "baseSlug": "the-tongue-cut-sparrow",
+  "seoSlug": "al-usfur-al-maqtu-al-lisan",
+  "title": "العصفور ذو اللسان المقطوع"
+ },
+ {
+  "baseSlug": "master-pfriem",
+  "seoSlug": "al-ustaz-bfrim",
+  "title": "الأستاذ فريم"
+ },
+ {
+  "baseSlug": "the-rose-and-the-butterfly",
+  "seoSlug": "al-wrda-walfrasha",
+  "title": "الوردة والفراشة"
+ },
+ {
+  "baseSlug": "the-pink",
+  "seoSlug": "al-zhra-al-wrdya",
+  "title": "الزهرة الوردية"
+ },
+ {
+  "baseSlug": "aladdin",
+  "seoSlug": "ala-al-dyn-walmsbah-al-shry",
+  "title": "علاء الدين والمصباح السحري"
+ },
+ {
+  "baseSlug": "the-stag-and-his-reflection",
+  "seoSlug": "alaayl-wainikasa",
+  "title": "الأيل وانعكاسه"
+ },
+ {
+  "baseSlug": "the-rabbit-the-weasel-and-the-cat",
+  "seoSlug": "alaranab-wabn-ars-walqit",
+  "title": "الأرنب وابن عرس والقط"
+ },
+ {
+  "baseSlug": "the-hares-and-the-frogs",
+  "seoSlug": "alaranib-waldafadi",
+  "title": "الأرانب والضفادع"
+ },
+ {
+  "baseSlug": "the-lion-the-bear-and-the-fox",
+  "seoSlug": "alasad-waldab-walthaelab",
+  "title": "الأسد والدب والثعلب"
+ },
+ {
+  "baseSlug": "the-lion-and-the-ass",
+  "seoSlug": "alasad-walhimar",
+  "title": "الأسد والحمار"
+ },
+ {
+  "baseSlug": "the-lion-and-the-mouse",
+  "seoSlug": "alasad-waljrd",
+  "title": "الأسد والفأر"
+ },
+ {
+  "baseSlug": "the-gnat-and-the-bull",
+  "seoSlug": "albaeudat-walthawr",
+  "title": "الذبابة والثور"
+ },
+ {
+  "baseSlug": "the-miser",
+  "seoSlug": "albakhil",
+  "title": "البخيل"
+ },
+ {
+  "baseSlug": "the-oak-and-the-reeds",
+  "seoSlug": "albalout-walqasab",
+  "title": "البلوط والقصب"
+ },
+ {
+  "baseSlug": "the-ugly-duckling",
+  "seoSlug": "albatta-alqabihah",
+  "title": "البطة القبيحة"
+ },
+ {
+  "baseSlug": "the-frogs-and-the-ox",
+  "seoSlug": "aldafadie-walthawr",
+  "title": "الضفادع والثور"
+ },
+ {
+  "baseSlug": "the-wolf-and-the-lamb",
+  "seoSlug": "aldhiib-walhaml",
+  "title": "الذئب والحمل"
+ },
+ {
+  "baseSlug": "the-wolf-and-the-ass",
+  "seoSlug": "aldhiib-walhimar",
+  "title": "الذئب والحمار"
+ },
+ {
+  "baseSlug": "the-wolf-and-the-house-dog",
+  "seoSlug": "aldhiib-walkalb-almanzili",
+  "title": "الذئب والكلب المنزلي"
+ },
+ {
+  "baseSlug": "the-wolf-and-the-sheep",
+  "seoSlug": "aldhiib-walkhrouf",
+  "title": "الذئب والخروف"
+ },
+ {
+  "baseSlug": "the-wolf-and-the-goat",
+  "seoSlug": "aldhiib-walmaeaz",
+  "title": "الذئب والماعز"
+ },
+ {
+  "baseSlug": "the-wolf-and-the-shepherd",
+  "seoSlug": "aldhiib-walraei",
+  "title": "الذئب والراعي"
+ },
+ {
+  "baseSlug": "the-wolf-and-the-kid",
+  "seoSlug": "aldhiib-waltifl",
+  "title": "الذئب والماعز الصغير"
+ },
+ {
+  "baseSlug": "the-flies-and-the-honey",
+  "seoSlug": "aldhubab-waleasal",
+  "title": "الذباب والعسل"
+ },
+ {
+  "baseSlug": "the-cock-and-the-jewel",
+  "seoSlug": "aldik-waljawhara",
+  "title": "الديك والجوهرة"
+ },
+ {
+  "baseSlug": "the-town-mouse-and-the-country-mouse",
+  "seoSlug": "alfaar-almdany-walfaar-alryfy",
+  "title": "الفأر المديني والفأر الريفي"
+ },
+ {
+  "baseSlug": "the-farmer-and-the-cranes",
+  "seoSlug": "alfallah-walkrawin",
+  "title": "الفلاح والطيور الكركية"
+ },
+ {
+  "baseSlug": "the-farmer-and-the-snake",
+  "seoSlug": "alfallah-walthaeban",
+  "title": "الفلاح والأفعى"
+ },
+ {
+  "baseSlug": "the-mice-and-the-weasels",
+  "seoSlug": "alfayran-walsamur",
+  "title": "الفئران وابن عرس"
+ },
+ {
+  "baseSlug": "the-ass-carrying-the-image",
+  "seoSlug": "alhimar-hamil-alsura",
+  "title": "الحمار حامل الصورة"
+ },
+ {
+  "baseSlug": "alice-in-wonderland",
+  "seoSlug": "alice-fi-bilad-al-ajaib",
+  "title": "Alice in Wonderland"
+ },
+ {
+  "baseSlug": "the-mouse-and-the-weasel",
+  "seoSlug": "aljrdh-walsmr",
+  "title": "الفأر وابن عرس"
+ },
+ {
+  "baseSlug": "the-dog-in-the-manger",
+  "seoSlug": "alkalb-fi-almidhud",
+  "title": "الكلب في المعلف"
+ },
+ {
+  "baseSlug": "the-dog-and-his-reflection",
+  "seoSlug": "alkalb-wainikasi",
+  "title": "الكلب وانعكاسه"
+ },
+ {
+  "baseSlug": "the-dog-the-cock-and-the-fox",
+  "seoSlug": "alkalb-waldjaja-walthaalab",
+  "title": "الكلب والديك والثعلب"
+ },
+ {
+  "baseSlug": "the-dog-and-the-oyster",
+  "seoSlug": "alkalb-walmhar",
+  "title": "الكلب والمحار"
+ },
+ {
+  "baseSlug": "the-dog-and-his-masters-dinner",
+  "seoSlug": "alkalb-washaa-saydah",
+  "title": "الكلب وعشاء سيده"
+ },
+ {
+  "baseSlug": "the-sheep-and-the-pig",
+  "seoSlug": "alkharouf-walkhanzir",
+  "title": "الخروف والخنزير"
+ },
+ {
+  "baseSlug": "the-valiant-little-tailor",
+  "seoSlug": "alkhayat-alshujaa",
+  "title": "الخياط الشجاع"
+ },
+ {
+  "baseSlug": "the-dogs-and-and-the-hides",
+  "seoSlug": "alkilab-waljlwd",
+  "title": "الكلاب والجلود"
+ },
+ {
+  "baseSlug": "the-dogs-and-the-fox",
+  "seoSlug": "alkilab-walthalab",
+  "title": "الكلاب والثعلب"
+ },
+ {
+  "baseSlug": "the-dog-and-the-shadow",
+  "seoSlug": "alklb-wal-zil",
+  "title": "الكلب والظل"
+ },
+ {
+  "baseSlug": "the-milkmaid-and-her-pail",
+  "seoSlug": "almraah-alhalub-wadluh",
+  "title": "الحلابة ودلوها"
+ },
+ {
+  "baseSlug": "the-spendthrift-and-the-swallow",
+  "seoSlug": "almubdhir-walsununu",
+  "title": "المبذر والسنونو"
+ },
+ {
+  "baseSlug": "the-ants-and-the-grasshopper",
+  "seoSlug": "alnml-waljradt",
+  "title": "النمل والجرادة"
+ },
+ {
+  "baseSlug": "the-leap-at-rhodes",
+  "seoSlug": "alqafzah-fi-rudis",
+  "title": "القفزة في رودس"
+ },
+ {
+  "baseSlug": "the-monkey-and-the-cat",
+  "seoSlug": "alqird-walqit",
+  "title": "القرد والقط"
+ },
+ {
+  "baseSlug": "the-cat-and-the-birds",
+  "seoSlug": "alqit-walttayur",
+  "title": "القط والطيور"
+ },
+ {
+  "baseSlug": "the-lark-and-her-young-ones",
+  "seoSlug": "alsamman-wasgharah",
+  "title": "القبرة وصغارها"
+ },
+ {
+  "baseSlug": "the-young-crab-and-his-mother",
+  "seoSlug": "alsaratan-alsaghir-wawalidatih",
+  "title": "السلطعون الصغير وأمه"
+ },
+ {
+  "baseSlug": "the-peacock-and-the-crane",
+  "seoSlug": "altawws-w-crane",
+  "title": "الطاووس والرافعة"
+ },
+ {
+  "baseSlug": "the-birds-the-beasts-and-the-bat",
+  "seoSlug": "altayur-walwhush-walkhufash",
+  "title": "الطيور والوحوش والخفاش"
+ },
+ {
+  "baseSlug": "the-fox-without-a-tail",
+  "seoSlug": "althaalb-bila-dhayl",
+  "title": "الثعلب بلا ذيل"
+ },
+ {
+  "baseSlug": "the-fox-and-the-lion",
+  "seoSlug": "althaalb-walasad",
+  "title": "الثعلب والأسد"
+ },
+ {
+  "baseSlug": "the-fighting-bulls-and-the-frog",
+  "seoSlug": "althiran-almuqatila-waldafda",
+  "title": "الثيران المتصارعة والضفدع"
+ },
+ {
+  "baseSlug": "the-kid-and-the-wolf",
+  "seoSlug": "altifl-waldhiib",
+  "title": "الطفل والذئب"
+ },
+ {
+  "baseSlug": "the-boy-and-the-filberts",
+  "seoSlug": "alwalad-walbunduq",
+  "title": "الصبي والبندق"
+ },
+ {
+  "baseSlug": "ali-baba",
+  "seoSlug": "aly-baba-walarbawn-lsa",
+  "title": "علي بابا والأربعون لصًا"
+ },
+ {
+  "baseSlug": "uriko-hime",
+  "seoSlug": "amirat-al-batikh",
+  "title": "الأميرة البطيخة"
+ },
+ {
+  "baseSlug": "anansi-and-the-sky-gods-stories",
+  "seoSlug": "anansi-and-the-sky-gods-stories",
+  "title": "قصص عنانسي وإله السماء"
+ },
+ {
+  "baseSlug": "anne-of-avonlea",
+  "seoSlug": "anne-of-avonlea",
+  "title": "آن في أفونلي"
+ },
+ {
+  "baseSlug": "anne-of-green-gables",
+  "seoSlug": "anne-of-green-gables",
+  "title": "آن في المرتفعات الخضراء"
+ },
+ {
+  "baseSlug": "annie-oakley",
+  "seoSlug": "annie-oakley",
+  "title": "آني أوكلي: الفتاة التي لا تخطئ"
+ },
+ {
+  "baseSlug": "anubis-and-the-scales-of-truth",
+  "seoSlug": "anubis-and-the-scales-of-truth",
+  "title": "أنوبيس وموازين الحقيقة"
+ },
+ {
+  "baseSlug": "apollo-and-daphne",
+  "seoSlug": "apollo-and-daphne",
+  "title": "أبولو ودفني"
+ },
+ {
+  "baseSlug": "around-the-world-in-eighty-days",
+  "seoSlug": "around-the-world-in-eighty-days",
+  "title": "حول العالم في ثمانين يوماً"
+ },
+ {
+  "baseSlug": "artemis-and-her-silver-bow",
+  "seoSlug": "artemis-and-her-silver-bow",
+  "title": "آرتميس وقوسها الفضي"
+ },
+ {
+  "baseSlug": "fitchers-bird",
+  "seoSlug": "asfwr-fytshr",
+  "title": "عصفور فيتشر"
+ },
+ {
+  "baseSlug": "atalanta-the-swift-huntress",
+  "seoSlug": "atalanta-al-syada-al-sryaa",
+  "title": "أتالانتا: الصيادة السريعة"
+ },
+ {
+  "baseSlug": "mercury-and-the-woodman",
+  "seoSlug": "atard-walnjjar",
+  "title": "عطارد والحطاب"
+ },
+ {
+  "baseSlug": "athena-and-poseidon-the-gift-for-athens",
+  "seoSlug": "athena-and-poseidon-the-gift-for-athens",
+  "title": "أثينا وبوسيدون: الهدية لأثينا"
+ },
+ {
+  "baseSlug": "cuerdas-de-terciopelo",
+  "seoSlug": "awtar-mukhmaliya",
+  "title": "أوتار مخملية"
+ },
+ {
+  "baseSlug": "baby-hermes-and-apollos-cattle",
+  "seoSlug": "baby-hermes-and-apollos-cattle",
+  "title": "الرضيع هيرميس ومواشي أبولو"
+ },
+ {
+  "baseSlug": "baby-moses-in-the-river",
+  "seoSlug": "baby-moses-in-the-river",
+  "title": "الطفل موسى في النهر"
+ },
+ {
+  "baseSlug": "mar-en-calma",
+  "seoSlug": "bahr-hadi",
+  "title": "بحر هادئ"
+ },
+ {
+  "baseSlug": "the-little-match-seller",
+  "seoSlug": "baiaa-al-kbryt-al-sghyra",
+  "title": "بائعة الكبريت الصغيرة"
+ },
+ {
+  "baseSlug": "baldur-the-beautiful",
+  "seoSlug": "baldur-the-beautiful",
+  "title": "بالدر الجميل"
+ },
+ {
+  "baseSlug": "bluebeard",
+  "seoSlug": "barba-zwl",
+  "title": "باربا زول"
+ },
+ {
+  "baseSlug": "bastet-the-cat-goddess",
+  "seoSlug": "bastet-the-cat-goddess",
+  "title": "باستيت إلهة القطط"
+ },
+ {
+  "baseSlug": "snow-white",
+  "seoSlug": "bayad-al-thalj",
+  "title": "بيضاء الثلج"
+ },
+ {
+  "baseSlug": "beauty-and-the-beast",
+  "seoSlug": "beauty-and-the-beast",
+  "title": "الجميلة والوحش"
+ },
+ {
+  "baseSlug": "becquer-master-perez-the-organist",
+  "seoSlug": "becquer-master-perez-the-organist",
+  "title": "العازف بيريز سيد الأورغن"
+ },
+ {
+  "baseSlug": "becquer-the-gnome",
+  "seoSlug": "becquer-the-gnome",
+  "title": "قزم مونكايو"
+ },
+ {
+  "baseSlug": "becquer-the-green-eyes",
+  "seoSlug": "becquer-the-green-eyes",
+  "title": "عيون النافورة الخضراء"
+ },
+ {
+  "baseSlug": "becquer-the-moonbeam",
+  "seoSlug": "becquer-the-moonbeam",
+  "title": "شعاع القمر"
+ },
+ {
+  "baseSlug": "becquer-the-moorish-cave",
+  "seoSlug": "becquer-the-moorish-cave",
+  "title": "كهف الأميرة الأندلسية"
+ },
+ {
+  "baseSlug": "becquer-the-white-doe",
+  "seoSlug": "becquer-the-white-doe",
+  "title": "الأيلة البيضاء"
+ },
+ {
+  "baseSlug": "bellerophon-and-the-chimera",
+  "seoSlug": "bellerophon-and-the-chimera",
+  "title": "بيليروفون والكيميرا"
+ },
+ {
+  "baseSlug": "piano-de-medianoche",
+  "seoSlug": "biano-muntasaf-al-layl",
+  "title": "بيانو منتصف الليل"
+ },
+ {
+  "baseSlug": "boitata",
+  "seoSlug": "boitata",
+  "title": "بويتاتا: الثعبان الناري"
+ },
+ {
+  "baseSlug": "boto-cor-de-rosa",
+  "seoSlug": "boto-cor-de-rosa",
+  "title": "بوتو كور دي روزا: الدولفين الوردي في النهر"
+ },
+ {
+  "baseSlug": "brigid-and-the-eternal-flame",
+  "seoSlug": "brigid-and-the-eternal-flame",
+  "title": "بريجيد والشعلة الأبدية"
+ },
+ {
+  "baseSlug": "bumba-meu-boi",
+  "seoSlug": "bumba-meu-boi",
+  "title": "بومبا ميو بوي: الثور الذي عاد إلى الحياة"
+ },
+ {
+  "baseSlug": "buchettino",
+  "seoSlug": "bwshytynw",
+  "title": "بوشيتينو"
+ },
+ {
+  "baseSlug": "peter-pan",
+  "seoSlug": "bytr-ban",
+  "title": "بيتر بان"
+ },
+ {
+  "baseSlug": "caipora",
+  "seoSlug": "caipora",
+  "title": "كايبورا: حارس الغابة البرّي"
+ },
+ {
+  "baseSlug": "captain-stormalong",
+  "seoSlug": "captain-stormalong",
+  "title": "الكابتن ستورمالونج: البحار العملاق"
+ },
+ {
+  "baseSlug": "cu-chulainn-the-hound-of-ulster",
+  "seoSlug": "cu-chulainn-the-hound-of-ulster",
+  "title": "كيو كولان: كلب أولستر"
+ },
+ {
+  "baseSlug": "cuca",
+  "seoSlug": "cuca",
+  "title": "كوكا: التمساح الذي لم يستطع إخافة أحد"
+ },
+ {
+  "baseSlug": "curupira",
+  "seoSlug": "curupira",
+  "title": "كوروبيرا: حارس الغابة"
+ },
+ {
+  "baseSlug": "dame-crickets-story",
+  "seoSlug": "dame-crickets-story",
+  "title": "قصة السيدة جُرادة"
+ },
+ {
+  "baseSlug": "daniel-in-the-lions-den",
+  "seoSlug": "daniel-in-the-lions-den",
+  "title": "دانيال في عرين الأسود"
+ },
+ {
+  "baseSlug": "david-and-goliath",
+  "seoSlug": "david-and-goliath",
+  "title": "داوود وجالوت"
+ },
+ {
+  "baseSlug": "david-copperfield",
+  "seoSlug": "david-copperfield",
+  "title": "ديفيد كوبرفيلد"
+ },
+ {
+  "baseSlug": "david-the-shepherd-boy",
+  "seoSlug": "david-the-shepherd-boy",
+  "title": "داود الراعي وصغيرته القيثارة"
+ },
+ {
+  "baseSlug": "little-red-riding-hood",
+  "seoSlug": "dhat-al-rda-al-ahmr",
+  "title": "ذات الرداء الأحمر"
+ },
+ {
+  "baseSlug": "goldilocks",
+  "seoSlug": "dhat-al-shar-al-dhhby-waldbba-al-thlatha",
+  "title": "ذات الشعر الذهبي والدببة الثلاثة"
+ },
+ {
+  "baseSlug": "clever-else",
+  "seoSlug": "dhkya-ilsy",
+  "title": "ذكية إلسي"
+ },
+ {
+  "baseSlug": "don-quixote-cave-of-montesinos",
+  "seoSlug": "don-quixote-cave-of-montesinos",
+  "title": "دون كيخوتي وكهف مونتيسينوس"
+ },
+ {
+  "baseSlug": "don-quixote-clavileno",
+  "seoSlug": "don-quixote-clavileno",
+  "title": "دون كيخوتي ورحلة كلافيلينو"
+ },
+ {
+  "baseSlug": "don-quixote-dulcinea",
+  "seoSlug": "don-quixote-dulcinea",
+  "title": "دون كيخوتي والأميرة دولثينيا"
+ },
+ {
+  "baseSlug": "don-quixote-enchanted-inn",
+  "seoSlug": "don-quixote-enchanted-inn",
+  "title": "دون كيخوتي والقلعة المسحورة"
+ },
+ {
+  "baseSlug": "don-quixote-helmet-of-mambrino",
+  "seoSlug": "don-quixote-helmet-of-mambrino",
+  "title": "دون كيشوت وخوذة مامبرينو"
+ },
+ {
+  "baseSlug": "don-quixote-island-of-sancho",
+  "seoSlug": "don-quixote-island-of-sancho",
+  "title": "دون كيشوت وجزيرة سانشو"
+ },
+ {
+  "baseSlug": "don-quixote-magic-potion",
+  "seoSlug": "don-quixote-magic-potion",
+  "title": "دون كيخوتي وجرعة السحر"
+ },
+ {
+  "baseSlug": "don-quixote-puppet-show",
+  "seoSlug": "don-quixote-puppet-show",
+  "title": "دون كيخوتي ومسرح الدمى لمايسترو بيدرو"
+ },
+ {
+  "baseSlug": "don-quixote-return-home",
+  "seoSlug": "don-quixote-return-home",
+  "title": "عودة دون كيخوتي إلى الوطن"
+ },
+ {
+  "baseSlug": "don-quixote-rocinante",
+  "seoSlug": "don-quixote-rocinante",
+  "title": "دون كيخوتي وروسينانتي"
+ },
+ {
+  "baseSlug": "don-quixote-sheep-army",
+  "seoSlug": "don-quixote-sheep-army",
+  "title": "دون كيشوت وجيش الأغنام"
+ },
+ {
+  "baseSlug": "don-quixote-the-fulling-mills",
+  "seoSlug": "don-quixote-the-fulling-mills",
+  "title": "دون كيشوت وأصوات الليل الغامضة"
+ },
+ {
+  "baseSlug": "don-quixote-the-lions",
+  "seoSlug": "don-quixote-the-lions",
+  "title": "دون كيخوتي والأسود"
+ },
+ {
+  "baseSlug": "don-quixote-windmills",
+  "seoSlug": "don-quixote-windmills",
+  "title": "دون كيخوتي والطواحين الهوائية"
+ },
+ {
+  "baseSlug": "edith-and-the-bees",
+  "seoSlug": "edith-and-the-bees",
+  "title": "إديث والنحل"
+ },
+ {
+  "baseSlug": "eeyore-loses-a-tail",
+  "seoSlug": "eeyore-loses-a-tail",
+  "title": "إيجور يفقد ذيله وبو يجده"
+ },
+ {
+  "baseSlug": "el-dorado",
+  "seoSlug": "el-dorado",
+  "title": "إل دورادو: الرجل الذهبي لغواتافيتا"
+ },
+ {
+  "baseSlug": "elijah-and-the-chariot-of-fire",
+  "seoSlug": "elijah-and-the-chariot-of-fire",
+  "title": "إيليا ومركبة النار"
+ },
+ {
+  "baseSlug": "emborg-and-the-animals",
+  "seoSlug": "emborg-and-the-animals",
+  "title": "إيمبورغ والحيوانات"
+ },
+ {
+  "baseSlug": "emily-of-new-moon",
+  "seoSlug": "emily-of-new-moon",
+  "title": "إميلي من القمر الجديد"
+ },
+ {
+  "baseSlug": "extracts-from-adams-diary",
+  "seoSlug": "extracts-from-adams-diary",
+  "title": "مقتطفات من مذكرات آدم"
+ },
+ {
+  "baseSlug": "the-tooth-mouse-perez",
+  "seoSlug": "faarat-al-asnan-perez",
+  "title": "فأر الأسنان: مغامرات بيريز السرية"
+ },
+ {
+  "baseSlug": "finn-maccool-and-the-giants-causeway",
+  "seoSlug": "finn-maccool-and-the-giants-causeway",
+  "title": "فين ماكول وطريق العمالقة"
+ },
+ {
+  "baseSlug": "five-children-and-it",
+  "seoSlug": "five-children-and",
+  "title": "خمسة أطفال والجني الرملي"
+ },
+ {
+  "baseSlug": "five-weeks-in-a-balloon",
+  "seoSlug": "five-weeks-in-a-balloon",
+  "title": "خمسة أسابيع في منطاد"
+ },
+ {
+  "baseSlug": "freya-and-the-brisingamen",
+  "seoSlug": "freya-and-the-brisingamen",
+  "title": "فريا وقلادة بريسينجامين"
+ },
+ {
+  "baseSlug": "from-the-earth-to-the-moon",
+  "seoSlug": "from-the-earth-to-the-moon",
+  "title": "من الأرض إلى القمر"
+ },
+ {
+  "baseSlug": "george-washington-cherry-tree",
+  "seoSlug": "george-washington-cherry-tree",
+  "title": "جورج واشنطن وشجرة الكرز"
+ },
+ {
+  "baseSlug": "bunbuku-chagama",
+  "seoSlug": "ghallayat-al-shay-al-sihriyya",
+  "title": "إبريق الشاي المحظوظ"
+ },
+ {
+  "baseSlug": "a-raven-and-a-swan",
+  "seoSlug": "ghurab-wa-baja",
+  "title": "الغراب والبجعة"
+ },
+ {
+  "baseSlug": "great-expectations",
+  "seoSlug": "great-expectations",
+  "title": "توقعات عظيمة"
+ },
+ {
+  "baseSlug": "griselda",
+  "seoSlug": "griselda",
+  "title": "غريزيلدا"
+ },
+ {
+  "baseSlug": "hamlet",
+  "seoSlug": "hamlet",
+  "title": "هاملت، أمير الدنمارك"
+ },
+ {
+  "baseSlug": "hansel-and-gretel",
+  "seoSlug": "hansel-wa-gretel",
+  "title": "هانسل وغريتل: رحلة العودة"
+ },
+ {
+  "baseSlug": "iron-hans",
+  "seoSlug": "hanz-al-hdydy",
+  "title": "هانز الحديدي"
+ },
+ {
+  "baseSlug": "hapi-and-the-gift-of-the-nile",
+  "seoSlug": "hapi-and-the-gift-of-the-nile",
+  "title": "هابي وهدية النيل"
+ },
+ {
+  "baseSlug": "the-gift-of-the-magi",
+  "seoSlug": "hdya-al-mjws",
+  "title": "هدية المجوس"
+ },
+ {
+  "baseSlug": "the-tale-of-peter-rabbit",
+  "seoSlug": "hikayat-biter-alarnab",
+  "title": "قصة الأرنب بيتر"
+ },
+ {
+  "baseSlug": "the-flopsy-bunnies",
+  "seoSlug": "hkaya-al-aranb-al-sghyra-flabsy",
+  "title": "حكاية الأرانب الصغيرة فلابسي"
+ },
+ {
+  "baseSlug": "the-pie-and-the-patty-pan",
+  "seoSlug": "hkaya-al-ftyra-wshn-al-ftair",
+  "title": "حكاية الفطيرة وصحن الفطائر"
+ },
+ {
+  "baseSlug": "mr-jeremy-fisher",
+  "seoSlug": "hkaya-al-syd-jyrymy-fyshr",
+  "title": "حكاية السيد جيريمي فيشر"
+ },
+ {
+  "baseSlug": "mrs-tiggy-winkle",
+  "seoSlug": "hkaya-al-syda-tyjy-wynkl",
+  "title": "حكاية السيدة تيجي وينكل"
+ },
+ {
+  "baseSlug": "two-bad-mice",
+  "seoSlug": "hkaya-faryn-shqyyn",
+  "title": "حكاية فأرين شقيين"
+ },
+ {
+  "baseSlug": "jemima-puddle-duck",
+  "seoSlug": "hkaya-jmyma-badl-dak",
+  "title": "حكاية جميما بادل-داك"
+ },
+ {
+  "baseSlug": "the-tale-of-samuel-whiskers",
+  "seoSlug": "hkaya-samwyl-wyskrz",
+  "title": "حكاية صامويل ويسكرز"
+ },
+ {
+  "baseSlug": "horus-and-the-battle-for-egypt",
+  "seoSlug": "horus-and-the-battle-for-egypt",
+  "title": "حورس ومعركة مصر"
+ },
+ {
+  "baseSlug": "how-odin-got-wisdom",
+  "seoSlug": "how-odin-got-wisdom",
+  "title": "كيف حصل أودين على حكمته"
+ },
+ {
+  "baseSlug": "how-the-beans-came-up",
+  "seoSlug": "how-the-beans-came-up",
+  "title": "كيف نمت حبات الفاصوليا"
+ },
+ {
+  "baseSlug": "how-the-camel-got-his-hump",
+  "seoSlug": "how-the-camel-got-his-hump",
+  "title": "كيف حصل الجمل على سنامه"
+ },
+ {
+  "baseSlug": "how-the-fairies-borrowed-the-moon",
+  "seoSlug": "how-the-fairies-borrowed-the-moon",
+  "title": "كيف استعار الجنيات القمر"
+ },
+ {
+  "baseSlug": "how-the-leopard-got-his-spots",
+  "seoSlug": "how-the-leopard-got-his-spots",
+  "title": "كيف حصل الفهد على بقعه"
+ },
+ {
+  "baseSlug": "how-the-rhinoceros-got-his-skin",
+  "seoSlug": "how-the-rhinoceros-got-his-skin",
+  "title": "كيف حصل وحيد القرن على جلده"
+ },
+ {
+  "baseSlug": "how-the-whale-got-his-throat",
+  "seoSlug": "how-the-whale-got-his-throat",
+  "title": "كيف حصل الحوت على حلقه"
+ },
+ {
+  "baseSlug": "how-west-wind-helped-dandelion",
+  "seoSlug": "how-west-wind-helped-dandelion",
+  "title": "كيف ساعدت الرياح الغربية زهرة الهندباء"
+ },
+ {
+  "baseSlug": "horatius-at-the-bridge",
+  "seoSlug": "hwrasyw-ala-al-jsr",
+  "title": "هوراسيو على الجسر"
+ },
+ {
+  "baseSlug": "the-little-mermaid",
+  "seoSlug": "hwrya-al-bhr-al-sghyra",
+  "title": "حورية البحر الصغيرة"
+ },
+ {
+  "baseSlug": "the-bundle-of-sticks",
+  "seoSlug": "hzma-al-asy",
+  "title": "حزمة العصي"
+ },
+ {
+  "baseSlug": "icarus-the-boy-who-touched-the-sun",
+  "seoSlug": "ikarus-al-sabi-alladhi-lamas-al-shams",
+  "title": "إيكاروس: الفتى الذي لمس الشمس"
+ },
+ {
+  "baseSlug": "in-search-of-the-castaways",
+  "seoSlug": "in-search-of-the-castaways",
+  "title": "البحث عن المنكوبين"
+ },
+ {
+  "baseSlug": "isis-and-osiris",
+  "seoSlug": "isis-and-osiris",
+  "title": "إيزيس وأوزوريس"
+ },
+ {
+  "baseSlug": "issun-boshi",
+  "seoSlug": "issun-boshi",
+  "title": "إيسون-بوشي (الفتى ذو البوصة الواحدة)"
+ },
+ {
+  "baseSlug": "jack-pumpkinhead-and-the-sawhorse",
+  "seoSlug": "jack-pumpkinhead-and-the-sawhorse",
+  "title": "جاك رأس اليقطينة والحصان الخشبي"
+ },
+ {
+  "baseSlug": "jacob-and-esau",
+  "seoSlug": "jacob-and-esau",
+  "title": "يعقوب وعيسو: الأخوان التوأمان"
+ },
+ {
+  "baseSlug": "jacobs-ladder",
+  "seoSlug": "jacobs-ladder",
+  "title": "سُلَّم يعقوب: حلم السماء"
+ },
+ {
+  "baseSlug": "jack-and-the-beanstalk",
+  "seoSlug": "jak-wshjra-al-faswlya",
+  "title": "جاك وشجرة الفاصولياء"
+ },
+ {
+  "baseSlug": "jason-argonauts-golden-fleece",
+  "seoSlug": "jason-wa-alarkonut-albhth-an-alswf-aldhbi",
+  "title": "جايسون والأرجونوتس: البحث عن الصوف الذهبي"
+ },
+ {
+  "baseSlug": "jesus-and-the-children",
+  "seoSlug": "jesus-and-the-children",
+  "title": "يسوع والأطفال"
+ },
+ {
+  "baseSlug": "jesus-calms-the-storm",
+  "seoSlug": "jesus-calms-the-storm",
+  "title": "يسوع يهدئ العاصفة"
+ },
+ {
+  "baseSlug": "donkeyskin",
+  "seoSlug": "jld-al-hmar",
+  "title": "جلد الحمار"
+ },
+ {
+  "baseSlug": "the-steadfast-tin-soldier",
+  "seoSlug": "jndy-al-qsdyr-al-thabt",
+  "title": "جندي القصدير الثابت"
+ },
+ {
+  "baseSlug": "john-henry",
+  "seoSlug": "john-henry",
+  "title": "جون هنري، رجل المطرقة الفولاذية"
+ },
+ {
+  "baseSlug": "johnny-appleseed",
+  "seoSlug": "johnny-appleseed",
+  "title": "جوني أبليسيد"
+ },
+ {
+  "baseSlug": "jonah-and-the-whale",
+  "seoSlug": "jonah-and-the-whale",
+  "title": "يونان والحوت"
+ },
+ {
+  "baseSlug": "josephs-coat-of-many-colors",
+  "seoSlug": "josephs-coat-of-many-colors",
+  "title": "معطف يوسف ذو الألوان الكثيرة"
+ },
+ {
+  "baseSlug": "journey-to-the-center-of-the-earth",
+  "seoSlug": "journey-to-the-center-of-the-earth",
+  "title": "رحلة إلى مركز الأرض"
+ },
+ {
+  "baseSlug": "jupiter-and-the-monkey",
+  "seoSlug": "jupiter-and-the-monkey",
+  "title": "جوبيتر والقرد"
+ },
+ {
+  "baseSlug": "fearless-giovanni",
+  "seoSlug": "jywfany-al-shjaa",
+  "title": "جيوفاني الشجاع"
+ },
+ {
+  "baseSlug": "kachi-kachi-yama",
+  "seoSlug": "kachi-kachi-yama",
+  "title": "جبل كاتشي-كاتشي"
+ },
+ {
+  "baseSlug": "kaguya-hime",
+  "seoSlug": "kaguya-hime",
+  "title": "حكاية الأميرة كاغويا"
+ },
+ {
+  "baseSlug": "as-you-like-it",
+  "seoSlug": "kama-tashaa",
+  "title": "كما تشاء"
+ },
+ {
+  "baseSlug": "keloglan",
+  "seoSlug": "keloglan",
+  "title": "كليغلان والسمكة الذهبية"
+ },
+ {
+  "baseSlug": "the-tailor-of-gloucester",
+  "seoSlug": "khyat-ghlwstr",
+  "title": "خياط غلوستر"
+ },
+ {
+  "baseSlug": "kintaro",
+  "seoSlug": "kintaro",
+  "title": "كينتارو (الولد الذهبي)"
+ },
+ {
+  "baseSlug": "clarinete-al-anochecer",
+  "seoSlug": "klarinet-al-ghurub",
+  "title": "كلارينيت الغروب"
+ },
+ {
+  "baseSlug": "omusubi-kororin",
+  "seoSlug": "kurat-al-aruz-al-mutadahrija",
+  "title": "كرة الأرز المتدحرجة"
+ },
+ {
+  "baseSlug": "noche-de-guitarra",
+  "seoSlug": "laylat-al-gitar",
+  "title": "ليلة الغيتار"
+ },
+ {
+  "baseSlug": "lazarillo-de-tormes",
+  "seoSlug": "lazarillo-de-tormes",
+  "title": "مغامرات لازاريو دي تورميس"
+ },
+ {
+  "baseSlug": "legend-of-guarana",
+  "seoSlug": "legend-of-guarana",
+  "title": "أسطورة الجوارانا"
+ },
+ {
+  "baseSlug": "legend-of-sleepy-hollow",
+  "seoSlug": "legend-of-sleepy-hollow",
+  "title": "أسطورة سليبي هولو"
+ },
+ {
+  "baseSlug": "little-gustava-and-her-animals",
+  "seoSlug": "little-gustava-and-her-animals",
+  "title": "غوستافا الصغيرة وحيواناتها"
+ },
+ {
+  "baseSlug": "loki-and-the-dwarves-treasures",
+  "seoSlug": "loki-and-the-dwarves-treasures",
+  "title": "لوكي وكنوز الأقزام"
+ },
+ {
+  "baseSlug": "the-water-of-life",
+  "seoSlug": "ma-al-hayat",
+  "title": "ماء الحياة"
+ },
+ {
+  "baseSlug": "saru-kani-gassen",
+  "seoSlug": "maarakat-al-qird-wa-al-saratan",
+  "title": "معركة القرد والسلطعون"
+ },
+ {
+  "baseSlug": "mabel-on-midsummer-day",
+  "seoSlug": "mabel-on-midsummer-day",
+  "title": "مابل في يوم منتصف الصيف"
+ },
+ {
+  "baseSlug": "macbeth",
+  "seoSlug": "macbeth",
+  "title": "ماكبث، الفارس الشجاع"
+ },
+ {
+  "baseSlug": "magic-for-marigold",
+  "seoSlug": "magic-for-marigold",
+  "title": "السحر لماريجولد"
+ },
+ {
+  "baseSlug": "the-heron",
+  "seoSlug": "malik-al-hazeen",
+  "title": "مالك الحزين"
+ },
+ {
+  "baseSlug": "malin-kundang-y-el-bate-del-karma",
+  "seoSlug": "malyn-kwndangh-wasa-al-karma",
+  "title": "مالين كوندانغ وعصا الكارما"
+ },
+ {
+  "baseSlug": "manco-capac-and-mama-ocllo",
+  "seoSlug": "manco-capac-and-mama-ocllo",
+  "title": "مانكو كاباك وماما أوكلو"
+ },
+ {
+  "baseSlug": "master-of-the-world",
+  "seoSlug": "master-of-the-world",
+  "title": "سيد العالم"
+ },
+ {
+  "baseSlug": "maya-labyrinth-of-time-mirrors",
+  "seoSlug": "maya-wmtaha-mraya-al-zmn",
+  "title": "مايا ومتاهة مرايا الزمن"
+ },
+ {
+  "baseSlug": "michael-strogoff",
+  "seoSlug": "michael-strogoff",
+  "title": "ميخائيل ستروغوف: رسول القيصر"
+ },
+ {
+  "baseSlug": "the-story-of-medusa-and-perseus-the-hero-and-the-mirror-shield",
+  "seoSlug": "midusa-wa-birsius-asatir-yunaniya",
+  "title": "قصة ميدوسا وبيرسيوس: البطل ودرع المرآة"
+ },
+ {
+  "baseSlug": "the-emperors-new-clothes",
+  "seoSlug": "mlabs-al-imbratwr-al-jdyda",
+  "title": "ملابس الإمبراطور الجديدة"
+ },
+ {
+  "baseSlug": "the-pig-king",
+  "seoSlug": "mlk-al-khnazyr",
+  "title": "ملك الخنازير"
+ },
+ {
+  "baseSlug": "momotaro",
+  "seoSlug": "momotaro-fata-al-khukh",
+  "title": "موموتارو (فتى الخوخ)"
+ },
+ {
+  "baseSlug": "moses-and-the-burning-bush",
+  "seoSlug": "moses-and-the-burning-bush",
+  "title": "موسى والعليقة المشتعلة"
+ },
+ {
+  "baseSlug": "moses-and-the-red-sea",
+  "seoSlug": "moses-and-the-red-sea",
+  "title": "موسى والبحر الأحمر"
+ },
+ {
+  "baseSlug": "mowglis-brothers",
+  "seoSlug": "mowglis-brothers",
+  "title": "إخوة ماوكلي"
+ },
+ {
+  "baseSlug": "pucks-mischief-in-the-magic-forest",
+  "seoSlug": "mqalb-bwk-fy-al-ghaba-al-shrya",
+  "title": "مقالب بوك في الغابة السحرية"
+ },
+ {
+  "baseSlug": "mr-bears-farewell-party",
+  "seoSlug": "mr-bears-farewell-party",
+  "title": "حفلة وداع السيد دب"
+ },
+ {
+  "baseSlug": "two-travelers-and-a-bear",
+  "seoSlug": "msafran-wdoub",
+  "title": "المسافران والدب"
+ },
+ {
+  "baseSlug": "the-adventures-of-maya-the-bee",
+  "seoSlug": "mughamarat-al-nahla-maya",
+  "title": "مغامرات النحلة مايا: رحلة نحلة شجاعة"
+ },
+ {
+  "baseSlug": "mulan",
+  "seoSlug": "mwlan",
+  "title": "مولان"
+ },
+ {
+  "baseSlug": "the-bremen-town-musicians",
+  "seoSlug": "mwsyqyw-mdyna-brymn",
+  "title": "موسيقيّو مدينة بريمن"
+ },
+ {
+  "baseSlug": "the-lions-share",
+  "seoSlug": "naseeb-alaasad",
+  "title": "حصة الأسد"
+ },
+ {
+  "baseSlug": "flauta-del-bosque",
+  "seoSlug": "nay-al-ghaba",
+  "title": "ناي الغابة"
+ },
+ {
+  "baseSlug": "negrinho-do-pastoreio",
+  "seoSlug": "negrinho-do-pastoreio",
+  "title": "نيجرينيو دو باستوريو: الفتى الذي يجد الأشياء المفقودة"
+ },
+ {
+  "baseSlug": "nero-at-the-bakery",
+  "seoSlug": "nero-at-the-bakery",
+  "title": "نيرو في المخبز"
+ },
+ {
+  "baseSlug": "sannen-netaro",
+  "seoSlug": "nitaro-al-fata-alladhi-nama-thalath-sanawat",
+  "title": "نيتارو، الصبي الذي نام لمدة ثلاث سنوات"
+ },
+ {
+  "baseSlug": "noahs-ark",
+  "seoSlug": "noahs-ark",
+  "title": "سفينة نوح"
+ },
+ {
+  "baseSlug": "the-sabine-women",
+  "seoSlug": "nsa-al-sabyny",
+  "title": "نساء السابيني"
+ },
+ {
+  "baseSlug": "estrellas-de-cristal",
+  "seoSlug": "nujum-billawriya",
+  "title": "نجوم بلّورية"
+ },
+ {
+  "baseSlug": "odin-and-the-ravens",
+  "seoSlug": "odin-and-the-ravens",
+  "title": "أودين والغربان"
+ },
+ {
+  "baseSlug": "odysseus-and-the-bag-of-winds",
+  "seoSlug": "odysseus-and-the-bag-of-winds",
+  "title": "أوديسيوس وكيس الرياح"
+ },
+ {
+  "baseSlug": "odysseus-and-the-sirens",
+  "seoSlug": "odysseus-and-the-sirens",
+  "title": "أوديسيوس والسيرينات"
+ },
+ {
+  "baseSlug": "odysseus-returns-to-ithaca",
+  "seoSlug": "odysseus-returns-to-ithaca",
+  "title": "عودة أوديسيوس إلى إيثاكا"
+ },
+ {
+  "baseSlug": "the-story-of-odysseus-and-the-cyclops",
+  "seoSlug": "odysseus-wa-alsiklob",
+  "title": "قصة أوديسيوس والسيكلوب: الوحش و\"لا أحد\""
+ },
+ {
+  "baseSlug": "oisin-and-the-land-of-youth",
+  "seoSlug": "oisin-and-the-land-of-youth",
+  "title": "أوسين وأرض الشباب"
+ },
+ {
+  "baseSlug": "oliver-twist",
+  "seoSlug": "oliver-twist",
+  "title": "أوليفر تويست"
+ },
+ {
+  "baseSlug": "orpheus-and-eurydice",
+  "seoSlug": "orfyous-wa-ouridis",
+  "title": "قصة أورفيوس ويوريديس: حب تحدى الموت"
+ },
+ {
+  "baseSlug": "othello",
+  "seoSlug": "othello",
+  "title": "عطيل، الجنرال الشجاع"
+ },
+ {
+  "baseSlug": "ozma-and-the-little-wizard",
+  "seoSlug": "ozma-and-the-little-wizard",
+  "title": "أوزما والساحر الصغير"
+ },
+ {
+  "baseSlug": "paul-bunyan",
+  "seoSlug": "paul-bunyan",
+  "title": "بول بنيان وبيبي الثور الأزرق"
+ },
+ {
+  "baseSlug": "pegasus-poulsson",
+  "seoSlug": "pegasus-poulsson",
+  "title": "بيغاسوس، الحصان المجنح"
+ },
+ {
+  "baseSlug": "phaethon-and-the-sun-chariot",
+  "seoSlug": "phaethon-and-the-sun-chariot",
+  "title": "فايثون وعربة الشمس"
+ },
+ {
+  "baseSlug": "piglet-meets-a-heffalump",
+  "seoSlug": "piglet-meets-a-heffalump",
+  "title": "خنزير صغير يلتقي بفيل خيالي"
+ },
+ {
+  "baseSlug": "pinocchio-and-the-shark-who-boxed",
+  "seoSlug": "pinocchio-and-tralalero-tralala-the-boxing-shark",
+  "title": "بينوكيو والقرش الملاكم"
+ },
+ {
+  "baseSlug": "pinocchio-becomes-real",
+  "seoSlug": "pinocchio-becomes-real",
+  "title": "بينوكيو يصبح صبيًا حقيقيًا"
+ },
+ {
+  "baseSlug": "pinocchio-blue-fairy",
+  "seoSlug": "pinocchio-blue-fairy",
+  "title": "الجنية الزرقاء"
+ },
+ {
+  "baseSlug": "pinocchio-donkey-transformation",
+  "seoSlug": "pinocchio-donkey-transformation",
+  "title": "تحول الحمار"
+ },
+ {
+  "baseSlug": "pinocchio-fox-and-cat",
+  "seoSlug": "pinocchio-fox-and-cat",
+  "title": "الثعلب والقط"
+ },
+ {
+  "baseSlug": "pinocchio-gepetto-workshop",
+  "seoSlug": "pinocchio-gepetto-workshop",
+  "title": "ورشة جيبيتو"
+ },
+ {
+  "baseSlug": "pinocchio-growing-nose",
+  "seoSlug": "pinocchio-growing-nose",
+  "title": "الأنف المتنامي"
+ },
+ {
+  "baseSlug": "pinocchio-inside-the-whale",
+  "seoSlug": "pinocchio-inside-the-whale",
+  "title": "داخل الحوت"
+ },
+ {
+  "baseSlug": "pinocchio-land-of-toys",
+  "seoSlug": "pinocchio-land-of-toys",
+  "title": "أرض الألعاب"
+ },
+ {
+  "baseSlug": "pinocchio-school-days",
+  "seoSlug": "pinocchio-school-days",
+  "title": "أيام المدرسة"
+ },
+ {
+  "baseSlug": "pinocchio-talking-cricket",
+  "seoSlug": "pinocchio-talking-cricket",
+  "title": "صرصار يتحدث"
+ },
+ {
+  "baseSlug": "pocahontas",
+  "seoSlug": "pocahontas",
+  "title": "بوكاهونتاس: جسر بين عالمين"
+ },
+ {
+  "baseSlug": "the-story-of-arachne",
+  "seoSlug": "qisas-arakni",
+  "title": "قصة أراكني: النسّاجة التي تحدّت الإلهة"
+ },
+ {
+  "baseSlug": "juan-sin-miedo",
+  "seoSlug": "qissat-alfata-alladhi-kharaja-liyataallam-alkhawf",
+  "title": "خوان بلا خوف"
+ },
+ {
+  "baseSlug": "echo-and-narcissus-story-greek-mythology",
+  "seoSlug": "qissat-echo-wa-narcissus-asatir",
+  "title": "قصة إيكو ونارسيسوس: حكاية الهوس والأصوات المفقودة"
+ },
+ {
+  "baseSlug": "the-phoenix-the-bird-of-fire-and-rebirth",
+  "seoSlug": "qissat-tair-al-finiqs",
+  "title": "العنقاء: طائر النار والبعث"
+ },
+ {
+  "baseSlug": "arpa-de-luna",
+  "seoSlug": "qithar-al-qamar",
+  "title": "قيثارة القمر"
+ },
+ {
+  "baseSlug": "the-story-of-achilles",
+  "seoSlug": "qsa-akhyl-al-btl-dhw-al-ayb-al-qatl",
+  "title": "قصة أخيل: البطل ذو العيب القاتل"
+ },
+ {
+  "baseSlug": "benjamin-bunny",
+  "seoSlug": "qsa-al-arnb-bnyamyn",
+  "title": "قصة الأرنب بنيامين"
+ },
+ {
+  "baseSlug": "the-story-of-the-trojan-horse-greatest-trick",
+  "seoSlug": "qsa-al-hsan-al-trwady-aadhm-khdaa-fy-al-tarykh",
+  "title": "قصة الحصان الطروادي: أعظم خدعة في التاريخ"
+ },
+ {
+  "baseSlug": "tom-thumb",
+  "seoSlug": "qsa-al-ibham-al-sghyr",
+  "title": "قصة الإبهام الصغير"
+ },
+ {
+  "baseSlug": "the-story-of-night-and-day",
+  "seoSlug": "qsa-al-lyl-walnhar-al-hsan-al-njmy",
+  "title": "قصة الليل والنهار: الحصان النجمي"
+ },
+ {
+  "baseSlug": "king-arthur-sword-in-the-stone",
+  "seoSlug": "qsa-al-mlk-arthr-al-sby-al-dhy-sysbh-mlka",
+  "title": "قصة الملك آرثر: الصبي الذي سيصبح ملكًا"
+ },
+ {
+  "baseSlug": "king-midas-golden-touch",
+  "seoSlug": "qsa-al-mlk-mydas-lana-al-lmsa-al-dhhbya",
+  "title": "قصة الملك ميداس: لعنة اللمسة الذهبية"
+ },
+ {
+  "baseSlug": "tom-kitten",
+  "seoSlug": "qsa-al-qt-twm",
+  "title": "قصة القط توم"
+ },
+ {
+  "baseSlug": "squirrel-nutkin",
+  "seoSlug": "qsa-al-snjab-nwtkyn",
+  "title": "قصة السنجاب نوتكين"
+ },
+ {
+  "baseSlug": "the-golden-apple-war",
+  "seoSlug": "qsa-al-tfaha-al-dhhbya-kyf-ashalt-thmra-hrba",
+  "title": "قصة التفاحة الذهبية: كيف أشعلت ثمرة حربًا"
+ },
+ {
+  "baseSlug": "prometheus",
+  "seoSlug": "qsa-brwmythyws-al-amlaq-al-dhy-srq-al-nar-llbshrya",
+  "title": "قصة بروميثيوس: العملاق الذي سرق النار للبشرية"
+ },
+ {
+  "baseSlug": "the-story-of-pegasus",
+  "seoSlug": "qsa-byghasws-al-hsan-al-mjnh-walbtl-bylyrwfwn",
+  "title": "قصة بيغاسوس: الحصان المجنح والبطل بيليروفون"
+ },
+ {
+  "baseSlug": "the-story-of-persephone-and-hades",
+  "seoSlug": "qsa-byrsyfwny-whadys",
+  "title": "قصة بيرسيفوني وهاديس"
+ },
+ {
+  "baseSlug": "the-story-of-hercules-the-strongest-hero",
+  "seoSlug": "qsa-hyrkwlys-al-btl-al-aqwa",
+  "title": "قصة هيركوليس: البطل الأقوى"
+ },
+ {
+  "baseSlug": "eros-and-psyche",
+  "seoSlug": "qsa-iyrws-wbsayky-astwra-hb",
+  "title": "قصة إيروس وبسايكي: أسطورة حب"
+ },
+ {
+  "baseSlug": "the-story-of-pandoras-box-curiosity-and-the-tiny-light",
+  "seoSlug": "qsa-sndwq-bandwra-al-fdwl-waldw-al-sghyr",
+  "title": "قصة صندوق باندورا: الفضول والضوء الصغير"
+ },
+ {
+  "baseSlug": "sisyphus",
+  "seoSlug": "qsa-syzyf-al-rjl-al-dhy-khda-al-alha",
+  "title": "قصة سيزيف: الرجل الذي خدع الآلهة"
+ },
+ {
+  "baseSlug": "tung-tung-sahur-pandilla-caos",
+  "seoSlug": "qsa-twngh-twngh-sahwr-wasaba-al-fwda",
+  "title": "قصة تونغ تونغ ساهور وعصابة الفوضى"
+ },
+ {
+  "baseSlug": "the-birth-of-zeus",
+  "seoSlug": "qsa-zyws-al-fta-al-dhy-hzm-al-jbabra",
+  "title": "قصة زيوس: الفتى الذي هزم الجبابرة"
+ },
+ {
+  "baseSlug": "queen-esther-saves-her-people",
+  "seoSlug": "queen-esther-saves-her-people",
+  "title": "الملكة إستير تنقذ شعبها"
+ },
+ {
+  "baseSlug": "quetzalcoatl-and-the-maize",
+  "seoSlug": "quetzalcoatl-and-the-maize",
+  "title": "كيتزالكواتل والذرة"
+ },
+ {
+  "baseSlug": "ra-and-the-sun-boat",
+  "seoSlug": "ra-and-the-sun-boat",
+  "title": "رع وقارب الشمس"
+ },
+ {
+  "baseSlug": "the-goatherd-and-the-wild-goats",
+  "seoSlug": "raei-almaeiz-walmaeiz-albari",
+  "title": "الراعي والماعز البرية"
+ },
+ {
+  "baseSlug": "ragnarok",
+  "seoSlug": "ragnarok",
+  "title": "راجناروك: نهاية الآلهة"
+ },
+ {
+  "baseSlug": "rapunzel",
+  "seoSlug": "rapunzel",
+  "title": "رابونزيل"
+ },
+ {
+  "baseSlug": "gullivers-travels-lilliput",
+  "seoSlug": "rhlat-jalyfr-jbl-al-rjl-fy-lylybwt",
+  "title": "رحلات جاليفر: جبل الرجل في ليليبوت"
+ },
+ {
+  "baseSlug": "rikki-tikki-tavi",
+  "seoSlug": "rikki-tikki-tavi",
+  "title": "ريكي-تيكي-تافي"
+ },
+ {
+  "baseSlug": "rip-van-winkle",
+  "seoSlug": "rip-van-winkle",
+  "title": "ريب فان وينكل"
+ },
+ {
+  "baseSlug": "riquet-with-the-tuft",
+  "seoSlug": "riquet-with-the-tuft",
+  "title": "ريكيه ذو الخصلة"
+ },
+ {
+  "baseSlug": "robur-the-conqueror",
+  "seoSlug": "robur-the-conqueror",
+  "title": "روبر الفاتح"
+ },
+ {
+  "baseSlug": "rumpelstiltskin",
+  "seoSlug": "rumpelstiltskin",
+  "title": "رمبلستيلتسكين: القزم السحري"
+ },
+ {
+  "baseSlug": "robin-hood-hero-of-sherwood-forest",
+  "seoSlug": "rwbn-hwd-btl-ghaba-shyrwwd",
+  "title": "روبن هود: بطل غابة شيروود"
+ },
+ {
+  "baseSlug": "romulus-and-remus",
+  "seoSlug": "rwmwlws-wrymws",
+  "title": "رومولوس وريموس"
+ },
+ {
+  "baseSlug": "romeo-and-juliet",
+  "seoSlug": "rwmyw-wjwlyyt",
+  "title": "روميو وجولييت"
+ },
+ {
+  "baseSlug": "saci-perere",
+  "seoSlug": "saci-perere",
+  "title": "ساكي-بيريريه: الفتى ذو الساق الواحدة المخادع"
+ },
+ {
+  "baseSlug": "samsons-secret-strength",
+  "seoSlug": "samsons-secret-strength",
+  "title": "قوة شمشون السرية"
+ },
+ {
+  "baseSlug": "sekhmet-and-the-red-lake",
+  "seoSlug": "sekhmet-and-the-red-lake",
+  "title": "سخمت وبحيرة الدماء الحمراء"
+ },
+ {
+  "baseSlug": "the-plane-tree",
+  "seoSlug": "shajarat-alttayira",
+  "title": "شجرة الدلب"
+ },
+ {
+  "baseSlug": "scheherazade",
+  "seoSlug": "shhrzad-wlyaly-al-alf-lyla-wlyla",
+  "title": "شهرزاد وليالي الألف ليلة وليلة"
+ },
+ {
+  "baseSlug": "the-almond-tree",
+  "seoSlug": "shjra-al-lwz",
+  "title": "شجرة اللوز"
+ },
+ {
+  "baseSlug": "sigurd-the-dragon-slayer",
+  "seoSlug": "sigurd-the-dragon-slayer",
+  "title": "سيغورد والتنين فافنير"
+ },
+ {
+  "baseSlug": "silver-blaze",
+  "seoSlug": "silver-blaze",
+  "title": "الشعلة الفضية"
+ },
+ {
+  "baseSlug": "cinderella",
+  "seoSlug": "sindirilaa",
+  "title": "سندريلا"
+ },
+ {
+  "baseSlug": "sleeping-beauty",
+  "seoSlug": "sleeping-beauty",
+  "title": "الأميرة النائمة"
+ },
+ {
+  "baseSlug": "sinbad-the-sailor",
+  "seoSlug": "sndbad-al-bhar-astwra-al-bhar-al-sbaa",
+  "title": "سندباد البحار: أسطورة البحار السبعة"
+ },
+ {
+  "baseSlug": "spring-and-her-helpers",
+  "seoSlug": "spring-and-her-helpers",
+  "title": "الربيع ومساعدوها"
+ },
+ {
+  "baseSlug": "the-theft-of-iduns-apples",
+  "seoSlug": "srqa-tfah-iydwn",
+  "title": "سرقة تفاح إيدون"
+ },
+ {
+  "baseSlug": "la-caja-de-musica",
+  "seoSlug": "sunduq-al-mousiqa",
+  "title": "صندوق الموسيقى"
+ },
+ {
+  "baseSlug": "the-donkey-master",
+  "seoSlug": "syd-al-hmar",
+  "title": "سيد الحمار"
+ },
+ {
+  "baseSlug": "belling-the-cat",
+  "seoSlug": "taaliq-al-jaras-lil-qitt",
+  "title": "تعليق الجرس على القطة"
+ },
+ {
+  "baseSlug": "tanabata",
+  "seoSlug": "tanabata",
+  "title": "تاناباتا (مهرجان النجوم)"
+ },
+ {
+  "baseSlug": "tung-tung-sahur",
+  "seoSlug": "tbl-kas-al-aalm-qsa-twngh-twngh-shwr",
+  "title": "طبل كأس العالم: قصة تونغ-تونغ سحور"
+ },
+ {
+  "baseSlug": "the-acorn-and-the-pumpkin",
+  "seoSlug": "the-acorn-and-the-pumpkin",
+  "title": "الجوزة والقرع"
+ },
+ {
+  "baseSlug": "the-adventure-of-the-blue-carbuncle",
+  "seoSlug": "the-adventure-of-the-blue-carbuncle",
+  "title": "مغامرة الكربونكل الأزرق"
+ },
+ {
+  "baseSlug": "the-adventure-of-the-dancing-men",
+  "seoSlug": "the-adventure-of-the-dancing-men",
+  "title": "مغامرة الرجال الراقصين"
+ },
+ {
+  "baseSlug": "the-adventure-of-the-empty-house",
+  "seoSlug": "the-adventure-of-the-empty-house",
+  "title": "مغامرة المنزل الفارغ"
+ },
+ {
+  "baseSlug": "the-adventure-of-the-speckled-band",
+  "seoSlug": "the-adventure-of-the-speckled-band",
+  "title": "مغامرة الفرقة المرقطّة"
+ },
+ {
+  "baseSlug": "the-adventures-of-huckleberry-finn",
+  "seoSlug": "the-adventures-of-huckleberry-finn",
+  "title": "مغامرات هاكلبيري فين"
+ },
+ {
+  "baseSlug": "the-adventures-of-tom-sawyer",
+  "seoSlug": "the-adventures-of-tom-sawyer",
+  "title": "مغامرات توم سوير"
+ },
+ {
+  "baseSlug": "the-animals-and-the-plague",
+  "seoSlug": "the-animals-and-the-plague",
+  "title": "الحيوانات والطاعون"
+ },
+ {
+  "baseSlug": "the-animals-sick-of-the-plague",
+  "seoSlug": "the-animals-sick-of-the-plague",
+  "title": "الحيوانات المريضة بالطاعون"
+ },
+ {
+  "baseSlug": "the-ass-and-his-shadow",
+  "seoSlug": "the-ass-and-his-shadow",
+  "title": "الحمار وظله"
+ },
+ {
+  "baseSlug": "the-ass-and-the-grasshoppers",
+  "seoSlug": "the-ass-and-the-grasshoppers",
+  "title": "الحمار والجراد"
+ },
+ {
+  "baseSlug": "the-ass-and-the-lap-dog",
+  "seoSlug": "the-ass-and-the-lap-dog",
+  "title": "الحمار و الكلب الصغير"
+ },
+ {
+  "baseSlug": "the-ass-and-the-load-of-salt",
+  "seoSlug": "the-ass-and-the-load-of-salt",
+  "title": "الحمار وحمولة الملح"
+ },
+ {
+  "baseSlug": "the-ass-in-the-lions-skin",
+  "seoSlug": "the-ass-in-the-lions-skin",
+  "title": "الحمار في جلد الأسد"
+ },
+ {
+  "baseSlug": "the-ass-the-fox-and-the-lion",
+  "seoSlug": "the-ass-the-fox-and-the-lion",
+  "title": "الحمار، الثعلب، والأسد"
+ },
+ {
+  "baseSlug": "the-astrologer",
+  "seoSlug": "the-astrologer",
+  "title": "عالم الفلك"
+ },
+ {
+  "baseSlug": "the-bat-and-the-weasels",
+  "seoSlug": "the-bat-and-the-weasels",
+  "title": "الخفاش والنيصات"
+ },
+ {
+  "baseSlug": "the-battle-of-life",
+  "seoSlug": "the-battle-of-life",
+  "title": "معركة الحياة"
+ },
+ {
+  "baseSlug": "the-bear-and-the-garden-lover",
+  "seoSlug": "the-bear-and-the-garden-lover",
+  "title": "الدب وعاشق الحديقة"
+ },
+ {
+  "baseSlug": "the-bees-and-wasps-and-the-hornet",
+  "seoSlug": "the-bees-and-wasps-and-the-hornet",
+  "title": "النحل والدبابير، والدبور"
+ },
+ {
+  "baseSlug": "the-beginning-of-the-armadillos",
+  "seoSlug": "the-beginning-of-the-armadillos",
+  "title": "بداية المدرعات"
+ },
+ {
+  "baseSlug": "the-birthday-of-the-infanta",
+  "seoSlug": "the-birthday-of-the-infanta",
+  "title": "عيد ميلاد الأميرة الصغيرة"
+ },
+ {
+  "baseSlug": "the-blue-bird",
+  "seoSlug": "the-blue-bird",
+  "title": "الطائر الأزرق"
+ },
+ {
+  "baseSlug": "the-book-of-dragons",
+  "seoSlug": "the-book-of-dragons",
+  "title": "كتاب التنانين"
+ },
+ {
+  "baseSlug": "the-boy-and-the-nettle",
+  "seoSlug": "the-boy-and-the-nettle",
+  "title": "الولد والقراص"
+ },
+ {
+  "baseSlug": "the-boy-who-cried-wolf",
+  "seoSlug": "the-boy-who-cried-wolf",
+  "title": "The Boy Who Cried Wolf"
+ },
+ {
+  "baseSlug": "the-bull-and-the-goat",
+  "seoSlug": "the-bull-and-the-goat",
+  "title": "الثور والماعز"
+ },
+ {
+  "baseSlug": "the-cat-and-the-fox",
+  "seoSlug": "the-cat-and-the-fox",
+  "title": "القطة والثعلب"
+ },
+ {
+  "baseSlug": "the-cat-and-the-old-rat",
+  "seoSlug": "the-cat-and-the-old-rat",
+  "title": "القط والفأر العجوز"
+ },
+ {
+  "baseSlug": "the-cat-that-walked-by-himself",
+  "seoSlug": "the-cat-that-walked-by-himself",
+  "title": "القط الذي يمشي بمفرده"
+ },
+ {
+  "baseSlug": "the-cat-the-weasel-and-the-rabbit",
+  "seoSlug": "the-cat-the-weasel-and-the-rabbit",
+  "title": "القطة، ابن عرس، والأرنب"
+ },
+ {
+  "baseSlug": "the-celebrated-jumping-frog",
+  "seoSlug": "the-celebrated-jumping-frog",
+  "title": "الضفدع القافز المشهور"
+ },
+ {
+  "baseSlug": "the-children-of-lir",
+  "seoSlug": "the-children-of-lir",
+  "title": "أطفال لير"
+ },
+ {
+  "baseSlug": "the-chimes",
+  "seoSlug": "the-chimes",
+  "title": "الأجراس"
+ },
+ {
+  "baseSlug": "the-coach-and-the-fly",
+  "seoSlug": "the-coach-and-the-fly",
+  "title": "العربة والذبابة"
+ },
+ {
+  "baseSlug": "the-cobbler-and-the-financier",
+  "seoSlug": "the-cobbler-and-the-financier",
+  "title": "الإسكافي والمالي"
+ },
+ {
+  "baseSlug": "the-cowardly-lion-and-the-hungry-tiger",
+  "seoSlug": "the-cowardly-lion-and-the-hungry-tiger",
+  "title": "الأسد الجبان والنمر الجائع"
+ },
+ {
+  "baseSlug": "the-creation-of-the-world-egypt",
+  "seoSlug": "the-creation-of-the-world-egypt",
+  "title": "خلق العالم"
+ },
+ {
+  "baseSlug": "the-creation-of-the-world-norse",
+  "seoSlug": "the-creation-of-the-world-norse",
+  "title": "كيف تم خلق العالم النورسي"
+ },
+ {
+  "baseSlug": "the-creation-story",
+  "seoSlug": "the-creation-story",
+  "title": "قصة الخلق"
+ },
+ {
+  "baseSlug": "the-cricket-on-the-hearth",
+  "seoSlug": "the-cricket-on-the-hearth",
+  "title": "الصرصور على الموقد"
+ },
+ {
+  "baseSlug": "the-dagdas-magic-harp",
+  "seoSlug": "the-dagdas-magic-harp",
+  "title": "القيثارة السحرية لداجدا"
+ },
+ {
+  "baseSlug": "the-dairymaid-and-the-pot-of-milk",
+  "seoSlug": "the-dairymaid-and-the-pot-of-milk",
+  "title": "الخادمة وحوض الحليب"
+ },
+ {
+  "baseSlug": "the-devoted-friend",
+  "seoSlug": "the-devoted-friend",
+  "title": "الصديق الوفي"
+ },
+ {
+  "baseSlug": "the-discontented-pendulum",
+  "seoSlug": "the-discontented-pendulum",
+  "title": "البندول غير الراضي"
+ },
+ {
+  "baseSlug": "the-eagle-and-the-kite",
+  "seoSlug": "the-eagle-and-the-kite",
+  "title": "النسر والطيار"
+ },
+ {
+  "baseSlug": "the-easter-story",
+  "seoSlug": "the-easter-story",
+  "title": "قصة عيد الفصح"
+ },
+ {
+  "baseSlug": "the-eatyoup",
+  "seoSlug": "the-eatyoup",
+  "title": "الآكلك"
+ },
+ {
+  "baseSlug": "the-enchanted-castle",
+  "seoSlug": "the-enchanted-castle",
+  "title": "القلعة المسحورة"
+ },
+ {
+  "baseSlug": "the-fairies-and-the-dandelion",
+  "seoSlug": "the-fairies-and-the-dandelion",
+  "title": "الجنيات ونبتة الهندباء"
+ },
+ {
+  "baseSlug": "the-fairy-mound-and-the-stolen-child",
+  "seoSlug": "the-fairy-mound-and-the-stolen-child",
+  "title": "تل الجنيات والطفل المسروق"
+ },
+ {
+  "baseSlug": "the-farmer-and-his-sons",
+  "seoSlug": "the-farmer-and-his-sons",
+  "title": "الفلاح وأبناؤه"
+ },
+ {
+  "baseSlug": "the-fighting-cocks-and-the-eagle",
+  "seoSlug": "the-fighting-cocks-and-the-eagle",
+  "title": "الديوك المقاتلة والنسر"
+ },
+ {
+  "baseSlug": "the-final-problem",
+  "seoSlug": "the-final-problem",
+  "title": "المشكلة النهائية"
+ },
+ {
+  "baseSlug": "the-first-christmas",
+  "seoSlug": "the-first-christmas",
+  "title": "عيد الميلاد الأول"
+ },
+ {
+  "baseSlug": "the-foolish-wishes",
+  "seoSlug": "the-foolish-wishes",
+  "title": "الأماني الحمقاء"
+ },
+ {
+  "baseSlug": "the-forest-and-the-woodsman",
+  "seoSlug": "the-forest-and-the-woodsman",
+  "title": "الغابة والحطاب"
+ },
+ {
+  "baseSlug": "the-four-apple-trees",
+  "seoSlug": "the-four-apple-trees",
+  "title": "أشجار التفاح الأربعة"
+ },
+ {
+  "baseSlug": "the-fox-and-the-crab",
+  "seoSlug": "the-fox-and-the-crab",
+  "title": "الثعلب والسلطعون"
+ },
+ {
+  "baseSlug": "the-fox-and-the-crow",
+  "seoSlug": "the-fox-and-the-crow",
+  "title": "الثعلب والغُراب"
+ },
+ {
+  "baseSlug": "the-fox-and-the-goat",
+  "seoSlug": "the-fox-and-the-goat",
+  "title": "الثعلب والماعز"
+ },
+ {
+  "baseSlug": "the-fox-and-the-hedgehog",
+  "seoSlug": "the-fox-and-the-hedgehog",
+  "title": "الثعلب والقنفذ"
+ },
+ {
+  "baseSlug": "the-fox-and-the-monkey",
+  "seoSlug": "the-fox-and-the-monkey",
+  "title": "الثعلب والقرد"
+ },
+ {
+  "baseSlug": "the-fox-and-the-pheasants",
+  "seoSlug": "the-fox-and-the-pheasants",
+  "title": "الثعلب والحجل"
+ },
+ {
+  "baseSlug": "the-frogs-and-the-fairies",
+  "seoSlug": "the-frogs-and-the-fairies",
+  "title": "الضفادع والجنيات"
+ },
+ {
+  "baseSlug": "the-frogs-who-wished-for-a-king",
+  "seoSlug": "the-frogs-who-wished-for-a-king",
+  "title": "الضفادع التي تمنّت ملكًا"
+ },
+ {
+  "baseSlug": "the-gingerbread-man",
+  "seoSlug": "the-gingerbread-man",
+  "title": "رجل خبز الزنجبيل"
+ },
+ {
+  "baseSlug": "the-girl-with-the-rose-red-slippers",
+  "seoSlug": "the-girl-with-the-rose-red-slippers",
+  "title": "الفتاة ذات النعال الحمراء الوردية"
+ },
+ {
+  "baseSlug": "the-goal-that-touched-the-sky",
+  "seoSlug": "the-goal-that-touched-the-sky",
+  "title": "الهدف الذي لمس السماء"
+ },
+ {
+  "baseSlug": "the-goatherd-and-the-goat",
+  "seoSlug": "the-goatherd-and-the-goat",
+  "title": "راعى الماعز والماعزة"
+ },
+ {
+  "baseSlug": "the-goblins-feast",
+  "seoSlug": "the-goblins-feast",
+  "title": "وليمة العفاريت"
+ },
+ {
+  "baseSlug": "the-golden-egg",
+  "seoSlug": "the-golden-egg",
+  "title": "البيضة الذهبية"
+ },
+ {
+  "baseSlug": "the-good-sea-monster",
+  "seoSlug": "the-good-sea-monster",
+  "title": "الوحش البحري الطيب"
+ },
+ {
+  "baseSlug": "the-good-shepherd",
+  "seoSlug": "the-good-shepherd",
+  "title": "الراعي الصالح"
+ },
+ {
+  "baseSlug": "the-goose-and-the-golden-egg",
+  "seoSlug": "the-goose-and-the-golden-egg",
+  "title": "الإوزة و البيضة الذهبية"
+ },
+ {
+  "baseSlug": "the-haunted-man",
+  "seoSlug": "the-haunted-man",
+  "title": "الرجل المسكون"
+ },
+ {
+  "baseSlug": "the-horse-and-the-ass",
+  "seoSlug": "the-horse-and-the-ass",
+  "title": "الحصان والحمار"
+ },
+ {
+  "baseSlug": "the-hound-of-the-baskervilles",
+  "seoSlug": "the-hound-of-the-baskervilles",
+  "title": "كلب عائلة باسكرفيل"
+ },
+ {
+  "baseSlug": "the-house-on-the-rock",
+  "seoSlug": "the-house-on-the-rock",
+  "title": "البيت على الصخرة"
+ },
+ {
+  "baseSlug": "the-judgment-of-solomon",
+  "seoSlug": "the-judgment-of-solomon",
+  "title": "حكم سليمان"
+ },
+ {
+  "baseSlug": "the-legend-of-iara",
+  "seoSlug": "the-legend-of-iara",
+  "title": "أسطورة يارا: حورية الأمازون"
+ },
+ {
+  "baseSlug": "the-legend-of-nanduti",
+  "seoSlug": "the-legend-of-nanduti",
+  "title": "أسطورة نسيج ناندوتي"
+ },
+ {
+  "baseSlug": "the-legend-of-yerba-mate",
+  "seoSlug": "the-legend-of-yerba-mate",
+  "title": "أسطورة يربا ماتيه"
+ },
+ {
+  "baseSlug": "the-lion-the-ass-and-the-fox",
+  "seoSlug": "the-lion-the-ass-and-the-fox",
+  "title": "الأسد، الحمار، والثعلب"
+ },
+ {
+  "baseSlug": "the-little-plant",
+  "seoSlug": "the-little-plant",
+  "title": "النبتة الصغيرة"
+ },
+ {
+  "baseSlug": "the-little-red-hen",
+  "seoSlug": "the-little-red-hen",
+  "title": "الدجاجة الحمراء الصغيرة"
+ },
+ {
+  "baseSlug": "the-loaves-and-fishes",
+  "seoSlug": "the-loaves-and-fishes",
+  "title": "الخبز والسمك"
+ },
+ {
+  "baseSlug": "the-loch-ness-monster",
+  "seoSlug": "the-loch-ness-monster",
+  "title": "وحش بحيرة لوخ نيس"
+ },
+ {
+  "baseSlug": "the-lost-coin",
+  "seoSlug": "the-lost-coin",
+  "title": "العملة المفقودة"
+ },
+ {
+  "baseSlug": "the-lost-sheep",
+  "seoSlug": "the-lost-sheep",
+  "title": "الخروف الضائع"
+ },
+ {
+  "baseSlug": "the-lost-star",
+  "seoSlug": "the-lost-star",
+  "title": "النجم الضائع"
+ },
+ {
+  "baseSlug": "the-lost-world",
+  "seoSlug": "the-lost-world",
+  "title": "العالم المفقود"
+ },
+ {
+  "baseSlug": "the-magic-fishbone",
+  "seoSlug": "the-magic-fishbone",
+  "title": "عظمة السمكة السحرية"
+ },
+ {
+  "baseSlug": "the-man-and-the-lion",
+  "seoSlug": "the-man-and-the-lion",
+  "title": "الرجل والأسد"
+ },
+ {
+  "baseSlug": "the-meeting-of-the-winds",
+  "seoSlug": "the-meeting-of-the-winds",
+  "title": "لقاء الرياح"
+ },
+ {
+  "baseSlug": "the-miller-his-son-and-the-ass",
+  "seoSlug": "the-miller-his-son-and-the-ass",
+  "title": "الطاحونة، ابنه، والحمار"
+ },
+ {
+  "baseSlug": "the-million-pound-bank-note",
+  "seoSlug": "the-million-pound-bank-note",
+  "title": "الورقة النقدية بقيمة مليون جنيه"
+ },
+ {
+  "baseSlug": "the-miraculous-catch-of-fish",
+  "seoSlug": "the-miraculous-catch-of-fish",
+  "title": "الصيد العجيب للأسماك"
+ },
+ {
+  "baseSlug": "the-mole-and-his-mother",
+  "seoSlug": "the-mole-and-his-mother",
+  "title": "الخفاش وأمه"
+ },
+ {
+  "baseSlug": "the-monkey-and-the-crocodile",
+  "seoSlug": "the-monkey-and-the-crocodile",
+  "title": "القرد والتمساح"
+ },
+ {
+  "baseSlug": "the-mother-and-the-wolf",
+  "seoSlug": "the-mother-and-the-wolf",
+  "title": "الأم والذئب"
+ },
+ {
+  "baseSlug": "the-mule",
+  "seoSlug": "the-mule",
+  "title": "الجحش"
+ },
+ {
+  "baseSlug": "the-mysterious-island",
+  "seoSlug": "the-mysterious-island",
+  "title": "الجزيرة الغامضة"
+ },
+ {
+  "baseSlug": "the-night-before-christmas",
+  "seoSlug": "the-night-before-christmas",
+  "title": "ليلة قبل عيد الميلاد"
+ },
+ {
+  "baseSlug": "the-old-lion-and-the-fox",
+  "seoSlug": "the-old-lion-and-the-fox",
+  "title": "الأسد العجوز والثعلب"
+ },
+ {
+  "baseSlug": "the-old-man-and-the-three-young-men",
+  "seoSlug": "the-old-man-and-the-three-young-men",
+  "title": "الشيخ والشبان الثلاثة"
+ },
+ {
+  "baseSlug": "the-owl-and-the-grasshopper",
+  "seoSlug": "the-owl-and-the-grasshopper",
+  "title": "البومة والجرادة"
+ },
+ {
+  "baseSlug": "the-parable-of-the-sower",
+  "seoSlug": "the-parable-of-the-sower",
+  "title": "مثل الزارع"
+ },
+ {
+  "baseSlug": "the-parable-of-the-talents",
+  "seoSlug": "the-parable-of-the-talents",
+  "title": "مثل المواهب"
+ },
+ {
+  "baseSlug": "the-phoenix-and-the-carpet",
+  "seoSlug": "the-phoenix-and-the-carpet",
+  "title": "العنقاء والسجادة"
+ },
+ {
+  "baseSlug": "the-plant-household",
+  "seoSlug": "the-plant-household",
+  "title": "أسرة النبات"
+ },
+ {
+  "baseSlug": "the-porcupine-and-the-snakes",
+  "seoSlug": "the-porcupine-and-the-snakes",
+  "title": "القنفذ والثعابين"
+ },
+ {
+  "baseSlug": "the-power-of-fables",
+  "seoSlug": "the-power-of-fables",
+  "title": "قوة الحكايات"
+ },
+ {
+  "baseSlug": "the-prince-and-the-pauper",
+  "seoSlug": "the-prince-and-the-pauper",
+  "title": "الأمير والفقير"
+ },
+ {
+  "baseSlug": "the-prince-and-the-sphinx",
+  "seoSlug": "the-prince-and-the-sphinx",
+  "title": "الأمير وأبو الهول"
+ },
+ {
+  "baseSlug": "the-prodigal-son",
+  "seoSlug": "the-prodigal-son",
+  "title": "الابن الضال"
+ },
+ {
+  "baseSlug": "the-quack-toad",
+  "seoSlug": "the-quack-toad",
+  "title": "الضفدع النقيق"
+ },
+ {
+  "baseSlug": "the-queen-of-the-sea",
+  "seoSlug": "the-queen-of-the-sea",
+  "title": "ملكة البحر"
+ },
+ {
+  "baseSlug": "the-railway-children",
+  "seoSlug": "the-railway-children",
+  "title": "أطفال السكة الحديد"
+ },
+ {
+  "baseSlug": "the-rain-elves",
+  "seoSlug": "the-rain-elves",
+  "title": "جنّيات المطر"
+ },
+ {
+  "baseSlug": "the-red-headed-league",
+  "seoSlug": "the-red-headed-league",
+  "title": "عصبة ذوي الشعر الأحمر"
+ },
+ {
+  "baseSlug": "the-revenge-of-the-fireflies",
+  "seoSlug": "the-revenge-of-the-fireflies",
+  "title": "انتقام اليراعات"
+ },
+ {
+  "baseSlug": "the-revenge-of-the-gnomes",
+  "seoSlug": "the-revenge-of-the-gnomes",
+  "title": "انتقام الأقزام"
+ },
+ {
+  "baseSlug": "the-salmon-of-knowledge",
+  "seoSlug": "the-salmon-of-knowledge",
+  "title": "سمكة السلمون الحكيمة"
+ },
+ {
+  "baseSlug": "the-scarecrow-and-the-tin-woodman",
+  "seoSlug": "the-scarecrow-and-the-tin-woodman",
+  "title": "الفزاعة ورجل الصفيح"
+ },
+ {
+  "baseSlug": "the-sculptor-and-the-statue",
+  "seoSlug": "the-sculptor-and-the-statue",
+  "title": "النحات وتمثال جوبيتر"
+ },
+ {
+  "baseSlug": "the-selkie-and-the-fisherman",
+  "seoSlug": "the-selkie-and-the-fisherman",
+  "title": "السلقي والصياد"
+ },
+ {
+  "baseSlug": "the-serpent-and-the-eagle",
+  "seoSlug": "the-serpent-and-the-eagle",
+  "title": "الثعبان والنسر"
+ },
+ {
+  "baseSlug": "the-shepherd-and-the-lion",
+  "seoSlug": "the-shepherd-and-the-lion",
+  "title": "الراعي والأسد"
+ },
+ {
+  "baseSlug": "the-shipwrecked-sailor",
+  "seoSlug": "the-shipwrecked-sailor",
+  "title": "البحار الغريق"
+ },
+ {
+  "baseSlug": "the-sick-stag",
+  "seoSlug": "the-sick-stag",
+  "title": "الأيل المريض"
+ },
+ {
+  "baseSlug": "the-six-who-went-far",
+  "seoSlug": "the-six-who-went-far",
+  "title": "الستة الذين ذهبوا بعيدًا في العالم"
+ },
+ {
+  "baseSlug": "the-sleeping-apple",
+  "seoSlug": "the-sleeping-apple",
+  "title": "التفاحة النائمة"
+ },
+ {
+  "baseSlug": "the-snow-queen",
+  "seoSlug": "the-snow-queen",
+  "title": "ملكة الثلج"
+ },
+ {
+  "baseSlug": "the-stag-the-sheep-and-the-wolf",
+  "seoSlug": "the-stag-the-sheep-and-the-wolf",
+  "title": "الأيّل، الخروف، والذئب"
+ },
+ {
+  "baseSlug": "the-stolen-white-elephant",
+  "seoSlug": "the-stolen-white-elephant",
+  "title": "الفيل الأبيض المسروق"
+ },
+ {
+  "baseSlug": "the-story-girl",
+  "seoSlug": "the-story-girl",
+  "title": "فتاة الحكايات"
+ },
+ {
+  "baseSlug": "the-story-of-lazarus",
+  "seoSlug": "the-story-of-lazarus",
+  "title": "قصة لعازر"
+ },
+ {
+  "baseSlug": "the-story-of-the-treasure-seekers",
+  "seoSlug": "the-story-of-the-treasure-seekers",
+  "title": "قصة الباحثين عن الكنز"
+ },
+ {
+  "baseSlug": "the-swallow-and-the-crow",
+  "seoSlug": "the-swallow-and-the-crow",
+  "title": "السنونو والغُراب"
+ },
+ {
+  "baseSlug": "the-tale-of-sinuhe",
+  "seoSlug": "the-tale-of-sinuhe",
+  "title": "قصة سنوحي"
+ },
+ {
+  "baseSlug": "the-taming-of-the-shrew",
+  "seoSlug": "the-taming-of-the-shrew",
+  "title": "ترويض النمرة"
+ },
+ {
+  "baseSlug": "the-ten-commandments",
+  "seoSlug": "the-ten-commandments",
+  "title": "الوصايا العشر: جبل النار"
+ },
+ {
+  "baseSlug": "the-three-billy-goats-gruff",
+  "seoSlug": "the-three-billy-goats-gruff",
+  "title": "الماعز الثلاثة الشجعان"
+ },
+ {
+  "baseSlug": "the-tinderbox",
+  "seoSlug": "the-tinderbox",
+  "title": "صندوق الثقاب السحري"
+ },
+ {
+  "baseSlug": "the-tower-of-babel",
+  "seoSlug": "the-tower-of-babel",
+  "title": "برج بابل"
+ },
+ {
+  "baseSlug": "the-trailing-arbutus",
+  "seoSlug": "the-trailing-arbutus",
+  "title": "زهرة الأرابوتس"
+ },
+ {
+  "baseSlug": "the-travelers-and-the-sea",
+  "seoSlug": "the-travelers-and-the-sea",
+  "title": "المسافرون والبحر"
+ },
+ {
+  "baseSlug": "the-tree-poulsson",
+  "seoSlug": "the-tree-poulsson",
+  "title": "الشجرة"
+ },
+ {
+  "baseSlug": "the-two-friends",
+  "seoSlug": "the-two-friends",
+  "title": "الصديقان"
+ },
+ {
+  "baseSlug": "the-two-pigeons",
+  "seoSlug": "the-two-pigeons",
+  "title": "الحمامتان"
+ },
+ {
+  "baseSlug": "the-two-pots",
+  "seoSlug": "the-two-pots",
+  "title": "الإناءان"
+ },
+ {
+  "baseSlug": "the-vain-jackdaw",
+  "seoSlug": "the-vain-jackdaw",
+  "title": "الغراب المغرور وريش الطاووس المستعار"
+ },
+ {
+  "baseSlug": "the-valkyries",
+  "seoSlug": "the-valkyries",
+  "title": "الفالكيريات وفالهالا"
+ },
+ {
+  "baseSlug": "the-velveteen-rabbit",
+  "seoSlug": "the-velveteen-rabbit",
+  "title": "الأرنب المخملي"
+ },
+ {
+  "baseSlug": "the-voyage-of-bran",
+  "seoSlug": "the-voyage-of-bran",
+  "title": "رحلة بران"
+ },
+ {
+  "baseSlug": "the-war-prayer",
+  "seoSlug": "the-war-prayer",
+  "title": "صلاة الحرب"
+ },
+ {
+  "baseSlug": "the-water-bloom",
+  "seoSlug": "the-water-bloom",
+  "title": "زهرة الماء"
+ },
+ {
+  "baseSlug": "the-wedding-at-cana",
+  "seoSlug": "the-wedding-at-cana",
+  "title": "عرس قانا"
+ },
+ {
+  "baseSlug": "the-white-cadejo",
+  "seoSlug": "the-white-cadejo",
+  "title": "الكديو الأبيض"
+ },
+ {
+  "baseSlug": "the-widows-offering",
+  "seoSlug": "the-widows-offering",
+  "title": "عطاء الأرملة"
+ },
+ {
+  "baseSlug": "the-wild-boar-and-the-fox",
+  "seoSlug": "the-wild-boar-and-the-fox",
+  "title": "الخنزير البري والثعلب"
+ },
+ {
+  "baseSlug": "the-wind-and-the-sun-poulsson",
+  "seoSlug": "the-wind-and-the-sun-poulsson",
+  "title": "الريح والشمس"
+ },
+ {
+  "baseSlug": "the-winters-tale",
+  "seoSlug": "the-winters-tale",
+  "title": "حكاية الشتاء"
+ },
+ {
+  "baseSlug": "the-wise-old-gander",
+  "seoSlug": "the-wise-old-gander",
+  "title": "الإوزة الحكيمة العجوز"
+ },
+ {
+  "baseSlug": "the-wolf-and-his-shadow",
+  "seoSlug": "the-wolf-and-his-shadow",
+  "title": "الذئب وظله"
+ },
+ {
+  "baseSlug": "the-wolf-and-the-lean-dog",
+  "seoSlug": "the-wolf-and-the-lean-dog",
+  "title": "الذئب والكلب النحيف"
+ },
+ {
+  "baseSlug": "the-wolf-and-the-lion",
+  "seoSlug": "the-wolf-and-the-lion",
+  "title": "الذئب والأسد"
+ },
+ {
+  "baseSlug": "the-wolf-the-kid-and-the-goat",
+  "seoSlug": "the-wolf-the-kid-and-the-goat",
+  "title": "الذئب، الجدي، والماعز"
+ },
+ {
+  "baseSlug": "the-wolves-and-the-sheep",
+  "seoSlug": "the-wolves-and-the-sheep",
+  "title": "الذئاب والأغنام"
+ },
+ {
+  "baseSlug": "theseus-and-the-minotaur-terror-in-the-labyrinth",
+  "seoSlug": "thisiyus-wal-minotaur-asatir-yunaniya",
+  "title": "ثيسيوس والمينوتور: رعب في المتاهة"
+ },
+ {
+  "baseSlug": "thoth-and-the-gift-of-writing",
+  "seoSlug": "thoth-and-the-gift-of-writing",
+  "title": "تحوت وهدية الكتابة"
+ },
+ {
+  "baseSlug": "three-bullocks-and-a-lion",
+  "seoSlug": "three-bullocks-and-a-lion",
+  "title": "ثلاثة ثيران وأسد"
+ },
+ {
+  "baseSlug": "thumbelina",
+  "seoSlug": "thumbelina",
+  "title": "إبهام الصغيرة"
+ },
+ {
+  "baseSlug": "thor-and-the-giants",
+  "seoSlug": "thwr-walamalqa",
+  "title": "ثور والعمالقة"
+ },
+ {
+  "baseSlug": "elephant-child",
+  "seoSlug": "tifl-al-fil",
+  "title": "طفل الفيل"
+ },
+ {
+  "baseSlug": "tiktok-and-the-nome-king",
+  "seoSlug": "tiktok-and-the-nome-king",
+  "title": "تيكتوك وملك النوم"
+ },
+ {
+  "baseSlug": "toads-and-diamonds",
+  "seoSlug": "toads-and-diamonds",
+  "title": "الضفادع والماس"
+ },
+ {
+  "baseSlug": "tom-sawyer-detective",
+  "seoSlug": "tom-sawyer-detective",
+  "title": "توم سوير، المحقق"
+ },
+ {
+  "baseSlug": "toomai-of-the-elephants",
+  "seoSlug": "toomai-of-the-elephants",
+  "title": "توماي الصغير والفيلة"
+ },
+ {
+  "baseSlug": "the-binding-of-fenrir",
+  "seoSlug": "tqyyd-fnryr",
+  "title": "تقييد فنرير"
+ },
+ {
+  "baseSlug": "twelfth-night",
+  "seoSlug": "twelfth-night",
+  "title": "الليلة الثانية عشرة"
+ },
+ {
+  "baseSlug": "twenty-thousand-leagues-under-the-sea",
+  "seoSlug": "twenty-thousand-leagues-under-the-sea",
+  "title": "عشرون ألف فرسخ تحت البحر"
+ },
+ {
+  "baseSlug": "timun-mas-y-el-entrenador-de-madera",
+  "seoSlug": "tymwn-mas-walmdrb-al-khshby",
+  "title": "تيمون ماس والمدرب الخشبي"
+ },
+ {
+  "baseSlug": "urashima-taro",
+  "seoSlug": "urashima-taro",
+  "title": "أوراشيما تارو"
+ },
+ {
+  "baseSlug": "the-mouses-wedding",
+  "seoSlug": "urs-al-far",
+  "title": "زفاف الفأر"
+ },
+ {
+  "baseSlug": "vitoria-regia",
+  "seoSlug": "vitoria-regia",
+  "title": "فيكتوريا ريجيا: النجمة التي أصبحت زهرة"
+ },
+ {
+  "baseSlug": "walking-on-water",
+  "seoSlug": "walking-on-water",
+  "title": "المشي على الماء"
+ },
+ {
+  "baseSlug": "what-the-clock-told-dolly",
+  "seoSlug": "what-the-clock-told-dolly",
+  "title": "ما قالته الساعة لدولي"
+ },
+ {
+  "baseSlug": "white-fang",
+  "seoSlug": "white-fang",
+  "title": "الناب الأبيض"
+ },
+ {
+  "baseSlug": "winnie-the-pooh-honey-trap",
+  "seoSlug": "wini-aldubdub-wafkh-al-asal",
+  "title": "ويني ذا بوه وفخ العسل: قصة عن ضغطة محكمة"
+ },
+ {
+  "baseSlug": "winnie-the-pooh",
+  "seoSlug": "wyny-al-dbdwb",
+  "title": "ويني الدبدوب"
+ },
+ {
+  "baseSlug": "yamata-no-orochi",
+  "seoSlug": "yamata-no-orochi",
+  "title": "ياماتا نو أوروتشي (الثعبان ذو الرؤوس الثمانية)"
+ },
+ {
+  "baseSlug": "yggdrasil-the-world-tree",
+  "seoSlug": "yggdrasil-the-world-tree",
+  "title": "يغدراسيل: العوالم التسعة"
+ },
+ {
+  "baseSlug": "faithful-johannes",
+  "seoSlug": "ywhans-al-wfy",
+  "title": "يوهانس الوفي"
+ },
+ {
+  "baseSlug": "zacchaeus-the-tax-collector",
+  "seoSlug": "zacchaeus-the-tax-collector",
+  "title": "زكّا جابي الضرائب"
+ },
+ {
+  "baseSlug": "the-crane-wife",
+  "seoSlug": "zawjat-al-kurki",
+  "title": "زوجة الكركي"
+ }
+]

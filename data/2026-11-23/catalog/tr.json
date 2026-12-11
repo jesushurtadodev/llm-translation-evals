@@ -1,0 +1,3067 @@
+[
+ {
+  "baseSlug": "the-man-and-the-lion",
+  "seoSlug": "adam-aslan",
+  "title": "Adam & Aslan"
+ },
+ {
+  "baseSlug": "the-man-and-the-satyr",
+  "seoSlug": "adam-ve-satir",
+  "title": "Adam ve Satir"
+ },
+ {
+  "baseSlug": "adam-and-eve-in-the-garden",
+  "seoSlug": "adem-ve-havvanin-cennet-bahcesinde",
+  "title": "Adem ve Havva'nın Cennet Bahçesi'nde"
+ },
+ {
+  "baseSlug": "extracts-from-adams-diary",
+  "seoSlug": "ademin-gunlugunden-alintilar",
+  "title": "Adem'in Günlüğünden Alıntılar"
+ },
+ {
+  "baseSlug": "the-tree-poulsson",
+  "seoSlug": "agac",
+  "title": "Ağaç"
+ },
+ {
+  "baseSlug": "clever-else",
+  "seoSlug": "akilli-else",
+  "title": "Akıllı Else"
+ },
+ {
+  "baseSlug": "clarinete-al-anochecer",
+  "seoSlug": "alacakaranlikta-klarnet",
+  "title": "Alacakaranlıkta klarnet"
+ },
+ {
+  "baseSlug": "aladdin",
+  "seoSlug": "aladdin-ve-sihirli-lamba",
+  "title": "Aladdin ve Sihirli Lamba"
+ },
+ {
+  "baseSlug": "ali-baba",
+  "seoSlug": "ali-baba-ve-kirk-haramiler",
+  "title": "Ali Baba ve Kırk Haramiler"
+ },
+ {
+  "baseSlug": "the-golden-apple-war",
+  "seoSlug": "altin-elmanin-hikayesi-bir-meyve-nasil-savas-baslatti",
+  "title": "Altın Elmanın Hikayesi: Bir Meyve Nasıl Savaş Başlattı"
+ },
+ {
+  "baseSlug": "the-golden-goose",
+  "seoSlug": "altin-kaz",
+  "title": "Altın Kaz"
+ },
+ {
+  "baseSlug": "the-golden-bird",
+  "seoSlug": "altin-kus",
+  "title": "Altın Kuş"
+ },
+ {
+  "baseSlug": "goldilocks",
+  "seoSlug": "altin-sacli-kiz-ve-uc-ayi",
+  "title": "Altın Saçlı Kız ve Üç Ayı"
+ },
+ {
+  "baseSlug": "the-golden-egg",
+  "seoSlug": "altin-yumurta",
+  "title": "Altın Yumurta"
+ },
+ {
+  "baseSlug": "anansi-and-the-sky-gods-stories",
+  "seoSlug": "anansi-ve-gokyuzu-tanrisinin-hikayeleri",
+  "title": "Anansi ve Gökyüzü Tanrısının Hikayeleri"
+ },
+ {
+  "baseSlug": "the-phoenix-the-bird-of-fire-and-rebirth",
+  "seoSlug": "anka-ates-ve-yeniden-dogus-kusu",
+  "title": "Anka: Ateş ve Yeniden Doğuş Kuşu"
+ },
+ {
+  "baseSlug": "the-phoenix-and-the-carpet",
+  "seoSlug": "anka-kusu-ve-hali",
+  "title": "Anka Kuşu ve Halı"
+ },
+ {
+  "baseSlug": "the-mother-and-the-wolf",
+  "seoSlug": "anne-ve-kurt",
+  "title": "Anne ve Kurt"
+ },
+ {
+  "baseSlug": "annie-oakley",
+  "seoSlug": "annie-oakley-hic-iskalamayan-kiz",
+  "title": "Annie Oakley: Hiç Iskalamayan Kız"
+ },
+ {
+  "baseSlug": "anubis-and-the-scales-of-truth",
+  "seoSlug": "anubis-ve-gercek-tuyu-terazisi",
+  "title": "Anubis ve Gerçek Tüyü Terazisi"
+ },
+ {
+  "baseSlug": "apollo-and-daphne",
+  "seoSlug": "apollo-ve-daphne",
+  "title": "Apollo ve Daphne"
+ },
+ {
+  "baseSlug": "the-foolish-wishes",
+  "seoSlug": "aptal-dilekler",
+  "title": "Aptal Dilekler"
+ },
+ {
+  "baseSlug": "the-story-of-arachne",
+  "seoSlug": "arachnenin-hikayesi-bir-tanricaya-meydan-okuyan-dokumaci",
+  "title": "Arachne'nin Hikayesi: Bir Tanrıçaya Meydan Okuyan Dokumacı"
+ },
+ {
+  "baseSlug": "the-trailing-arbutus",
+  "seoSlug": "ardindan-gelen-arbutus",
+  "title": "Ardından Gelen Arbutus"
+ },
+ {
+  "baseSlug": "the-bees-and-wasps-and-the-hornet",
+  "seoSlug": "arlar-ve-esek-arlar-ve-yaban-ars",
+  "title": "Arılar ve Eşek Arıları, ve Yaban Arısı"
+ },
+ {
+  "baseSlug": "the-beginning-of-the-armadillos",
+  "seoSlug": "armadillolarin-baslangici",
+  "title": "Armadilloların Başlangıcı"
+ },
+ {
+  "baseSlug": "artemis-and-her-silver-bow",
+  "seoSlug": "artemis-ve-gumus-yayi",
+  "title": "Artemis ve Gümüş Yayı"
+ },
+ {
+  "baseSlug": "the-story-of-achilles",
+  "seoSlug": "asilin-hikayesi-olumcul-zayifligi-olan-kahraman",
+  "title": "Aşil'in Hikayesi: Ölümcül Zayıflığı Olan Kahraman"
+ },
+ {
+  "baseSlug": "the-lion-the-bear-and-the-fox",
+  "seoSlug": "aslan-ayi-ve-tilki",
+  "title": "Aslan, Ayı ve Tilki"
+ },
+ {
+  "baseSlug": "the-lion-the-ass-and-the-fox",
+  "seoSlug": "aslan-esek-ve-tilki",
+  "title": "Aslan, Eşek ve Tilki"
+ },
+ {
+  "baseSlug": "the-ass-in-the-lions-skin",
+  "seoSlug": "aslan-postuna-burunmus-esek",
+  "title": "Aslan Postuna Bürünmüş Eşek"
+ },
+ {
+  "baseSlug": "the-lion-and-the-ass",
+  "seoSlug": "aslan-ve-esek",
+  "title": "Aslan ve Eşek"
+ },
+ {
+  "baseSlug": "the-lion-and-the-mouse",
+  "seoSlug": "aslan-ve-fare",
+  "title": "Aslan ve Fare"
+ },
+ {
+  "baseSlug": "the-lion-and-the-gnat",
+  "seoSlug": "aslan-ve-sivrisinek",
+  "title": "Aslan ve Sivrisinek"
+ },
+ {
+  "baseSlug": "the-lions-share",
+  "seoSlug": "aslanin-payi",
+  "title": "Aslan'ın Payı"
+ },
+ {
+  "baseSlug": "the-astrologer",
+  "seoSlug": "astrolog",
+  "title": "Astrolog"
+ },
+ {
+  "baseSlug": "the-horse-and-the-ass",
+  "seoSlug": "at-ve-esek",
+  "title": "At ve Eşek"
+ },
+ {
+  "baseSlug": "atalanta-the-swift-huntress",
+  "seoSlug": "atalanta-hizli-avci",
+  "title": "Atalanta: Hızlı Avcı"
+ },
+ {
+  "baseSlug": "the-revenge-of-the-fireflies",
+  "seoSlug": "atesboceklerinin-intikami",
+  "title": "Ateşböceklerinin İntikamı"
+ },
+ {
+  "baseSlug": "athena-and-poseidon-the-gift-for-athens",
+  "seoSlug": "athena-ve-poseidon-atinaya-hediye",
+  "title": "Athena ve Poseidon: Atina'ya Hediye"
+ },
+ {
+  "baseSlug": "anne-of-avonlea",
+  "seoSlug": "avonleanin-annei",
+  "title": "Avonlea'nin Anne'i"
+ },
+ {
+  "baseSlug": "arpa-de-luna",
+  "seoSlug": "ay-arpi",
+  "title": "Ay arpı"
+ },
+ {
+  "baseSlug": "the-bear-and-the-bees",
+  "seoSlug": "ayi-ve-arilar",
+  "title": "Ayı ve Arılar"
+ },
+ {
+  "baseSlug": "the-bear-and-the-garden-lover",
+  "seoSlug": "ayi-ve-bahce-asigi",
+  "title": "Ayı ve Bahçe Aşığı"
+ },
+ {
+  "baseSlug": "winnie-the-pooh",
+  "seoSlug": "ayi-winnie-ve-arkadaslari",
+  "title": "Ayı Winnie ve Arkadaşları"
+ },
+ {
+  "baseSlug": "becquer-the-moonbeam",
+  "seoSlug": "ayisigi",
+  "title": "Ayışığı"
+ },
+ {
+  "baseSlug": "the-tower-of-babel",
+  "seoSlug": "babil-kulesi",
+  "title": "Babil Kulesi"
+ },
+ {
+  "baseSlug": "the-almond-tree",
+  "seoSlug": "badem-agaci",
+  "title": "Badem Ağacı"
+ },
+ {
+  "baseSlug": "spring-and-her-helpers",
+  "seoSlug": "bahar-ve-yardimcilari",
+  "title": "Bahar ve Yardımcıları"
+ },
+ {
+  "baseSlug": "fisherman-genie",
+  "seoSlug": "balikci-ve-cin",
+  "title": "Balıkçı ve Cin"
+ },
+ {
+  "baseSlug": "the-fisherman-and-his-wife",
+  "seoSlug": "balikci-ve-karisi",
+  "title": "Balıkçı ve Karısı"
+ },
+ {
+  "baseSlug": "the-fisherman-and-the-little-fish",
+  "seoSlug": "balikci-ve-kucuk-balik",
+  "title": "Balıkçı ve Küçük Balık"
+ },
+ {
+  "baseSlug": "the-heron",
+  "seoSlug": "balikcil-kusu",
+  "title": "Balıkçıl Kuşu"
+ },
+ {
+  "baseSlug": "how-the-whale-got-his-throat",
+  "seoSlug": "balina-bogazini-nasil-aldi",
+  "title": "Balina Boğazını Nasıl Aldı"
+ },
+ {
+  "baseSlug": "pinocchio-inside-the-whale",
+  "seoSlug": "balinanin-icinde",
+  "title": "Balina'nın İçinde"
+ },
+ {
+  "baseSlug": "five-weeks-in-a-balloon",
+  "seoSlug": "balonla-bes-hafta",
+  "title": "Balonla Beş Hafta"
+ },
+ {
+  "baseSlug": "the-hound-of-the-baskervilles",
+  "seoSlug": "baskervillelerin-tazisi",
+  "title": "Baskerville'lerin Tazısı"
+ },
+ {
+  "baseSlug": "how-west-wind-helped-dandelion",
+  "seoSlug": "bati-ruzgarinin-karahindibaya-yardimi",
+  "title": "Batı Rüzgarı'nın Karahindibaya Yardımı"
+ },
+ {
+  "baseSlug": "mr-bears-farewell-party",
+  "seoSlug": "bay-ayinin-veda-partisi",
+  "title": "Bay Ayı'nın Veda Partisi"
+ },
+ {
+  "baseSlug": "the-plaid-trousers-of-mr-raccoon",
+  "seoSlug": "bay-rakunun-ekose-pantolonu",
+  "title": "Bay Rakun'un Ekose Pantolonu"
+ },
+ {
+  "baseSlug": "dame-crickets-story",
+  "seoSlug": "bayan-circir-boceginin-hikayesi",
+  "title": "Bayan Cırcır Böceği'nin Hikayesi"
+ },
+ {
+  "baseSlug": "mrs-tiggy-winkle",
+  "seoSlug": "bayan-tiggy-winklein-hikayesi",
+  "title": "Bayan Tiggy-Winkle'ın Hikayesi"
+ },
+ {
+  "baseSlug": "the-owl",
+  "seoSlug": "baykus",
+  "title": "Baykuş"
+ },
+ {
+  "baseSlug": "the-owl-and-the-grasshopper",
+  "seoSlug": "baykus-ve-cekirge",
+  "title": "Baykuş ve Çekirge"
+ },
+ {
+  "baseSlug": "baby-hermes-and-apollos-cattle",
+  "seoSlug": "bebek-hermes-ve-apollonun-sigirlari",
+  "title": "Bebek Hermes ve Apollo'nun Sığırları"
+ },
+ {
+  "baseSlug": "as-you-like-it",
+  "seoSlug": "begendigin-gibi",
+  "title": "Beğendiğin Gibi"
+ },
+ {
+  "baseSlug": "bellerophon-and-the-chimera",
+  "seoSlug": "bellerophon-ve-chimera",
+  "title": "Bellerophon ve Chimera"
+ },
+ {
+  "baseSlug": "the-adventure-of-the-speckled-band",
+  "seoSlug": "benekli-bant-macerasi",
+  "title": "Benekli Bant Macerası"
+ },
+ {
+  "baseSlug": "benjamin-bunny",
+  "seoSlug": "benjamin-tavsancikin-hikayesi",
+  "title": "Benjamin Tavşancık'ın Hikayesi"
+ },
+ {
+  "baseSlug": "five-children-and-it",
+  "seoSlug": "bes-cocuk-ve-o",
+  "title": "Beş Çocuk ve O"
+ },
+ {
+  "baseSlug": "the-white-cadejo",
+  "seoSlug": "beyaz-cadejo",
+  "title": "Beyaz Cadejo"
+ },
+ {
+  "baseSlug": "white-fang",
+  "seoSlug": "beyaz-dis",
+  "title": "Beyaz Diş"
+ },
+ {
+  "baseSlug": "becquer-the-white-doe",
+  "seoSlug": "beyaz-geyik",
+  "title": "Beyaz Geyik"
+ },
+ {
+  "baseSlug": "the-white-snake",
+  "seoSlug": "beyaz-yilan",
+  "title": "Beyaz Yılan"
+ },
+ {
+  "baseSlug": "the-wise-old-gander",
+  "seoSlug": "bilge-yasli-kaz",
+  "title": "Bilge Yaşlı Kaz"
+ },
+ {
+  "baseSlug": "the-salmon-of-knowledge",
+  "seoSlug": "bilgelik-somonu",
+  "title": "Bilgelik Somonu"
+ },
+ {
+  "baseSlug": "a-horses-tale",
+  "seoSlug": "bir-atin-hikayesi",
+  "title": "Bir Atın Hikayesi"
+ },
+ {
+  "baseSlug": "a-childs-dream-of-a-star",
+  "seoSlug": "bir-cocugun-yildiz-hayali",
+  "title": "Bir Çocuğun Yıldız Hayali"
+ },
+ {
+  "baseSlug": "a-raven-and-a-swan",
+  "seoSlug": "bir-karga-ve-bir-kugu",
+  "title": "Bir Karga ve Bir Kuğu"
+ },
+ {
+  "baseSlug": "a-dogs-tale",
+  "seoSlug": "bir-kopegin-hikayesi",
+  "title": "Bir Köpeğin Hikayesi"
+ },
+ {
+  "baseSlug": "the-million-pound-bank-note",
+  "seoSlug": "bir-milyon-poundluk-banknot",
+  "title": "Bir Milyon Poundluk Banknot"
+ },
+ {
+  "baseSlug": "a-christmas-carol",
+  "seoSlug": "bir-noel-sarkisi",
+  "title": "Bir Noel Şarkısı"
+ },
+ {
+  "baseSlug": "a-midsummer-nights-dream",
+  "seoSlug": "bir-yaz-gecesi-ruyasi",
+  "title": "Bir Yaz Gecesi Rüyası"
+ },
+ {
+  "baseSlug": "the-plant-household",
+  "seoSlug": "bitki-ailesi",
+  "title": "Bitki Ailesi"
+ },
+ {
+  "baseSlug": "the-bull-and-the-goat",
+  "seoSlug": "boga-ve-keci",
+  "title": "Boğa ve Keçi"
+ },
+ {
+  "baseSlug": "a-scandal-in-bohemia",
+  "seoSlug": "bohemyada-bir-skandal",
+  "title": "Bohemya'da Bir Skandal"
+ },
+ {
+  "baseSlug": "boitata",
+  "seoSlug": "boitata-ates-yilani",
+  "title": "Boitata: Ateş Yılanı"
+ },
+ {
+  "baseSlug": "the-adventure-of-the-empty-house",
+  "seoSlug": "bos-ev-macerasi",
+  "title": "Boş Ev Macerası"
+ },
+ {
+  "baseSlug": "boto-cor-de-rosa",
+  "seoSlug": "boto-cor-de-rosa-pembe-nehir-yunusu",
+  "title": "Boto Cor-de-Rosa: Pembe Nehir Yunusu"
+ },
+ {
+  "baseSlug": "the-voyage-of-bran",
+  "seoSlug": "branin-yolculugu",
+  "title": "Bran'ın Yolculuğu"
+ },
+ {
+  "baseSlug": "the-bremen-town-musicians",
+  "seoSlug": "bremen-muzisyenleri",
+  "title": "Bremen Müzisyenleri"
+ },
+ {
+  "baseSlug": "brigid-and-the-eternal-flame",
+  "seoSlug": "brigid-ve-sonsuz-alev",
+  "title": "Brigid ve Sonsuz Alev"
+ },
+ {
+  "baseSlug": "buchettino",
+  "seoSlug": "buchettino",
+  "title": "Buchettino"
+ },
+ {
+  "baseSlug": "the-nightingale",
+  "seoSlug": "bulbul",
+  "title": "Bülbül"
+ },
+ {
+  "baseSlug": "the-riddle",
+  "seoSlug": "bulmaca",
+  "title": "Bulmaca"
+ },
+ {
+  "baseSlug": "bumba-meu-boi",
+  "seoSlug": "bumba-meu-boi-hayata-donen-okuz",
+  "title": "Bumba Meu Boi: Hayata Dönen Öküz"
+ },
+ {
+  "baseSlug": "great-expectations",
+  "seoSlug": "buyuk-beklentiler",
+  "title": "Büyük Beklentiler"
+ },
+ {
+  "baseSlug": "the-enchanted-castle",
+  "seoSlug": "buyulu-sato",
+  "title": "Büyülü Şato"
+ },
+ {
+  "baseSlug": "pinocchio-growing-nose",
+  "seoSlug": "buyuyen-burun",
+  "title": "Büyüyen Burun"
+ },
+ {
+  "baseSlug": "ice-out-now",
+  "seoSlug": "buzlar-eriyor",
+  "title": "Buzlar Eriyor"
+ },
+ {
+  "baseSlug": "caipora",
+  "seoSlug": "caipora-vahsi-koruyucu",
+  "title": "Caipora: Vahşi Koruyucu"
+ },
+ {
+  "baseSlug": "the-tinderbox",
+  "seoSlug": "cakmaktasi",
+  "title": "Çakmaktaşı"
+ },
+ {
+  "baseSlug": "the-stolen-white-elephant",
+  "seoSlug": "calinan-beyaz-fil",
+  "title": "Çalınan Beyaz Fil"
+ },
+ {
+  "baseSlug": "the-monster-cat",
+  "seoSlug": "canavar-kedi",
+  "title": "Canavar Kedi"
+ },
+ {
+  "baseSlug": "the-chimes",
+  "seoSlug": "canlar",
+  "title": "Çanlar"
+ },
+ {
+  "baseSlug": "the-canterville-ghost",
+  "seoSlug": "canterville-hayaleti-sonsuzlukla-bir-karsilasma",
+  "title": "Canterville Hayaleti: Sonsuzlukla Bir Karşılaşma"
+ },
+ {
+  "baseSlug": "michael-strogoff",
+  "seoSlug": "carin-habercisi-michael-strogoff",
+  "title": "Çarın Habercisi: Michael Strogoff"
+ },
+ {
+  "baseSlug": "john-henry",
+  "seoSlug": "celik-adam-john-henry",
+  "title": "Çelik Adam John Henry"
+ },
+ {
+  "baseSlug": "becquer-the-green-eyes",
+  "seoSlug": "cesmenin-yesil-gozleri",
+  "title": "Çeşmenin Yeşil Gözleri"
+ },
+ {
+  "baseSlug": "othello",
+  "seoSlug": "cesur-general-othello",
+  "title": "Cesur General Othello"
+ },
+ {
+  "baseSlug": "the-brave-little-rabbit",
+  "seoSlug": "cesur-kucuk-tavsan",
+  "title": "Cesur Küçük Tavşan"
+ },
+ {
+  "baseSlug": "macbeth",
+  "seoSlug": "cesur-sovalye-macbeth",
+  "title": "Cesur Şövalye Macbeth"
+ },
+ {
+  "baseSlug": "the-valiant-little-tailor",
+  "seoSlug": "cesur-terzi",
+  "title": "Cesur Terzi"
+ },
+ {
+  "baseSlug": "the-old-man-who-made-flowers-bloom",
+  "seoSlug": "cicek-actiran-yasli-adam",
+  "title": "Çiçek Açtıran Yaşlı Adam"
+ },
+ {
+  "baseSlug": "the-farmer-and-the-stork",
+  "seoSlug": "ciftci-ve-leylek",
+  "title": "Çiftçi ve Leylek"
+ },
+ {
+  "baseSlug": "the-farmer-and-his-sons",
+  "seoSlug": "ciftci-ve-ogullari",
+  "title": "Çiftçi ve Oğulları"
+ },
+ {
+  "baseSlug": "the-farmer-and-the-cranes",
+  "seoSlug": "ciftci-ve-turnalar",
+  "title": "Çiftçi ve Turnalar"
+ },
+ {
+  "baseSlug": "the-farmer-and-the-snake",
+  "seoSlug": "ciftci-ve-yilan",
+  "title": "Çiftçi ve Yılan"
+ },
+ {
+  "baseSlug": "the-miser",
+  "seoSlug": "cimri",
+  "title": "Cimri"
+ },
+ {
+  "baseSlug": "the-plane-tree",
+  "seoSlug": "cinar-agaci",
+  "title": "Çınar Ağacı"
+ },
+ {
+  "baseSlug": "the-elves",
+  "seoSlug": "cinler",
+  "title": "Cinler"
+ },
+ {
+  "baseSlug": "the-goblins-feast",
+  "seoSlug": "cinlerin-ziyafeti",
+  "title": "Cinlerin Ziyafeti"
+ },
+ {
+  "baseSlug": "the-ugly-duckling",
+  "seoSlug": "cirkin-ordek-yavrusu",
+  "title": "Çirkin Ördek Yavrusu"
+ },
+ {
+  "baseSlug": "puss-in-boots",
+  "seoSlug": "cizmeli-kedi",
+  "title": "Çizmeli Kedi"
+ },
+ {
+  "baseSlug": "david-the-shepherd-boy",
+  "seoSlug": "coban-cocuk-david-ve-harpi",
+  "title": "Çoban Çocuk David ve Harpı"
+ },
+ {
+  "baseSlug": "the-shepherd-boy-and-the-wolf",
+  "seoSlug": "coban-cocuk-ve-kurt",
+  "title": "Çoban Çocuk ve Kurt"
+ },
+ {
+  "baseSlug": "the-shepherd-and-the-lion",
+  "seoSlug": "coban-ve-aslan",
+  "title": "Çoban ve Aslan"
+ },
+ {
+  "baseSlug": "the-goatherd-and-the-wild-goats",
+  "seoSlug": "coban-ve-yabani-keciler",
+  "title": "Çoban ve Yabani Keçiler"
+ },
+ {
+  "baseSlug": "the-boy-and-the-filberts",
+  "seoSlug": "cocuk-ve-findiklar",
+  "title": "Çocuk ve Fındıklar"
+ },
+ {
+  "baseSlug": "the-boy-and-the-nettle",
+  "seoSlug": "cocuk-ve-isirgan-otu",
+  "title": "Çocuk ve Isırgan Otu"
+ },
+ {
+  "baseSlug": "the-boys-and-the-frogs",
+  "seoSlug": "cocuklar-ve-kurbagalar",
+  "title": "Çocuklar ve Kurbağalar"
+ },
+ {
+  "baseSlug": "the-bundle-of-sticks",
+  "seoSlug": "cubuk-demeti",
+  "title": "Çubuk Demeti"
+ },
+ {
+  "baseSlug": "cuca",
+  "seoSlug": "cuca-kimseyi-korkutamayan-timsah",
+  "title": "Cuca: Kimseyi Korkutamayan Timsah"
+ },
+ {
+  "baseSlug": "the-revenge-of-the-gnomes",
+  "seoSlug": "cucelerin-intikami",
+  "title": "Cücelerin İntikamı"
+ },
+ {
+  "baseSlug": "curupira",
+  "seoSlug": "curupira-ormanin-koruyucusu",
+  "title": "Curupira: Ormanın Koruyucusu"
+ },
+ {
+  "baseSlug": "the-dagdas-magic-harp",
+  "seoSlug": "dagdanin-sihirli-arpi",
+  "title": "Dagda'nın Sihirli Arpı"
+ },
+ {
+  "baseSlug": "daniel-in-the-lions-den",
+  "seoSlug": "daniel-aslanlarin-ininde",
+  "title": "Daniel Aslanların İninde"
+ },
+ {
+  "baseSlug": "hamlet",
+  "seoSlug": "danimarka-prensi-hamlet",
+  "title": "Danimarka Prensi Hamlet"
+ },
+ {
+  "baseSlug": "the-adventure-of-the-dancing-men",
+  "seoSlug": "dans-eden-adamlarin-macerasi",
+  "title": "Dans Eden Adamların Macerası"
+ },
+ {
+  "baseSlug": "david-and-goliath",
+  "seoSlug": "david-ve-golyat",
+  "title": "David ve Golyat"
+ },
+ {
+  "baseSlug": "tom-sawyer-detective",
+  "seoSlug": "dedektif-tom-sawyer",
+  "title": "Dedektif Tom Sawyer"
+ },
+ {
+  "baseSlug": "the-miller-his-son-and-the-ass",
+  "seoSlug": "degirmenci-oglu-ve-esek",
+  "title": "Değirmenci, Oğlu ve Eşek"
+ },
+ {
+  "baseSlug": "iron-hans",
+  "seoSlug": "demir-hans",
+  "title": "Demir Hans"
+ },
+ {
+  "baseSlug": "the-railway-children",
+  "seoSlug": "demiryolu-cocuklari",
+  "title": "Demiryolu Çocukları"
+ },
+ {
+  "baseSlug": "the-queen-of-the-sea",
+  "seoSlug": "denizin-kralicesi",
+  "title": "Denizin Kraliçesi"
+ },
+ {
+  "baseSlug": "twenty-thousand-leagues-under-the-sea",
+  "seoSlug": "denizler-altinda-yirmi-bin-fersah",
+  "title": "Denizler Altında Yirmi Bin Fersah"
+ },
+ {
+  "baseSlug": "sinbad-the-sailor",
+  "seoSlug": "denizlerin-efsanesi-denizci-sinbad",
+  "title": "Denizlerin Efsanesi: Denizci Sinbad"
+ },
+ {
+  "baseSlug": "how-the-camel-got-his-hump",
+  "seoSlug": "devenin-horgucu-nasil-oldu",
+  "title": "Devenin Hörgücü Nasıl Oldu"
+ },
+ {
+  "baseSlug": "gulliver-brobdingnag",
+  "seoSlug": "devler-ulkesi",
+  "title": "Devler Ülkesi"
+ },
+ {
+  "baseSlug": "the-wishing-table-gold-ass-cudgel",
+  "seoSlug": "dilek-masasi-altin-esek-ve-cuvaldaki-sopasi",
+  "title": "Dilek Masası, Altın Eşek ve Çuvaldaki Sopası"
+ },
+ {
+  "baseSlug": "the-tongue-cut-sparrow",
+  "seoSlug": "dili-kesilen-serce",
+  "title": "Dili Kesilen Serçe"
+ },
+ {
+  "baseSlug": "the-tooth-mouse-perez",
+  "seoSlug": "dis-faresi-perezin-gizli-maceralari",
+  "title": "Diş Faresi: Perez'in Gizli Maceraları"
+ },
+ {
+  "baseSlug": "the-pig-king",
+  "seoSlug": "domuz-kral",
+  "title": "Domuz Kral"
+ },
+ {
+  "baseSlug": "don-quixote-return-home",
+  "seoSlug": "don-kisot-eve-donuyor",
+  "title": "Don Kişot Eve Dönüyor"
+ },
+ {
+  "baseSlug": "don-quixote-the-lions",
+  "seoSlug": "don-kisot-ve-aslanlar",
+  "title": "Don Kişot ve Aslanlar"
+ },
+ {
+  "baseSlug": "don-quixote-enchanted-inn",
+  "seoSlug": "don-kisot-ve-buyulu-han",
+  "title": "Don Kişot ve Büyülü Han"
+ },
+ {
+  "baseSlug": "don-quixote-clavileno",
+  "seoSlug": "don-kisot-ve-clavilenonun-ucusu",
+  "title": "Don Kişot ve Clavileno'nun Uçuşu"
+ },
+ {
+  "baseSlug": "don-quixote-the-fulling-mills",
+  "seoSlug": "don-kisot-ve-gizemli-gece-sesleri",
+  "title": "Don Kişot ve Gizemli Gece Sesleri"
+ },
+ {
+  "baseSlug": "don-quixote-sheep-army",
+  "seoSlug": "don-kisot-ve-koyun-ordusu",
+  "title": "Don Kişot ve Koyun Ordusu"
+ },
+ {
+  "baseSlug": "don-quixote-puppet-show",
+  "seoSlug": "don-kisot-ve-maese-pedronun-kukla-gosterisi",
+  "title": "Don Kişot ve Maese Pedro'nun Kukla Gösterisi"
+ },
+ {
+  "baseSlug": "don-quixote-helmet-of-mambrino",
+  "seoSlug": "don-kisot-ve-mambrinonun-migferi",
+  "title": "Don Kişot ve Mambrino'nun Miğferi"
+ },
+ {
+  "baseSlug": "don-quixote-cave-of-montesinos",
+  "seoSlug": "don-kisot-ve-montesinos-magaras",
+  "title": "Don Kişot ve Montesinos Mağarası"
+ },
+ {
+  "baseSlug": "don-quixote-dulcinea",
+  "seoSlug": "don-kisot-ve-prenses-dulcinea",
+  "title": "Don Kişot ve Prenses Dulcinea"
+ },
+ {
+  "baseSlug": "don-quixote-rocinante",
+  "seoSlug": "don-kisot-ve-rocinante",
+  "title": "Don Kişot ve Rocinante"
+ },
+ {
+  "baseSlug": "don-quixote-magic-potion",
+  "seoSlug": "don-kisot-ve-sihirli-iksir",
+  "title": "Don Kişot ve Sihirli İksir"
+ },
+ {
+  "baseSlug": "don-quixote-windmills",
+  "seoSlug": "don-kisot-ve-yel-degirmenleri",
+  "title": "Don Kişot ve Yel Değirmenleri"
+ },
+ {
+  "baseSlug": "the-four-apple-trees",
+  "seoSlug": "dort-elma-agaci",
+  "title": "Dört Elma Ağacı"
+ },
+ {
+  "baseSlug": "the-fighting-cocks-and-the-eagle",
+  "seoSlug": "dovusen-horozlar-ve-kartal",
+  "title": "Dövüşen Horozlar ve Kartal"
+ },
+ {
+  "baseSlug": "the-widows-offering",
+  "seoSlug": "dul-kadinin-bagisi",
+  "title": "Dul Kadının Bağışı"
+ },
+ {
+  "baseSlug": "tung-tung-sahur",
+  "seoSlug": "dunya-kupasi-davulu-tung-tung-sahurun-hikayesi",
+  "title": "Dünya Kupası Davulu: Tung-Tung Sahur'un Hikâyesi"
+ },
+ {
+  "baseSlug": "the-six-who-went-far",
+  "seoSlug": "dunyada-uzaklara-giden-alti-kisi",
+  "title": "Dünyada Uzaklara Giden Altı Kişi"
+ },
+ {
+  "baseSlug": "from-the-earth-to-the-moon",
+  "seoSlug": "dunyadan-aya",
+  "title": "Dünyadan Ay'a"
+ },
+ {
+  "baseSlug": "master-of-the-world",
+  "seoSlug": "dunyanin-efendisi",
+  "title": "Dünyanın Efendisi"
+ },
+ {
+  "baseSlug": "journey-to-the-center-of-the-earth",
+  "seoSlug": "dunyanin-merkezine-yolculuk",
+  "title": "Dünyanın Merkezine Yolculuk"
+ },
+ {
+  "baseSlug": "the-creation-of-the-world-egypt",
+  "seoSlug": "dunyanin-yaratilisi",
+  "title": "Dünyanın Yaratılışı"
+ },
+ {
+  "baseSlug": "edith-and-the-bees",
+  "seoSlug": "edith-ve-arilar",
+  "title": "Edith ve Arılar"
+ },
+ {
+  "baseSlug": "eeyore-loses-a-tail",
+  "seoSlug": "eeyore-kuyrugunu-kaybeder-ve-pooh-onu-bulur",
+  "title": "Eeyore Kuyruğunu Kaybeder ve Pooh Onu Bulur"
+ },
+ {
+  "baseSlug": "the-book-of-dragons",
+  "seoSlug": "ejderhalar-kitabi",
+  "title": "Ejderhalar Kitabı"
+ },
+ {
+  "baseSlug": "the-loaves-and-fishes",
+  "seoSlug": "ekmekler-ve-baliklar",
+  "title": "Ekmekler ve Balıklar"
+ },
+ {
+  "baseSlug": "echo-and-narcissus-story-greek-mythology",
+  "seoSlug": "eko-ve-narkissosun-hikayesi-takinti-ve-kaybolan-seslerin-masali",
+  "title": "Eko ve Narkissos'un Hikayesi: Takıntı ve Kaybolan Seslerin Masalı"
+ },
+ {
+  "baseSlug": "el-dorado",
+  "seoSlug": "el-dorado-guatavitanin-altin-adami",
+  "title": "El Dorado: Guatavita'nın Altın Adamı"
+ },
+ {
+  "baseSlug": "emborg-and-the-animals",
+  "seoSlug": "emborg-ve-hayvanlar",
+  "title": "Emborg ve Hayvanlar"
+ },
+ {
+  "baseSlug": "donkeyskin",
+  "seoSlug": "esek-derisi",
+  "title": "Eşek Derisi"
+ },
+ {
+  "baseSlug": "pinocchio-donkey-transformation",
+  "seoSlug": "esek-donusumu",
+  "title": "Eşek Dönüşümü"
+ },
+ {
+  "baseSlug": "the-donkey-master",
+  "seoSlug": "esek-efendi",
+  "title": "Eşek Efendi"
+ },
+ {
+  "baseSlug": "the-donkey",
+  "seoSlug": "esek-prens",
+  "title": "Eşek Prens"
+ },
+ {
+  "baseSlug": "the-ass-the-fox-and-the-lion",
+  "seoSlug": "esek-tilki-ve-aslan",
+  "title": "Eşek, Tilki ve Aslan"
+ },
+ {
+  "baseSlug": "the-ass-and-the-grasshoppers",
+  "seoSlug": "esek-ve-cekirgeler",
+  "title": "Eşek ve Çekirgeler"
+ },
+ {
+  "baseSlug": "the-ass-and-his-shadow",
+  "seoSlug": "esek-ve-golgeleri",
+  "title": "Eşek ve Gölgeleri"
+ },
+ {
+  "baseSlug": "the-ass-and-the-lap-dog",
+  "seoSlug": "esek-ve-kucak-kopegi",
+  "title": "Eşek ve Kucak Köpeği"
+ },
+ {
+  "baseSlug": "the-ass-and-his-driver",
+  "seoSlug": "esek-ve-surucusu",
+  "title": "Eşek ve Sürücüsü"
+ },
+ {
+  "baseSlug": "the-ass-and-the-load-of-salt",
+  "seoSlug": "esek-ve-tuz-yuku",
+  "title": "Eşek ve Tuz Yükü"
+ },
+ {
+  "baseSlug": "the-old-house",
+  "seoSlug": "eski-ev",
+  "title": "Eski Ev"
+ },
+ {
+  "baseSlug": "the-mouse-the-bird-and-the-sausage",
+  "seoSlug": "fare-kus-ve-sosis",
+  "title": "Fare, Kuş ve Sosis"
+ },
+ {
+  "baseSlug": "the-rat-and-the-elephant",
+  "seoSlug": "fare-ve-fil",
+  "title": "Fare ve Fil"
+ },
+ {
+  "baseSlug": "the-mouse-and-the-weasel",
+  "seoSlug": "fare-ve-gelincik",
+  "title": "Fare ve Gelincik"
+ },
+ {
+  "baseSlug": "the-mice-and-the-weasels",
+  "seoSlug": "fareler-ve-gelincikler",
+  "title": "Fareler ve Gelincikler"
+ },
+ {
+  "baseSlug": "the-mouses-wedding",
+  "seoSlug": "farenin-dugunu",
+  "title": "Farenin Düğünü"
+ },
+ {
+  "baseSlug": "how-the-beans-came-up",
+  "seoSlug": "fasulyeler-nasil-yukseldi",
+  "title": "Fasulyeler Nasıl Yükseldi"
+ },
+ {
+  "baseSlug": "robur-the-conqueror",
+  "seoSlug": "fatih-robur",
+  "title": "Fatih Robur"
+ },
+ {
+  "baseSlug": "the-binding-of-fenrir",
+  "seoSlug": "fenririn-baglanisi",
+  "title": "Fenrir'in Bağlanışı"
+ },
+ {
+  "baseSlug": "toomai-of-the-elephants",
+  "seoSlug": "fil-toomai",
+  "title": "Fil Toomai"
+ },
+ {
+  "baseSlug": "elephant-child",
+  "seoSlug": "filin-cocugu",
+  "title": "Filin Çocuğu"
+ },
+ {
+  "baseSlug": "finn-maccool-and-the-giants-causeway",
+  "seoSlug": "finn-maccool-ve-devler-gecidi",
+  "title": "Finn MacCool ve Devler Geçidi"
+ },
+ {
+  "baseSlug": "nero-at-the-bakery",
+  "seoSlug": "firindaki-nero",
+  "title": "Fırındaki Nero"
+ },
+ {
+  "baseSlug": "the-tempest",
+  "seoSlug": "firtina-prosperonun-buyulu-adasi",
+  "title": "Fırtına: Prospero'nun Büyülü Adası"
+ },
+ {
+  "baseSlug": "fitchers-bird",
+  "seoSlug": "fitcherin-kusu",
+  "title": "Fitcher'in Kuşu"
+ },
+ {
+  "baseSlug": "the-flopsy-bunnies",
+  "seoSlug": "flopsy-tavsanciklarinin-hikayesi",
+  "title": "Flopsy Tavşancıklarının Hikayesi"
+ },
+ {
+  "baseSlug": "frau-trude",
+  "seoSlug": "frau-trude",
+  "title": "Frau Trude"
+ },
+ {
+  "baseSlug": "freya-and-the-brisingamen",
+  "seoSlug": "freya-ve-brisingamen-kolyesi",
+  "title": "Freya ve Brisingamen Kolyesi"
+ },
+ {
+  "baseSlug": "the-story-of-night-and-day",
+  "seoSlug": "gece-ve-gunduzun-hikayesi-yildizli-at",
+  "title": "Gece ve Gündüzün Hikayesi: Yıldızlı At"
+ },
+ {
+  "baseSlug": "piano-de-medianoche",
+  "seoSlug": "gece-yarisi-piyanosu",
+  "title": "Gece yarısı piyanosu"
+ },
+ {
+  "baseSlug": "the-shipwrecked-sailor",
+  "seoSlug": "gemideki-misirli-denizci",
+  "title": "Gemideki Mısırlı Denizci"
+ },
+ {
+  "baseSlug": "the-young-king",
+  "seoSlug": "genc-kral",
+  "title": "Genç Kral"
+ },
+ {
+  "baseSlug": "george-washington-cherry-tree",
+  "seoSlug": "george-washington-ve-kiraz-agaci",
+  "title": "George Washington ve Kiraz Ağacı"
+ },
+ {
+  "baseSlug": "pinocchio-gepetto-workshop",
+  "seoSlug": "gepettonun-atolyesi",
+  "title": "Gepetto'nun Atölyesi"
+ },
+ {
+  "baseSlug": "how-the-rhinoceros-got-his-skin",
+  "seoSlug": "gergedanin-derisi-nasil-kiristi",
+  "title": "Gergedanın Derisi Nasıl Kırıştı"
+ },
+ {
+  "baseSlug": "the-stag-the-sheep-and-the-wolf",
+  "seoSlug": "geyik-koyun-ve-kurt",
+  "title": "Geyik, Koyun ve Kurt"
+ },
+ {
+  "baseSlug": "the-stag-and-his-reflection",
+  "seoSlug": "geyik-ve-yansimasi",
+  "title": "Geyik ve Yansıması"
+ },
+ {
+  "baseSlug": "noche-de-guitarra",
+  "seoSlug": "gitar-gecesi",
+  "title": "Gitar gecesi"
+ },
+ {
+  "baseSlug": "the-mysterious-island",
+  "seoSlug": "gizemli-ada",
+  "title": "Gizemli Ada"
+ },
+ {
+  "baseSlug": "the-tailor-of-gloucester",
+  "seoSlug": "gloucester-terzisi",
+  "title": "Gloucester Terzisi"
+ },
+ {
+  "baseSlug": "the-goal-that-touched-the-sky",
+  "seoSlug": "gokyuzune-dokunan-gol",
+  "title": "Gökyüzüne Dokunan Gol"
+ },
+ {
+  "baseSlug": "the-remarkable-rocket",
+  "seoSlug": "goz-alici-roket-bir-kibir-hikayesi",
+  "title": "Göz alıcı Roket: Bir Kibir Hikayesi"
+ },
+ {
+  "baseSlug": "griselda",
+  "seoSlug": "griselda",
+  "title": "Griselda"
+ },
+ {
+  "baseSlug": "legend-of-guarana",
+  "seoSlug": "guarana-efsanesi",
+  "title": "Guarana Efsanesi"
+ },
+ {
+  "baseSlug": "the-girl-with-the-rose-red-slippers",
+  "seoSlug": "gul-kirmizisi-terlikli-kiz",
+  "title": "Gül Kırmızısı Terlikli Kız"
+ },
+ {
+  "baseSlug": "the-rose-and-the-butterfly",
+  "seoSlug": "gul-ve-kelebek",
+  "title": "Gül ve Kelebek"
+ },
+ {
+  "baseSlug": "gullivers-travels-lilliput",
+  "seoSlug": "gulliverin-seyahatleri-lilliputun-dev-adami",
+  "title": "Gulliver'in Seyahatleri: Lilliput'un Dev Adamı"
+ },
+ {
+  "baseSlug": "silver-blaze",
+  "seoSlug": "gumus-parilti",
+  "title": "Gümüş Parıltı"
+ },
+ {
+  "baseSlug": "baldur-the-beautiful",
+  "seoSlug": "guzel-baldur",
+  "title": "Güzel Baldur"
+ },
+ {
+  "baseSlug": "the-vain-little-mouse",
+  "seoSlug": "guzel-kurnaz-farecik",
+  "title": "Güzel Kurnaz Farecik"
+ },
+ {
+  "baseSlug": "beauty-and-the-beast",
+  "seoSlug": "guzel-ve-cirkin",
+  "title": "Güzel ve Çirkin"
+ },
+ {
+  "baseSlug": "the-pied-piper-of-hamelin",
+  "seoSlug": "hamelinin-sihirli-flutcusu",
+  "title": "Hamelin'in Sihirli Flütçüsü"
+ },
+ {
+  "baseSlug": "hansel-and-gretel",
+  "seoSlug": "hansel-ve-gretel",
+  "title": "Hansel ve Gretel: Ormanda Sihirli Macera"
+ },
+ {
+  "baseSlug": "hapi-and-the-gift-of-the-nile",
+  "seoSlug": "hapi-ve-nilin-hediyesi",
+  "title": "Hapi ve Nil'in Hediyesi"
+ },
+ {
+  "baseSlug": "the-mustard-seed",
+  "seoSlug": "hardal-tohumu",
+  "title": "Hardal Tohumu"
+ },
+ {
+  "baseSlug": "the-wonderful-musician",
+  "seoSlug": "harika-muzisyen",
+  "title": "Harika Müzisyen"
+ },
+ {
+  "baseSlug": "alice-in-wonderland",
+  "seoSlug": "harikalar-diyarinda-alice",
+  "title": "Alice Harikalar Diyarında"
+ },
+ {
+  "baseSlug": "the-sick-stag",
+  "seoSlug": "hasta-geyik",
+  "title": "Hasta Geyik"
+ },
+ {
+  "baseSlug": "the-haunted-man",
+  "seoSlug": "hayalet-adam",
+  "title": "Hayalet Adam"
+ },
+ {
+  "baseSlug": "the-water-of-life",
+  "seoSlug": "hayat-suyu",
+  "title": "Hayat Suyu"
+ },
+ {
+  "baseSlug": "the-battle-of-life",
+  "seoSlug": "hayatin-savasi",
+  "title": "Hayatın Savaşı"
+ },
+ {
+  "baseSlug": "the-robber-bridegroom",
+  "seoSlug": "haydut-damat",
+  "title": "Haydut Damat"
+ },
+ {
+  "baseSlug": "the-animals-and-the-plague",
+  "seoSlug": "hayvanlar-ve-veba",
+  "title": "Hayvanlar ve Veba"
+ },
+ {
+  "baseSlug": "the-story-of-the-treasure-seekers",
+  "seoSlug": "hazine-arayicilarinin-hikayesi",
+  "title": "Hazine Arayıcılarının Hikayesi"
+ },
+ {
+  "baseSlug": "the-story-of-hercules-the-strongest-hero",
+  "seoSlug": "herkulun-hikayesi-en-guclu-kahraman",
+  "title": "Herkül'ün Hikayesi: En Güçlü Kahraman"
+ },
+ {
+  "baseSlug": "the-ass-carrying-the-image",
+  "seoSlug": "heykeli-tasiyan-esek",
+  "title": "Heykeli Taşıyan Eşek"
+ },
+ {
+  "baseSlug": "the-sculptor-and-the-statue",
+  "seoSlug": "heykeltiras-ve-jupiter-heykeli",
+  "title": "Heykeltıraş ve Jüpiter Heykeli"
+ },
+ {
+  "baseSlug": "the-story-girl",
+  "seoSlug": "hikaye-kizi",
+  "title": "Hikaye Kızı"
+ },
+ {
+  "baseSlug": "horatius-at-the-bridge",
+  "seoSlug": "horatius-koprude",
+  "title": "Horatius Köprüde"
+ },
+ {
+  "baseSlug": "the-cock-and-the-jewel",
+  "seoSlug": "horoz-ve-mucevher",
+  "title": "Horoz ve Mücevher"
+ },
+ {
+  "baseSlug": "the-cock-and-the-fox",
+  "seoSlug": "horoz-ve-tilki",
+  "title": "Horoz ve Tilki"
+ },
+ {
+  "baseSlug": "horus-and-the-battle-for-egypt",
+  "seoSlug": "horus-ve-misir-icin-savas",
+  "title": "Horus ve Mısır İçin Savaş"
+ },
+ {
+  "baseSlug": "the-adventures-of-huckleberry-finn",
+  "seoSlug": "huckleberry-finnin-maceralari",
+  "title": "Huckleberry Finn'in Maceraları"
+ },
+ {
+  "baseSlug": "mother-hulda",
+  "seoSlug": "hulda-ana",
+  "title": "Hulda Ana"
+ },
+ {
+  "baseSlug": "the-legend-of-iara",
+  "seoSlug": "iara-efsanesi-amazonun-denizkizi",
+  "title": "Iara Efsanesi: Amazon'un Denizkızı"
+ },
+ {
+  "baseSlug": "abraham-and-the-stars",
+  "seoSlug": "ibrahim-ve-yildizlar-buyuk-yolculuk",
+  "title": "İbrahim ve Yıldızlar: Büyük Yolculuk"
+ },
+ {
+  "baseSlug": "the-theft-of-iduns-apples",
+  "seoSlug": "idunun-elmalarinin-calinisi",
+  "title": "Idun'un Elmalarının Çalınışı"
+ },
+ {
+  "baseSlug": "icarus-the-boy-who-touched-the-sun",
+  "seoSlug": "ikarus-gunese-dokunan-cocuk",
+  "title": "İkarus: Güneşe Dokunan Çocuk"
+ },
+ {
+  "baseSlug": "the-two-friends",
+  "seoSlug": "iki-arkadas",
+  "title": "İki Arkadaş"
+ },
+ {
+  "baseSlug": "the-two-pigeons",
+  "seoSlug": "iki-guvercin",
+  "title": "İki Güvercin"
+ },
+ {
+  "baseSlug": "the-two-goats",
+  "seoSlug": "iki-keci",
+  "title": "İki Keçi"
+ },
+ {
+  "baseSlug": "a-tale-of-two-cities",
+  "seoSlug": "iki-sehrin-hikayesi",
+  "title": "İki Şehrin Hikayesi"
+ },
+ {
+  "baseSlug": "the-two-pots",
+  "seoSlug": "iki-tencere",
+  "title": "İki Tencere"
+ },
+ {
+  "baseSlug": "two-bad-mice",
+  "seoSlug": "iki-yaramaz-farenin-hikayesi",
+  "title": "İki Yaramaz Fare'nin Hikayesi"
+ },
+ {
+  "baseSlug": "two-travelers-and-a-bear",
+  "seoSlug": "iki-yolcu-ve-bir-ayi",
+  "title": "İki Yolcu ve Bir Ayı"
+ },
+ {
+  "baseSlug": "elijah-and-the-chariot-of-fire",
+  "seoSlug": "ilyas-ve-atesten-araba",
+  "title": "İlyas ve Ateşten Araba"
+ },
+ {
+  "baseSlug": "the-emperors-new-clothes",
+  "seoSlug": "imparatorun-yeni-giysileri",
+  "title": "İmparatorun Yeni Giysileri"
+ },
+ {
+  "baseSlug": "the-birthday-of-the-infanta",
+  "seoSlug": "infantanin-dogum-gunu",
+  "title": "İnfantanın Doğum Günü"
+ },
+ {
+  "baseSlug": "jesus-calms-the-storm",
+  "seoSlug": "isa-firtinayi-dindiriyor",
+  "title": "İsa Fırtınayı Dindiriyor"
+ },
+ {
+  "baseSlug": "jesus-and-the-children",
+  "seoSlug": "isa-ve-cocuklar",
+  "title": "İsa ve Çocuklar"
+ },
+ {
+  "baseSlug": "isis-and-osiris",
+  "seoSlug": "isis-ve-osiris",
+  "title": "İsis ve Osiris"
+ },
+ {
+  "baseSlug": "issun-boshi",
+  "seoSlug": "issun-boshi-bir-parmak-cocuk",
+  "title": "Issun-boshi (Bir Parmak Çocuk)"
+ },
+ {
+  "baseSlug": "the-good-bargain",
+  "seoSlug": "iyi-bir-anlasma",
+  "title": "İyi Bir Anlaşma"
+ },
+ {
+  "baseSlug": "the-good-shepherd",
+  "seoSlug": "iyi-coban",
+  "title": "İyi Çoban"
+ },
+ {
+  "baseSlug": "the-good-sea-monster",
+  "seoSlug": "iyi-kalpli-deniz-canavari",
+  "title": "İyi Kalpli Deniz Canavarı"
+ },
+ {
+  "baseSlug": "jack-pumpkinhead-and-the-sawhorse",
+  "seoSlug": "jack-balkabagi-ve-tahta-at",
+  "title": "Jack Balkabağı ve Tahta At"
+ },
+ {
+  "baseSlug": "jack-and-the-beanstalk",
+  "seoSlug": "jack-ve-fasulye-sirigi",
+  "title": "Jack ve Fasulye Sırığı"
+ },
+ {
+  "baseSlug": "jason-argonauts-golden-fleece",
+  "seoSlug": "jason-ve-argonotlar-altin-postun-pesinde",
+  "title": "Jason ve Argonotlar: Altın Post'un Peşinde"
+ },
+ {
+  "baseSlug": "jemima-puddle-duck",
+  "seoSlug": "jemima-puddle-duckun-hikayesi",
+  "title": "Jemima Puddle-Duck'un Hikayesi"
+ },
+ {
+  "baseSlug": "johnny-appleseed",
+  "seoSlug": "johnny-elma-tohumu",
+  "title": "Johnny Elma Tohumu"
+ },
+ {
+  "baseSlug": "jupiter-and-the-monkey",
+  "seoSlug": "jupiter-ve-maymun",
+  "title": "Jüpiter ve Maymun"
+ },
+ {
+  "baseSlug": "kachi-kachi-yama",
+  "seoSlug": "kachi-kachi-dagi-catirti-dagi",
+  "title": "Kachi-Kachi Dağı (Çatırtı Dağı)"
+ },
+ {
+  "baseSlug": "the-velveteen-rabbit",
+  "seoSlug": "kadife-tavsan",
+  "title": "Kadife Tavşan"
+ },
+ {
+  "baseSlug": "cuerdas-de-terciopelo",
+  "seoSlug": "kadife-yaylilar",
+  "title": "Kadife yaylılar"
+ },
+ {
+  "baseSlug": "the-wedding-at-cana",
+  "seoSlug": "kanadaki-dugun",
+  "title": "Kana'daki Düğün"
+ },
+ {
+  "baseSlug": "the-canary-prince",
+  "seoSlug": "kanarya-prens",
+  "title": "Kanarya Prens"
+ },
+ {
+  "baseSlug": "pegasus-poulsson",
+  "seoSlug": "kanatli-at-pegasus",
+  "title": "Kanatlı At Pegasus"
+ },
+ {
+  "baseSlug": "el-kancil-y-los-cocodrilos",
+  "seoSlug": "kancil-timsahlar-ve-bonk-koprusu",
+  "title": "Kancil, Timsahlar ve Bonk Köprüsü"
+ },
+ {
+  "baseSlug": "the-tortoise-and-the-ducks",
+  "seoSlug": "kaplumbaga-ve-ordekler",
+  "title": "Kaplumbağa ve Ördekler"
+ },
+ {
+  "baseSlug": "captain-stormalong",
+  "seoSlug": "kaptan-stormalong-dev-denizci",
+  "title": "Kaptan Stormalong: Dev Denizci"
+ },
+ {
+  "baseSlug": "the-raven-and-the-swan",
+  "seoSlug": "karga-ve-kugu",
+  "title": "Karga ve Kuğu"
+ },
+ {
+  "baseSlug": "the-crow-and-the-pitcher",
+  "seoSlug": "karga-ve-surahi",
+  "title": "Karga ve Sürahi"
+ },
+ {
+  "baseSlug": "the-ant-and-the-grasshopper",
+  "seoSlug": "karinca-ve-cekirge",
+  "title": "Karınca ve Çekirge"
+ },
+ {
+  "baseSlug": "the-ant-and-the-dove",
+  "seoSlug": "karinca-ve-guvercin",
+  "title": "Karınca ve Güvercin"
+ },
+ {
+  "baseSlug": "the-ants-and-the-grasshopper",
+  "seoSlug": "karincalar-ve-cekirge",
+  "title": "Karıncalar ve Çekirge"
+ },
+ {
+  "baseSlug": "the-snow-queen",
+  "seoSlug": "karlar-kralicesi",
+  "title": "Karlar Kraliçesi"
+ },
+ {
+  "baseSlug": "the-eagle-and-the-beetle",
+  "seoSlug": "kartal-ve-bocek",
+  "title": "Kartal ve Böcek"
+ },
+ {
+  "baseSlug": "the-eagle-and-the-kite",
+  "seoSlug": "kartal-ve-sahin",
+  "title": "Kartal ve Şahin"
+ },
+ {
+  "baseSlug": "the-eagle-and-the-jackdaw",
+  "seoSlug": "kartal-ve-saksagan",
+  "title": "Kartal ve Saksağan"
+ },
+ {
+  "baseSlug": "the-eagle-and-the-fox",
+  "seoSlug": "kartal-ve-tilki",
+  "title": "Kartal ve Tilki"
+ },
+ {
+  "baseSlug": "the-mule",
+  "seoSlug": "katir",
+  "title": "Katır"
+ },
+ {
+  "baseSlug": "the-fighting-bulls-and-the-frog",
+  "seoSlug": "kavga-eden-bogalar-ve-kurbaga",
+  "title": "Kavga Eden Boğalar ve Kurbağa"
+ },
+ {
+  "baseSlug": "uriko-hime",
+  "seoSlug": "kavun-prenses",
+  "title": "Kavun Prenses"
+ },
+ {
+  "baseSlug": "the-prodigal-son",
+  "seoSlug": "kaybolan-ogul",
+  "title": "Kaybolan Oğul"
+ },
+ {
+  "baseSlug": "in-search-of-the-castaways",
+  "seoSlug": "kayip-denizcilerin-pesinde",
+  "title": "Kayıp Denizcilerin Peşinde"
+ },
+ {
+  "baseSlug": "the-lost-world",
+  "seoSlug": "kayip-dunya",
+  "title": "Kayıp Dünya"
+ },
+ {
+  "baseSlug": "negrinho-do-pastoreio",
+  "seoSlug": "kayip-esyalari-bulan-cocuk-negrinho-do-pastoreio",
+  "title": "Kayıp Eşyaları Bulan Çocuk: Negrinho do Pastoreio"
+ },
+ {
+  "baseSlug": "the-lost-sheep",
+  "seoSlug": "kayip-kuzu",
+  "title": "Kayıp Kuzu"
+ },
+ {
+  "baseSlug": "the-lost-coin",
+  "seoSlug": "kayip-madeni-para",
+  "title": "Kayıp Madeni Para"
+ },
+ {
+  "baseSlug": "the-lost-star",
+  "seoSlug": "kayip-yildiz",
+  "title": "Kayıp Yıldız"
+ },
+ {
+  "baseSlug": "the-goose-and-the-golden-egg",
+  "seoSlug": "kaz-ve-altin-yumurta",
+  "title": "Kaz ve Altın Yumurta"
+ },
+ {
+  "baseSlug": "the-goatherd-and-the-goat",
+  "seoSlug": "keci-coban-ve-keci",
+  "title": "Keçi Çobanı ve Keçi"
+ },
+ {
+  "baseSlug": "the-cat-the-weasel-and-the-rabbit",
+  "seoSlug": "kedi-gelincik-ve-tavsan",
+  "title": "Kedi, Gelincik ve Tavşan"
+ },
+ {
+  "baseSlug": "the-cat-the-cock-and-the-young-mouse",
+  "seoSlug": "kedi-horoz-ve-genc-fare",
+  "title": "Kedi, Horoz ve Genç Fare"
+ },
+ {
+  "baseSlug": "bastet-the-cat-goddess",
+  "seoSlug": "kedi-tanrica-bastet",
+  "title": "Kedi Tanrıça Bastet"
+ },
+ {
+  "baseSlug": "cat-and-mouse-partners",
+  "seoSlug": "kedi-ve-fare-tatli-bir-ortaklik",
+  "title": "Kedi ve Fare: Tatlı Bir Ortaklık"
+ },
+ {
+  "baseSlug": "the-cat-and-the-birds",
+  "seoSlug": "kedi-ve-kuslar",
+  "title": "Kedi ve Kuşlar"
+ },
+ {
+  "baseSlug": "the-cat-and-the-fox",
+  "seoSlug": "kedi-ve-tilki",
+  "title": "Kedi ve Tilki"
+ },
+ {
+  "baseSlug": "the-cat-and-the-old-rat",
+  "seoSlug": "kedi-ve-yasl-fare",
+  "title": "Kedi ve Yaşlı Fare"
+ },
+ {
+  "baseSlug": "belling-the-cat",
+  "seoSlug": "kediyi-canlamak",
+  "title": "Kediyi Çanlamak"
+ },
+ {
+  "baseSlug": "keloglan",
+  "seoSlug": "keloglan-ve-altin-balik",
+  "title": "Keloğlan ve Altın Balık"
+ },
+ {
+  "baseSlug": "the-cat-that-walked-by-himself",
+  "seoSlug": "kendi-basina-yuruyen-kedi",
+  "title": "Kendi Başına Yürüyen Kedi"
+ },
+ {
+  "baseSlug": "the-vain-jackdaw",
+  "seoSlug": "kibirli-saksagan-ve-odunc-tuyler",
+  "title": "Kibirli Saksağan ve Ödünç Tüyler"
+ },
+ {
+  "baseSlug": "kintaro",
+  "seoSlug": "kintaro-altin-cocuk",
+  "title": "Kintaro (Altın Çocuk)"
+ },
+ {
+  "baseSlug": "little-red-riding-hood",
+  "seoSlug": "kirmizi-baslikli-kiz-ormanda-sihirli-macera",
+  "title": "Kırmızı Başlıklı Kız: Ormanda Sihirli Macera"
+ },
+ {
+  "baseSlug": "the-porcupine-and-the-snakes",
+  "seoSlug": "kirpi-ve-yilanlar",
+  "title": "Kirpi ve Yılanlar"
+ },
+ {
+  "baseSlug": "the-winters-tale",
+  "seoSlug": "kis-masali",
+  "title": "Kış Masalı"
+ },
+ {
+  "baseSlug": "a-study-in-scarlet",
+  "seoSlug": "kizil-dosya",
+  "title": "Kızıl Dosya"
+ },
+ {
+  "baseSlug": "the-red-headed-league",
+  "seoSlug": "kizil-saclilar-birligi",
+  "title": "Kızıl Saçlılar Birliği"
+ },
+ {
+  "baseSlug": "squirrel-nutkin",
+  "seoSlug": "kizil-sincap-nutkinin-hikayesi",
+  "title": "Kızıl Sincap Nutkin'in Hikayesi"
+ },
+ {
+  "baseSlug": "the-coach-and-the-fly",
+  "seoSlug": "koc-ve-sinek",
+  "title": "Koç ve Sinek"
+ },
+ {
+  "baseSlug": "pinocchio-talking-cricket",
+  "seoSlug": "konusan-circir-bocegi",
+  "title": "Konuşan Cırcır Böceği"
+ },
+ {
+  "baseSlug": "the-dog-the-cock-and-the-fox",
+  "seoSlug": "kopek-horoz-ve-tilki",
+  "title": "Köpek, Horoz ve Tilki"
+ },
+ {
+  "baseSlug": "the-dog-and-his-masters-dinner",
+  "seoSlug": "kopek-ve-efendisinin-yemegi",
+  "title": "Köpek ve Efendisinin Yemeği"
+ },
+ {
+  "baseSlug": "the-dog-and-the-shadow",
+  "seoSlug": "kopek-ve-golge",
+  "title": "Köpek ve Gölge"
+ },
+ {
+  "baseSlug": "the-dog-and-the-oyster",
+  "seoSlug": "kopek-ve-istiridye",
+  "title": "Köpek ve İstiridye"
+ },
+ {
+  "baseSlug": "the-dog-and-his-reflection",
+  "seoSlug": "kopek-ve-yansimasi",
+  "title": "Köpek ve Yansıması"
+ },
+ {
+  "baseSlug": "the-dogs-and-and-the-hides",
+  "seoSlug": "kopekler-ve-deriler",
+  "title": "Köpekler ve Deriler"
+ },
+ {
+  "baseSlug": "the-dogs-and-the-fox",
+  "seoSlug": "kopekler-ve-tilki",
+  "title": "Köpekler ve Tilki"
+ },
+ {
+  "baseSlug": "the-cowardly-lion-and-the-hungry-tiger",
+  "seoSlug": "korkak-aslan-ve-ac-kaplan",
+  "title": "Korkak Aslan ve Aç Kaplan"
+ },
+ {
+  "baseSlug": "the-scarecrow-and-the-tin-woodman",
+  "seoSlug": "korkuluk-ve-teneke-adam",
+  "title": "Korkuluk ve Teneke Adam"
+ },
+ {
+  "baseSlug": "juan-sin-miedo",
+  "seoSlug": "korkusuz-can",
+  "title": "Korkusuz Can"
+ },
+ {
+  "baseSlug": "fearless-giovanni",
+  "seoSlug": "korkusuz-giovanni",
+  "title": "Korkusuz Giovanni"
+ },
+ {
+  "baseSlug": "the-wolf-in-sheeps-clothing",
+  "seoSlug": "koyun-postuna-burunmus-kurt",
+  "title": "Koyun Postuna Bürünmüş Kurt"
+ },
+ {
+  "baseSlug": "the-sheep-and-the-pig",
+  "seoSlug": "koyun-ve-domuz",
+  "title": "Koyun ve Domuz"
+ },
+ {
+  "baseSlug": "king-arthur-sword-in-the-stone",
+  "seoSlug": "kral-arthurun-hikayesi-kral-olacak-cocuk",
+  "title": "Kral Arthur'un Hikayesi: Kral Olacak Çocuk"
+ },
+ {
+  "baseSlug": "the-frogs-who-wished-for-a-king",
+  "seoSlug": "kral-isteyen-kurbagalar",
+  "title": "Kral İsteyen Kurbağalar"
+ },
+ {
+  "baseSlug": "king-thrushbeard",
+  "seoSlug": "kral-karatavuk",
+  "title": "Kral Karatavuk"
+ },
+ {
+  "baseSlug": "king-lear-and-his-three-daughters",
+  "seoSlug": "kral-lear-ve-uc-kizi",
+  "title": "Kral Lear ve Üç Kızı"
+ },
+ {
+  "baseSlug": "king-midas-golden-touch",
+  "seoSlug": "kral-midasin-hikayesi-altin-dokunusun-laneti",
+  "title": "Kral Midas'ın Hikayesi: Altın Dokunuşun Laneti"
+ },
+ {
+  "baseSlug": "queen-esther-saves-her-people",
+  "seoSlug": "kralice-esther-halkini-kurtariyor",
+  "title": "Kraliçe Esther Halkını Kurtarıyor"
+ },
+ {
+  "baseSlug": "the-crystal-ball",
+  "seoSlug": "kristal-kure",
+  "title": "Kristal Küre"
+ },
+ {
+  "baseSlug": "estrellas-de-cristal",
+  "seoSlug": "kristal-yildizlar",
+  "title": "Kristal yıldızlar"
+ },
+ {
+  "baseSlug": "the-swallow-and-the-crow",
+  "seoSlug": "krlangc-ve-kuzgun",
+  "title": "Kırlangıç ve Kuzgun"
+ },
+ {
+  "baseSlug": "the-little-plant",
+  "seoSlug": "kucuk-bitki",
+  "title": "Küçük Bitki"
+ },
+ {
+  "baseSlug": "the-little-mermaid",
+  "seoSlug": "kucuk-denizkizi",
+  "title": "Küçük Denizkızı"
+ },
+ {
+  "baseSlug": "little-gustava-and-her-animals",
+  "seoSlug": "kucuk-gustava-ve-hayvanlari",
+  "title": "Küçük Gustava ve Hayvanları"
+ },
+ {
+  "baseSlug": "the-little-dove",
+  "seoSlug": "kucuk-guvercin",
+  "title": "Küçük Güvercin"
+ },
+ {
+  "baseSlug": "the-little-match-seller",
+  "seoSlug": "kucuk-kibritci-kiz",
+  "title": "Küçük Kibritçi Kız"
+ },
+ {
+  "baseSlug": "the-little-red-hen",
+  "seoSlug": "kucuk-kirmizi-tavuk",
+  "title": "Küçük Kırmızı Tavuk"
+ },
+ {
+  "baseSlug": "the-little-prince",
+  "seoSlug": "kucuk-prens",
+  "title": "Küçük Prens"
+ },
+ {
+  "baseSlug": "cinderella",
+  "seoSlug": "kul-kedisi",
+  "title": "Kül Kedisi"
+ },
+ {
+  "baseSlug": "the-sandman",
+  "seoSlug": "kum-adam-tatli-ruyalar-getiren-adam",
+  "title": "Kum Adam: Tatlı Rüyalar Getiren Adam"
+ },
+ {
+  "baseSlug": "the-cobbler-and-the-financier",
+  "seoSlug": "kundura-tamircisi-ve-zengin-adam",
+  "title": "Kundura Tamircisi ve Zengin Adam"
+ },
+ {
+  "baseSlug": "the-frog-prince",
+  "seoSlug": "kurbaga-prens",
+  "title": "Kurbağa Prens"
+ },
+ {
+  "baseSlug": "the-frog-and-the-mouse",
+  "seoSlug": "kurbaga-ve-fare",
+  "title": "Kurbağa ve Fare"
+ },
+ {
+  "baseSlug": "toads-and-diamonds",
+  "seoSlug": "kurbagalar-ve-elmaslar",
+  "title": "Kurbağalar ve Elmaslar"
+ },
+ {
+  "baseSlug": "the-frogs-and-the-ox",
+  "seoSlug": "kurbagalar-ve-okuz",
+  "title": "Kurbağalar ve Öküz"
+ },
+ {
+  "baseSlug": "the-frogs-and-the-fairies",
+  "seoSlug": "kurbagalar-ve-periler",
+  "title": "Kurbağalar ve Periler"
+ },
+ {
+  "baseSlug": "the-wolf-and-the-lion",
+  "seoSlug": "kurt-ve-aslan",
+  "title": "Kurt ve Aslan"
+ },
+ {
+  "baseSlug": "the-wolf-and-the-shepherd",
+  "seoSlug": "kurt-ve-coban",
+  "title": "Kurt ve Çoban"
+ },
+ {
+  "baseSlug": "the-wolf-and-the-ass",
+  "seoSlug": "kurt-ve-esek",
+  "title": "Kurt ve Eşek"
+ },
+ {
+  "baseSlug": "the-wolf-and-the-house-dog",
+  "seoSlug": "kurt-ve-ev-kopegi",
+  "title": "Kurt ve Ev Köpeği"
+ },
+ {
+  "baseSlug": "the-wolf-and-his-shadow",
+  "seoSlug": "kurt-ve-golgesi",
+  "title": "Kurt ve Gölgesi"
+ },
+ {
+  "baseSlug": "the-wolf-and-the-goat",
+  "seoSlug": "kurt-ve-keci",
+  "title": "Kurt ve Keçi"
+ },
+ {
+  "baseSlug": "the-wolf-and-the-sheep",
+  "seoSlug": "kurt-ve-koyun",
+  "title": "Kurt ve Koyun"
+ },
+ {
+  "baseSlug": "the-wolf-and-the-lamb",
+  "seoSlug": "kurt-ve-kuzu",
+  "title": "Kurt ve Kuzu"
+ },
+ {
+  "baseSlug": "the-wolf-and-the-crane",
+  "seoSlug": "kurt-ve-turna",
+  "title": "Kurt ve Turna"
+ },
+ {
+  "baseSlug": "the-wolf-and-the-seven-young-kids",
+  "seoSlug": "kurt-ve-yedi-kucuk-oglak",
+  "title": "Kurt ve Yedi Küçük Oğlak"
+ },
+ {
+  "baseSlug": "the-wolf-and-the-lean-dog",
+  "seoSlug": "kurt-ve-zayif-kopek",
+  "title": "Kurt ve Zayıf Köpek"
+ },
+ {
+  "baseSlug": "the-wolf-the-kid-and-the-goat",
+  "seoSlug": "kurt-yavru-ve-keci",
+  "title": "Kurt, Yavru, ve Keçi"
+ },
+ {
+  "baseSlug": "the-wolves-and-the-sheep",
+  "seoSlug": "kurtlar-ve-koyunlar",
+  "title": "Kurtlar ve Koyunlar"
+ },
+ {
+  "baseSlug": "the-birds-the-beasts-and-the-bat",
+  "seoSlug": "kuslar-hayvanlar-ve-yarasa",
+  "title": "Kuşlar, Hayvanlar ve Yarasa"
+ },
+ {
+  "baseSlug": "the-fox-without-a-tail",
+  "seoSlug": "kuyruksuz-tilki",
+  "title": "Kuyruksuz Tilki"
+ },
+ {
+  "baseSlug": "the-north-wind-and-the-sun",
+  "seoSlug": "kuzey-ruzgari-ve-gunes",
+  "title": "Kuzey Rüzgarı ve Güneş"
+ },
+ {
+  "baseSlug": "lazarillo-de-tormes",
+  "seoSlug": "lazarillo-de-tormesin-maceralari",
+  "title": "Lazarillo de Tormes'in Maceraları"
+ },
+ {
+  "baseSlug": "the-story-of-lazarus",
+  "seoSlug": "lazarusun-hikayesi",
+  "title": "Lazarus'un Hikayesi"
+ },
+ {
+  "baseSlug": "how-the-leopard-got-his-spots",
+  "seoSlug": "leoparin-benekleri-nasil-oldu",
+  "title": "Leoparın Benekleri Nasıl Oldu"
+ },
+ {
+  "baseSlug": "the-children-of-lir",
+  "seoSlug": "lirin-cocuklari",
+  "title": "Lir'in Çocukları"
+ },
+ {
+  "baseSlug": "the-loch-ness-monster",
+  "seoSlug": "loch-ness-canavari",
+  "title": "Loch Ness Canavarı"
+ },
+ {
+  "baseSlug": "loki-and-the-dwarves-treasures",
+  "seoSlug": "loki-ve-cucelerin-hazineleri",
+  "title": "Loki ve Cücelerin Hazineleri"
+ },
+ {
+  "baseSlug": "mabel-on-midsummer-day",
+  "seoSlug": "mabelin-yaz-gundonumu-gunu",
+  "title": "Mabel'in Yaz Gündönümü Günü"
+ },
+ {
+  "baseSlug": "becquer-the-moorish-cave",
+  "seoSlug": "magribi-prensesin-magarasi",
+  "title": "Mağribi Prensesin Mağarası"
+ },
+ {
+  "baseSlug": "malin-kundang-y-el-bate-del-karma",
+  "seoSlug": "malin-kundang-ve-karmanin-sopasi",
+  "title": "Malin Kundang ve Karmanın Sopası"
+ },
+ {
+  "baseSlug": "manco-capac-and-mama-ocllo",
+  "seoSlug": "manco-capac-ve-mama-ocllo",
+  "title": "Manco Capac ve Mama Ocllo"
+ },
+ {
+  "baseSlug": "magic-for-marigold",
+  "seoSlug": "marigold-icin-buyu",
+  "title": "Marigold İçin Büyü"
+ },
+ {
+  "baseSlug": "the-power-of-fables",
+  "seoSlug": "masallarin-gucu",
+  "title": "Masalların Gücü"
+ },
+ {
+  "baseSlug": "the-blue-bird",
+  "seoSlug": "mavi-kus",
+  "title": "Mavi Kuş"
+ },
+ {
+  "baseSlug": "pinocchio-blue-fairy",
+  "seoSlug": "mavi-peri",
+  "title": "Mavi Peri"
+ },
+ {
+  "baseSlug": "bluebeard",
+  "seoSlug": "mavi-sakal",
+  "title": "Mavi Sakal"
+ },
+ {
+  "baseSlug": "the-adventure-of-the-blue-carbuncle",
+  "seoSlug": "mavi-yakutun-macerasi",
+  "title": "Mavi Yakut'un Macerası"
+ },
+ {
+  "baseSlug": "the-adventures-of-maya-the-bee",
+  "seoSlug": "maya-arinin-maceralari-cesur-kucuk-arinin-yolculugu",
+  "title": "Maya Arının Maceraları: Cesur Küçük Arının Yolculuğu"
+ },
+ {
+  "baseSlug": "maya-labyrinth-of-time-mirrors",
+  "seoSlug": "maya-ve-zamanin-aynalar-labirenti",
+  "title": "Maya ve Zamanın Aynalar Labirenti"
+ },
+ {
+  "baseSlug": "the-monkey-and-the-camel",
+  "seoSlug": "maymun-ve-deve",
+  "title": "Maymun ve Deve"
+ },
+ {
+  "baseSlug": "the-monkey-and-the-cat",
+  "seoSlug": "maymun-ve-kedi",
+  "title": "Maymun ve Kedi"
+ },
+ {
+  "baseSlug": "the-monkey-and-the-crocodile",
+  "seoSlug": "maymun-ve-timsah",
+  "title": "Maymun ve Timsah"
+ },
+ {
+  "baseSlug": "saru-kani-gassen",
+  "seoSlug": "maymun-ve-yengecin-savasi",
+  "title": "Maymun ve Yengecin Savaşı"
+ },
+ {
+  "baseSlug": "the-monkey-and-the-dolphin",
+  "seoSlug": "maymun-ve-yunus",
+  "title": "Maymun ve Yunus"
+ },
+ {
+  "baseSlug": "the-story-of-medusa-and-perseus-the-hero-and-the-mirror-shield",
+  "seoSlug": "medusa-ve-perseusun-hikayesi-kahraman-ve-ayna-kalkan",
+  "title": "Medusa ve Perseus'un Hikayesi: Kahraman ve Ayna Kalkan"
+ },
+ {
+  "baseSlug": "the-discontented-pendulum",
+  "seoSlug": "memnun-olmayan-sarkac",
+  "title": "Memnun Olmayan Sarkaç"
+ },
+ {
+  "baseSlug": "mercury-and-the-woodman",
+  "seoSlug": "merkur-ve-oduncu",
+  "title": "Merkür ve Oduncu"
+ },
+ {
+  "baseSlug": "our-ladys-child",
+  "seoSlug": "meryem-ananin-cocugu",
+  "title": "Meryem Ana'nın Çocuğu"
+ },
+ {
+  "baseSlug": "the-oak-and-the-reeds",
+  "seoSlug": "mese-ve-kamslar",
+  "title": "Meşe ve Kamışlar"
+ },
+ {
+  "baseSlug": "the-quest-for-mjolnir",
+  "seoSlug": "mjolnirin-pesinde",
+  "title": "Mjolnir'in Peşinde"
+ },
+ {
+  "baseSlug": "momotaro",
+  "seoSlug": "momotaro-seftali-cocuk",
+  "title": "Momotaro (Şeftali Çocuk)"
+ },
+ {
+  "baseSlug": "becquer-the-gnome",
+  "seoSlug": "moncayonun-cucesi",
+  "title": "Moncayo'nun Cücesi"
+ },
+ {
+  "baseSlug": "mowglis-brothers",
+  "seoSlug": "mowglinin-kardesleri",
+  "title": "Mowgli'nin Kardeşleri"
+ },
+ {
+  "baseSlug": "the-miraculous-catch-of-fish",
+  "seoSlug": "mucizevi-balik-avi",
+  "title": "Mucizevi Balık Avı"
+ },
+ {
+  "baseSlug": "mulan",
+  "seoSlug": "mulan",
+  "title": "Mulan"
+ },
+ {
+  "baseSlug": "moses-and-the-red-sea",
+  "seoSlug": "musa-ve-kizildeniz",
+  "title": "Musa ve Kızıldeniz"
+ },
+ {
+  "baseSlug": "moses-and-the-burning-bush",
+  "seoSlug": "musa-ve-yanan-cali",
+  "title": "Musa ve Yanan Çalı"
+ },
+ {
+  "baseSlug": "happy-prince",
+  "seoSlug": "mutlu-prens",
+  "title": "Mutlu Prens"
+ },
+ {
+  "baseSlug": "la-caja-de-musica",
+  "seoSlug": "muzik-kutusu",
+  "title": "Müzik kutusu"
+ },
+ {
+  "baseSlug": "the-legend-of-nanduti",
+  "seoSlug": "nanduti-danteli-efsanesi",
+  "title": "Nanduti Danteli Efsanesi"
+ },
+ {
+  "baseSlug": "baby-moses-in-the-river",
+  "seoSlug": "nehirdeki-bebek-musa",
+  "title": "Nehirdeki Bebek Musa"
+ },
+ {
+  "baseSlug": "the-night-before-christmas",
+  "seoSlug": "noel-gecesi",
+  "title": "Noel Gecesi"
+ },
+ {
+  "baseSlug": "the-creation-of-the-world-norse",
+  "seoSlug": "nors-dunyasinin-nasil-yaratildigi",
+  "title": "Nors Dünyasının Nasıl Yaratıldığı"
+ },
+ {
+  "baseSlug": "noahs-ark",
+  "seoSlug": "nuhun-gemisi",
+  "title": "Nuh'un Gemisi"
+ },
+ {
+  "baseSlug": "the-cricket-on-the-hearth",
+  "seoSlug": "ocakta-circir-bocegi",
+  "title": "Ocakta Cırcır Böceği"
+ },
+ {
+  "baseSlug": "how-odin-got-wisdom",
+  "seoSlug": "odin-bilgeligini-nasil-kazandi",
+  "title": "Odin Bilgeliğini Nasıl Kazandı"
+ },
+ {
+  "baseSlug": "odin-and-the-ravens",
+  "seoSlug": "odin-ve-kuzgunlar",
+  "title": "Odin ve Kuzgunlar"
+ },
+ {
+  "baseSlug": "the-story-of-odysseus-and-the-cyclops",
+  "seoSlug": "odysseus-ve-kiklopun-hikayesi-canavar-ve-hic-kimse",
+  "title": "Odysseus ve Kiklop'un Hikayesi: Canavar ve 'Hiç Kimse'"
+ },
+ {
+  "baseSlug": "odysseus-and-the-bag-of-winds",
+  "seoSlug": "odysseus-ve-ruzgar-torbasi",
+  "title": "Odysseus ve Rüzgar Torbası"
+ },
+ {
+  "baseSlug": "odysseus-and-the-sirens",
+  "seoSlug": "odysseus-ve-sirenler",
+  "title": "Odysseus ve Sirenler"
+ },
+ {
+  "baseSlug": "odysseus-returns-to-ithaca",
+  "seoSlug": "odysseusun-ithakaya-donusu",
+  "title": "Odysseus'un İthaka'ya Dönüşü"
+ },
+ {
+  "baseSlug": "oisin-and-the-land-of-youth",
+  "seoSlug": "oisin-ve-genclik-ulkesi",
+  "title": "Oisin ve Gençlik Ülkesi"
+ },
+ {
+  "baseSlug": "pinocchio-school-days",
+  "seoSlug": "okul-gunleri",
+  "title": "Okul Günleri"
+ },
+ {
+  "baseSlug": "the-oxen-and-the-wheels",
+  "seoSlug": "okuzler-ve-tekerlekler",
+  "title": "Öküzler ve Tekerlekler"
+ },
+ {
+  "baseSlug": "oliver-twist",
+  "seoSlug": "oliver-twist",
+  "title": "Oliver Twist"
+ },
+ {
+  "baseSlug": "the-ten-commandments",
+  "seoSlug": "on-emir-ates-dagi",
+  "title": "On Emir: Ateş Dağı"
+ },
+ {
+  "baseSlug": "the-twelve-brothers",
+  "seoSlug": "on-iki-kardes",
+  "title": "On İki Kardeş"
+ },
+ {
+  "baseSlug": "twelfth-night",
+  "seoSlug": "on-ikinci-gece",
+  "title": "On İkinci Gece"
+ },
+ {
+  "baseSlug": "orpheus-and-eurydice",
+  "seoSlug": "orfeus-ve-eurydicenin-hikayesi-olumu-asan-bir-ask",
+  "title": "Orfeus ve Eurydice'nin Hikayesi: Ölümü Aşan Bir Aşk"
+ },
+ {
+  "baseSlug": "becquer-master-perez-the-organist",
+  "seoSlug": "organist-usta-perez",
+  "title": "Organist Usta Perez"
+ },
+ {
+  "baseSlug": "flauta-del-bosque",
+  "seoSlug": "orman-flutu",
+  "title": "Orman flütü"
+ },
+ {
+  "baseSlug": "the-forest-and-the-woodsman",
+  "seoSlug": "orman-ve-oduncu",
+  "title": "Orman ve Oduncu"
+ },
+ {
+  "baseSlug": "pinocchio-land-of-toys",
+  "seoSlug": "oyuncaklar-ulkesi",
+  "title": "Oyuncaklar Ülkesi"
+ },
+ {
+  "baseSlug": "ozma-and-the-little-wizard",
+  "seoSlug": "ozma-ve-kucuk-buyucu",
+  "title": "Ozma ve Küçük Büyücü"
+ },
+ {
+  "baseSlug": "the-acorn-and-the-pumpkin",
+  "seoSlug": "palamut-ve-kabak",
+  "title": "Palamut ve Kabak"
+ },
+ {
+  "baseSlug": "snow-white",
+  "seoSlug": "pamuk-prenses",
+  "title": "Snow White"
+ },
+ {
+  "baseSlug": "the-story-of-pandoras-box-curiosity-and-the-tiny-light",
+  "seoSlug": "pandoranin-kutusu-merak-ve-kucuk-isik",
+  "title": "Pandora'nın Kutusu: Merak ve Küçük Işık"
+ },
+ {
+  "baseSlug": "the-shoes-that-were-danced-to-pieces",
+  "seoSlug": "parcalanan-ayakkabilar",
+  "title": "Parçalanan Ayakkabılar"
+ },
+ {
+  "baseSlug": "tom-thumb",
+  "seoSlug": "parmak-cocuk",
+  "title": "Parmak Çocuk"
+ },
+ {
+  "baseSlug": "thumbelina",
+  "seoSlug": "parmak-kiz",
+  "title": "Parmak Kız"
+ },
+ {
+  "baseSlug": "the-easter-story",
+  "seoSlug": "paskalya-hikayesi",
+  "title": "Paskalya Hikayesi"
+ },
+ {
+  "baseSlug": "paul-bunyan",
+  "seoSlug": "paul-bunyan-ve-mavi-okuz-babe",
+  "title": "Paul Bunyan ve Mavi Öküz Babe"
+ },
+ {
+  "baseSlug": "the-story-of-pegasus",
+  "seoSlug": "pegasusun-hikayesi-kanatli-at-ve-kahraman-bellerophon",
+  "title": "Pegasus'un Hikayesi: Kanatlı At ve Kahraman Bellerophon"
+ },
+ {
+  "baseSlug": "the-pink",
+  "seoSlug": "pembe",
+  "title": "Pembe"
+ },
+ {
+  "baseSlug": "the-fairy-mound-and-the-stolen-child",
+  "seoSlug": "peri-tepesi-ve-kacirilan-cocuk",
+  "title": "Peri Tepesi ve Kaçırılan Çocuk"
+ },
+ {
+  "baseSlug": "the-fairies",
+  "seoSlug": "periler",
+  "title": "Periler"
+ },
+ {
+  "baseSlug": "how-the-fairies-borrowed-the-moon",
+  "seoSlug": "periler-ayi-nasil-odunc-aldi",
+  "title": "Periler Ayı Nasıl Ödünç Aldı"
+ },
+ {
+  "baseSlug": "the-fairies-and-the-dandelion",
+  "seoSlug": "periler-ve-karahindiba",
+  "title": "Periler ve Karahindiba"
+ },
+ {
+  "baseSlug": "the-story-of-persephone-and-hades",
+  "seoSlug": "persephone-ve-hadesin-hikayesi",
+  "title": "Persephone ve Hades'in Hikayesi"
+ },
+ {
+  "baseSlug": "peter-pan",
+  "seoSlug": "peter-pan",
+  "title": "Peter Pan"
+ },
+ {
+  "baseSlug": "the-tale-of-peter-rabbit",
+  "seoSlug": "peter-tavsanin-hikayesi",
+  "title": "Peter Tavşan'ın Hikayesi"
+ },
+ {
+  "baseSlug": "phaethon-and-the-sun-chariot",
+  "seoSlug": "phaethon-ve-gunes-arabasi",
+  "title": "Phaethon ve Güneş Arabası"
+ },
+ {
+  "baseSlug": "piglet-meets-a-heffalump",
+  "seoSlug": "piglet-bir-filgillerle-tanisiyor",
+  "title": "Piglet Bir Filgillerle Tanışıyor"
+ },
+ {
+  "baseSlug": "pinocchio-becomes-real",
+  "seoSlug": "pinokyo-gercek-bir-cocuk-oluyor",
+  "title": "Pinokyo Gerçek Bir Çocuk Oluyor"
+ },
+ {
+  "baseSlug": "pinocchio-and-the-shark-who-boxed",
+  "seoSlug": "pinokyo-ve-tralalero-tralala-boks-yapan-kopekbaligi",
+  "title": "Pinokyo ve Boks Yapan Köpekbalığı"
+ },
+ {
+  "baseSlug": "pocahontas",
+  "seoSlug": "pocahontas-iki-dunya-arasinda-kopru",
+  "title": "Pocahontas: İki Dünya Arasında Köprü"
+ },
+ {
+  "baseSlug": "the-prince-and-the-pauper",
+  "seoSlug": "prens-ve-dilenci",
+  "title": "Prens ve Dilenci"
+ },
+ {
+  "baseSlug": "the-prince-and-the-sphinx",
+  "seoSlug": "prens-ve-sfenks",
+  "title": "Prens ve Sfenks"
+ },
+ {
+  "baseSlug": "kaguya-hime",
+  "seoSlug": "prenses-kaguyanin-hikayesi",
+  "title": "Prenses Kaguya'nın Hikayesi"
+ },
+ {
+  "baseSlug": "the-princess-and-the-pea",
+  "seoSlug": "prenses-ve-bezelye-tanesi",
+  "title": "Prenses ve Bezelye Tanesi"
+ },
+ {
+  "baseSlug": "prometheus",
+  "seoSlug": "prometheusun-hikayesi-insanlik-icin-atesi-calan-titan",
+  "title": "Prometheus'un Hikayesi: İnsanlık İçin Ateşi Çalan Titan"
+ },
+ {
+  "baseSlug": "pucks-mischief-in-the-magic-forest",
+  "seoSlug": "puckun-sihirli-ormanda-yaramazliklari",
+  "title": "Puck'un Sihirli Ormanda Yaramazlıkları"
+ },
+ {
+  "baseSlug": "quetzalcoatl-and-the-maize",
+  "seoSlug": "quetzalcoatl-ve-misir",
+  "title": "Quetzalcoatl ve Mısır"
+ },
+ {
+  "baseSlug": "ra-and-the-sun-boat",
+  "seoSlug": "ra-ve-gunes-teknesi",
+  "title": "Ra ve Güneş Teknesi"
+ },
+ {
+  "baseSlug": "ragnarok",
+  "seoSlug": "ragnarok-tanrilarin-sonu",
+  "title": "Ragnarök: Tanrıların Sonu"
+ },
+ {
+  "baseSlug": "rapunzel",
+  "seoSlug": "rapunzel",
+  "title": "Rapunzel"
+ },
+ {
+  "baseSlug": "rikki-tikki-tavi",
+  "seoSlug": "rikki-tikki-tavi",
+  "title": "Rikki-Tikki-Tavi"
+ },
+ {
+  "baseSlug": "rip-van-winkle",
+  "seoSlug": "rip-van-winkle",
+  "title": "Rip Van Winkle"
+ },
+ {
+  "baseSlug": "the-leap-at-rhodes",
+  "seoSlug": "rodostaki-sicrayis",
+  "title": "Rodos'taki Sıçrayış"
+ },
+ {
+  "baseSlug": "romeo-and-juliet",
+  "seoSlug": "romeo-ve-juliet",
+  "title": "Romeo ve Juliet"
+ },
+ {
+  "baseSlug": "romulus-and-remus",
+  "seoSlug": "romulus-ve-remus",
+  "title": "Romulus ve Remus"
+ },
+ {
+  "baseSlug": "body-without-soul",
+  "seoSlug": "ruhsuz-beden",
+  "title": "Ruhsuz Beden"
+ },
+ {
+  "baseSlug": "rumpelstiltskin",
+  "seoSlug": "rumpelstiltskin",
+  "title": "Rumpelstiltskin: Gizemli Cüce"
+ },
+ {
+  "baseSlug": "ruth-and-naomi",
+  "seoSlug": "ruth-ve-naomi",
+  "title": "Ruth ve Naomi"
+ },
+ {
+  "baseSlug": "the-wind-and-the-sun-poulsson",
+  "seoSlug": "ruzgar-ve-gunes",
+  "title": "Rüzgar ve Güneş"
+ },
+ {
+  "baseSlug": "the-meeting-of-the-winds",
+  "seoSlug": "ruzgarlarin-bulusmasi",
+  "title": "Rüzgarların Buluşması"
+ },
+ {
+  "baseSlug": "what-the-clock-told-dolly",
+  "seoSlug": "saatin-dollyye-anlattiklari",
+  "title": "Saatin Dolly'ye Anlattıkları"
+ },
+ {
+  "baseSlug": "the-sabine-women",
+  "seoSlug": "sabin-kadinlari",
+  "title": "Sabin Kadınları"
+ },
+ {
+  "baseSlug": "the-steadfast-tin-soldier",
+  "seoSlug": "sabit-kursun-asker-ask-ve-macera",
+  "title": "Sabit Kurşun Asker: Aşk ve Macera"
+ },
+ {
+  "baseSlug": "saci-perere",
+  "seoSlug": "saci-perere-tek-bacakli-yaramaz",
+  "title": "Saci-Perere: Tek Bacaklı Yaramaz"
+ },
+ {
+  "baseSlug": "the-devoted-friend",
+  "seoSlug": "sadik-arkadas",
+  "title": "Sadık Arkadaş"
+ },
+ {
+  "baseSlug": "faithful-johannes",
+  "seoSlug": "sadik-johannes",
+  "title": "Sadık Johannes"
+ },
+ {
+  "baseSlug": "mar-en-calma",
+  "seoSlug": "sakin-deniz",
+  "title": "Sakin deniz"
+ },
+ {
+  "baseSlug": "straw-coal-and-bean",
+  "seoSlug": "saman-copu-komur-ve-fasulye",
+  "title": "Saman Çöpü, Kömür ve Fasulye"
+ },
+ {
+  "baseSlug": "kasa-jizo",
+  "seoSlug": "saman-sapka-jizo",
+  "title": "Saman Şapka Jizo"
+ },
+ {
+  "baseSlug": "the-tale-of-samuel-whiskers",
+  "seoSlug": "samuel-whiskersin-hikayesi",
+  "title": "Samuel Whiskers'ın Hikayesi"
+ },
+ {
+  "baseSlug": "bunbuku-chagama",
+  "seoSlug": "sansli-caydanlik",
+  "title": "Şanslı Çaydanlık"
+ },
+ {
+  "baseSlug": "the-singing-bone",
+  "seoSlug": "sarki-soyleyen-kemik",
+  "title": "Şarkı Söyleyen Kemik"
+ },
+ {
+  "baseSlug": "the-war-prayer",
+  "seoSlug": "savas-duasi",
+  "title": "Savaş Duası"
+ },
+ {
+  "baseSlug": "the-spendthrift-and-the-swallow",
+  "seoSlug": "savurgan-ve-kirlangic",
+  "title": "Savurgan ve Kırlangıç"
+ },
+ {
+  "baseSlug": "the-town-mouse-and-the-country-mouse",
+  "seoSlug": "sehir-faresi-ve-koy-faresi",
+  "title": "Şehir Faresi ve Köy Faresi"
+ },
+ {
+  "baseSlug": "scheherazade",
+  "seoSlug": "sehrazat-ve-1001-gece",
+  "title": "Şehrazat ve 1001 Gece"
+ },
+ {
+  "baseSlug": "sekhmet-and-the-red-lake",
+  "seoSlug": "sekhmet-ve-kizil-gol",
+  "title": "Sekhmet ve Kızıl Göl"
+ },
+ {
+  "baseSlug": "around-the-world-in-eighty-days",
+  "seoSlug": "seksen-gunde-devrialem",
+  "title": "Seksen Günde Devrialem"
+ },
+ {
+  "baseSlug": "the-selkie-and-the-fisherman",
+  "seoSlug": "selkie-ve-balikci",
+  "title": "Selkie ve Balıkçı"
+ },
+ {
+  "baseSlug": "robin-hood-hero-of-sherwood-forest",
+  "seoSlug": "sherwood-ormaninin-kahramani-robin-hood",
+  "title": "Sherwood Ormanı'nın Kahramanı: Robin Hood"
+ },
+ {
+  "baseSlug": "sigurd-the-dragon-slayer",
+  "seoSlug": "sigurd-ve-ejderha-fafnir",
+  "title": "Sigurd ve Ejderha Fafnir"
+ },
+ {
+  "baseSlug": "magic-horse",
+  "seoSlug": "sihirli-at",
+  "title": "Sihirli At"
+ },
+ {
+  "baseSlug": "the-magic-fishbone",
+  "seoSlug": "sihirli-balik-kilcigi",
+  "title": "Sihirli Balık Kılçığı"
+ },
+ {
+  "baseSlug": "the-flies-and-the-honey",
+  "seoSlug": "sinekler-ve-bal",
+  "title": "Sinekler ve Bal"
+ },
+ {
+  "baseSlug": "the-tale-of-sinuhe",
+  "seoSlug": "sinuhenin-hikayesi",
+  "title": "Sinuhe'nin Hikayesi"
+ },
+ {
+  "baseSlug": "kobutori-jiisan",
+  "seoSlug": "sisini-kaybeden-yasli-adam",
+  "title": "Şişini Kaybeden Yaşlı Adam"
+ },
+ {
+  "baseSlug": "sisyphus",
+  "seoSlug": "sisyphusun-hikayesi-tanrilari-kandiran-adam",
+  "title": "Sisyphus'un Hikayesi: Tanrıları Kandıran Adam"
+ },
+ {
+  "baseSlug": "the-gnat-and-the-bull",
+  "seoSlug": "sivrisinek-ve-boga",
+  "title": "Sivrisinek ve Boğa"
+ },
+ {
+  "baseSlug": "the-final-problem",
+  "seoSlug": "son-sorun",
+  "title": "Son Sorun"
+ },
+ {
+  "baseSlug": "the-water-bloom",
+  "seoSlug": "su-cicegi",
+  "title": "Su Çiçeği"
+ },
+ {
+  "baseSlug": "the-judgment-of-solomon",
+  "seoSlug": "suleymanin-hukmu",
+  "title": "Süleyman'ın Hükmü"
+ },
+ {
+  "baseSlug": "the-milkmaid-and-her-pail",
+  "seoSlug": "sutcu-kiz-ve-kovasi",
+  "title": "Sütçü Kız ve Kovası"
+ },
+ {
+  "baseSlug": "the-dairymaid-and-the-pot-of-milk",
+  "seoSlug": "sutcu-kiz-ve-sut-testisi",
+  "title": "Sütçü Kız ve Süt Testisi"
+ },
+ {
+  "baseSlug": "walking-on-water",
+  "seoSlug": "suyun-uzerinde-yurumek",
+  "title": "Suyun Üzerinde Yürümek"
+ },
+ {
+  "baseSlug": "tanabata",
+  "seoSlug": "tanabata-yildiz-festivali",
+  "title": "Tanabata (Yıldız Festivali)"
+ },
+ {
+  "baseSlug": "the-lark-and-her-young-ones",
+  "seoSlug": "tarla-kusu-ve-yavrulari",
+  "title": "Tarla Kuşu ve Yavruları"
+ },
+ {
+  "baseSlug": "the-rabbit-the-weasel-and-the-cat",
+  "seoSlug": "tavsan-gelincik-ve-kedi",
+  "title": "Tavşan, Gelincik ve Kedi"
+ },
+ {
+  "baseSlug": "the-hare-and-the-tortoise",
+  "seoSlug": "tavsan-ile-kaplumbaga",
+  "title": "Tavşan ile Kaplumbağa"
+ },
+ {
+  "baseSlug": "the-hare-and-his-ears",
+  "seoSlug": "tavsan-ve-kulaklari",
+  "title": "Tavşan ve Kulakları"
+ },
+ {
+  "baseSlug": "the-rabbits-ears",
+  "seoSlug": "tavsanin-kulaklari",
+  "title": "Tavşanın Kulakları"
+ },
+ {
+  "baseSlug": "the-hares-and-the-frogs",
+  "seoSlug": "tavsanlar-ve-kurbagalar",
+  "title": "Tavşanlar ve Kurbağalar"
+ },
+ {
+  "baseSlug": "the-peacock",
+  "seoSlug": "tavus-kusu",
+  "title": "Tavus Kuşu"
+ },
+ {
+  "baseSlug": "the-peacock-and-the-crane",
+  "seoSlug": "tavus-kusu-ve-turna",
+  "title": "Tavus Kuşu ve Turna"
+ },
+ {
+  "baseSlug": "riquet-with-the-tuft",
+  "seoSlug": "tepelikli-riquet",
+  "title": "Tepelikli Riquet"
+ },
+ {
+  "baseSlug": "the-boy-who-cried-wolf",
+  "seoSlug": "the-boy-who-cried-wolf",
+  "title": "The Boy Who Cried Wolf"
+ },
+ {
+  "baseSlug": "theseus-and-the-minotaur-terror-in-the-labyrinth",
+  "seoSlug": "theseus-ve-minotaur-labirentteki-korku",
+  "title": "Theseus ve Minotaur: Labirentteki Korku"
+ },
+ {
+  "baseSlug": "thor-and-the-giants",
+  "seoSlug": "thor-ve-devler",
+  "title": "Thor ve Devler"
+ },
+ {
+  "baseSlug": "thoth-and-the-gift-of-writing",
+  "seoSlug": "thoth-ve-yazinin-hediyesi",
+  "title": "Thoth ve Yazının Hediyesi"
+ },
+ {
+  "baseSlug": "tiktok-and-the-nome-king",
+  "seoSlug": "tiktok-ve-nome-krali",
+  "title": "Tiktok ve Nome Kralı"
+ },
+ {
+  "baseSlug": "the-fox-and-the-lion",
+  "seoSlug": "tilki-ve-aslan",
+  "title": "Tilki ve Aslan"
+ },
+ {
+  "baseSlug": "the-fox-and-the-crow",
+  "seoSlug": "tilki-ve-karga",
+  "title": "Tilki ve Karga"
+ },
+ {
+  "baseSlug": "the-fox-and-the-goat",
+  "seoSlug": "tilki-ve-keci",
+  "title": "Tilki ve Keçi"
+ },
+ {
+  "baseSlug": "pinocchio-fox-and-cat",
+  "seoSlug": "tilki-ve-kedi",
+  "title": "Tilki ve Kedi"
+ },
+ {
+  "baseSlug": "the-fox-and-the-hedgehog",
+  "seoSlug": "tilki-ve-kirpi",
+  "title": "Tilki ve Kirpi"
+ },
+ {
+  "baseSlug": "the-fox-and-the-wolf-tuscan",
+  "seoSlug": "tilki-ve-kurt",
+  "title": "Tilki ve Kurt"
+ },
+ {
+  "baseSlug": "the-fox-and-the-leopard",
+  "seoSlug": "tilki-ve-leopar",
+  "title": "Tilki ve Leopar"
+ },
+ {
+  "baseSlug": "the-fox-and-the-stork",
+  "seoSlug": "tilki-ve-leylek",
+  "title": "Tilki ve Leylek"
+ },
+ {
+  "baseSlug": "the-fox-and-the-monkey",
+  "seoSlug": "tilki-ve-maymun",
+  "title": "Tilki ve Maymun"
+ },
+ {
+  "baseSlug": "the-fox-and-the-pheasants",
+  "seoSlug": "tilki-ve-sulunler",
+  "title": "Tilki ve Sülünler"
+ },
+ {
+  "baseSlug": "the-fox-and-the-grapes",
+  "seoSlug": "tilki-ve-uzumler",
+  "title": "Tilki ve Üzümler"
+ },
+ {
+  "baseSlug": "the-fox-and-the-crab",
+  "seoSlug": "tilki-ve-yengec",
+  "title": "Tilki ve Yengeç"
+ },
+ {
+  "baseSlug": "timun-mas-y-el-entrenador-de-madera",
+  "seoSlug": "timun-mas-ve-ahsap-antrenor",
+  "title": "Timun Mas ve Ahşap Antrenör"
+ },
+ {
+  "baseSlug": "the-parable-of-the-sower",
+  "seoSlug": "tohum-ekenin-meseli",
+  "title": "Tohum Ekenin Meseli"
+ },
+ {
+  "baseSlug": "the-adventures-of-tom-sawyer",
+  "seoSlug": "tom-sawyerin-maceralari",
+  "title": "Tom Sawyer'ın Maceraları"
+ },
+ {
+  "baseSlug": "tom-kitten",
+  "seoSlug": "tom-yavru-kedinin-hikayesi",
+  "title": "Tom Yavru Kedinin Hikayesi"
+ },
+ {
+  "baseSlug": "the-mole-and-his-mother",
+  "seoSlug": "toprak-faresi-ve-annesi",
+  "title": "Toprak Faresi ve Annesi"
+ },
+ {
+  "baseSlug": "the-story-of-the-trojan-horse-greatest-trick",
+  "seoSlug": "troya-atinin-hikayesi-tarihin-en-buyuk-hilesi",
+  "title": "Troya Atı'nın Hikayesi: Tarihin En Büyük Hilesi"
+ },
+ {
+  "baseSlug": "tung-tung-sahur-pandilla-caos",
+  "seoSlug": "tung-tung-sahur-ve-kaos-cetesinin-hikayesi",
+  "title": "Tung Tung Sahur ve Kaos Çetesi'nin Hikayesi"
+ },
+ {
+  "baseSlug": "the-crane-wife",
+  "seoSlug": "turna-karisi",
+  "title": "Turna Karısı"
+ },
+ {
+  "baseSlug": "the-pie-and-the-patty-pan",
+  "seoSlug": "turta-ve-kucuk-tepsi-masali",
+  "title": "Turta ve Küçük Tepsi Masalı"
+ },
+ {
+  "baseSlug": "the-devil-with-three-golden-hairs",
+  "seoSlug": "uc-altin-sacli-seytan",
+  "title": "Üç Altın Saçlı Şeytan"
+ },
+ {
+  "baseSlug": "the-three-wise-men",
+  "seoSlug": "uc-bilge-adam",
+  "title": "Üç Bilge Adam"
+ },
+ {
+  "baseSlug": "three-bullocks-and-a-lion",
+  "seoSlug": "uc-boga-ve-bir-aslan",
+  "title": "Üç Boğa ve bir aslan"
+ },
+ {
+  "baseSlug": "the-three-billy-goats-gruff",
+  "seoSlug": "uc-keci-gruff",
+  "title": "Üç Keçi Gruff"
+ },
+ {
+  "baseSlug": "the-gift-of-the-magi",
+  "seoSlug": "uc-kralin-hediyesi",
+  "title": "Üç Kralın Hediyesi"
+ },
+ {
+  "baseSlug": "the-three-little-pigs",
+  "seoSlug": "uc-kucuk-domuz",
+  "title": "Üç Küçük Domuz"
+ },
+ {
+  "baseSlug": "three-princes",
+  "seoSlug": "uc-prens-ve-prenses",
+  "title": "Üç Prens ve Prenses"
+ },
+ {
+  "baseSlug": "sannen-netaro",
+  "seoSlug": "uc-yil-uyuyan-cocuk-netaro",
+  "title": "Üç Yıl Uyuyan Çocuk Netaro"
+ },
+ {
+  "baseSlug": "cu-chulainn-the-hound-of-ulster",
+  "seoSlug": "ulsterin-tazisi-cu-chulainn",
+  "title": "Ulster'ın Tazısı: Cu Chulainn"
+ },
+ {
+  "baseSlug": "the-celebrated-jumping-frog",
+  "seoSlug": "unlu-ziplayan-kurbaga",
+  "title": "Ünlü Zıplayan Kurbağa"
+ },
+ {
+  "baseSlug": "urashima-taro",
+  "seoSlug": "urashima-taro",
+  "title": "Urashima Taro"
+ },
+ {
+  "baseSlug": "master-pfriem",
+  "seoSlug": "usta-pfriem",
+  "title": "Usta Pfriem"
+ },
+ {
+  "baseSlug": "legend-of-sleepy-hollow",
+  "seoSlug": "uykulu-vadi-efsanesi",
+  "title": "Uykulu Vadi Efsanesi"
+ },
+ {
+  "baseSlug": "the-sleeping-apple",
+  "seoSlug": "uyuyan-elma",
+  "title": "Uyuyan Elma"
+ },
+ {
+  "baseSlug": "sleeping-beauty",
+  "seoSlug": "uyuyan-guzel",
+  "title": "Uyuyan Güzel"
+ },
+ {
+  "baseSlug": "sleeping-beauty-little-briar-rose",
+  "seoSlug": "uyuyan-guzel-kucuk-briar-gul",
+  "title": "Uyuyan Güzel (Küçük Briar Gül)"
+ },
+ {
+  "baseSlug": "campanas-lejanas",
+  "seoSlug": "uzak-canlar",
+  "title": "Uzak çanlar"
+ },
+ {
+  "baseSlug": "the-wild-swans",
+  "seoSlug": "vahsi-kugular",
+  "title": "Vahşi Kuğular"
+ },
+ {
+  "baseSlug": "the-quack-toad",
+  "seoSlug": "vak-vak-kurbaga",
+  "title": "Vak Vak Kurbağa"
+ },
+ {
+  "baseSlug": "the-valkyries",
+  "seoSlug": "valkurler-ve-valhalla",
+  "title": "Valkürler ve Valhalla"
+ },
+ {
+  "baseSlug": "the-animals-sick-of-the-plague",
+  "seoSlug": "vebadan-bikan-hayvanlar",
+  "title": "Vebadan Bıkan Hayvanlar"
+ },
+ {
+  "baseSlug": "vitoria-regia",
+  "seoSlug": "vitoria-regia-yildiza-donusen-cicek",
+  "title": "Vitoria Regia: Yıldıza Dönüşen Çiçek"
+ },
+ {
+  "baseSlug": "winnie-the-pooh-honey-trap",
+  "seoSlug": "winnie-the-pooh-ve-bal-tuzaklari-uygun-bir-sikilik-hikayesi",
+  "title": "Winnie the Pooh ve Bal Tuzakları: Uygun Bir Sıkılık Hikayesi"
+ },
+ {
+  "baseSlug": "the-wild-boar-and-the-fox",
+  "seoSlug": "yaban-domuzu-ve-tilki",
+  "title": "Yaban Domuzu ve Tilki"
+ },
+ {
+  "baseSlug": "the-rain-elves",
+  "seoSlug": "yagmur-perileri",
+  "title": "Yağmur Perileri"
+ },
+ {
+  "baseSlug": "jacob-and-esau",
+  "seoSlug": "yakup-ve-esav-ikiz-kardesler",
+  "title": "Yakup ve Esav: İkiz Kardeşler"
+ },
+ {
+  "baseSlug": "jacobs-ladder",
+  "seoSlug": "yakupun-merdiveni-cennetin-ruyasi",
+  "title": "Yakup'un Merdiveni: Cennetin Rüyası"
+ },
+ {
+  "baseSlug": "the-mischievous-dog",
+  "seoSlug": "yaramaz-kopek",
+  "title": "Yaramaz Köpek"
+ },
+ {
+  "baseSlug": "the-bat-and-the-weasels",
+  "seoSlug": "yarasa-ve-gelincikler",
+  "title": "Yarasa ve Gelincikler"
+ },
+ {
+  "baseSlug": "the-creation-story",
+  "seoSlug": "yaratilis-hikayesi",
+  "title": "Yaratılış Hikayesi"
+ },
+ {
+  "baseSlug": "the-old-man-and-the-three-young-men",
+  "seoSlug": "yasli-adam-ve-uc-genc-adam",
+  "title": "Yaşlı Adam ve Üç Genç Adam"
+ },
+ {
+  "baseSlug": "the-old-lion",
+  "seoSlug": "yasli-aslan",
+  "title": "Yaşlı Aslan"
+ },
+ {
+  "baseSlug": "the-old-lion-and-the-fox",
+  "seoSlug": "yasli-aslan-ve-tilki",
+  "title": "Yaşlı Aslan ve Tilki"
+ },
+ {
+  "baseSlug": "old-sultan",
+  "seoSlug": "yasli-sultan",
+  "title": "Yaşlı Sultan"
+ },
+ {
+  "baseSlug": "the-kid-and-the-wolf",
+  "seoSlug": "yavru-keci-ve-kurt",
+  "title": "Yavru Keçi ve Kurt"
+ },
+ {
+  "baseSlug": "the-dog-in-the-manger",
+  "seoSlug": "yemlikteki-kopek",
+  "title": "Yemlikteki Köpek"
+ },
+ {
+  "baseSlug": "the-crab-prince",
+  "seoSlug": "yengec-prens",
+  "title": "Yengeç Prens"
+ },
+ {
+  "baseSlug": "emily-of-new-moon",
+  "seoSlug": "yeni-aydaki-emily",
+  "title": "Yeni Ay'daki Emily"
+ },
+ {
+  "baseSlug": "the-legend-of-yerba-mate",
+  "seoSlug": "yerba-mate-efsanesi",
+  "title": "Yerba Mate Efsanesi"
+ },
+ {
+  "baseSlug": "anne-of-green-gables",
+  "seoSlug": "yesil-catili-evin-annei",
+  "title": "Yeşil Çatılı Ev'in Anne'i"
+ },
+ {
+  "baseSlug": "the-parable-of-the-talents",
+  "seoSlug": "yetenekler-meseli",
+  "title": "Yetenekler Meseli"
+ },
+ {
+  "baseSlug": "yggdrasil-the-world-tree",
+  "seoSlug": "yggdrasil-dokuz-dunya",
+  "title": "Yggdrasil: Dokuz Dünya"
+ },
+ {
+  "baseSlug": "the-serpent-and-the-eagle",
+  "seoSlug": "yilan-ve-kartal",
+  "title": "Yılan ve Kartal"
+ },
+ {
+  "baseSlug": "the-star-money",
+  "seoSlug": "yildiz-parasi",
+  "title": "Yıldız Parası"
+ },
+ {
+  "baseSlug": "the-travelers-and-the-purse",
+  "seoSlug": "yolcular-ve-cuzdan",
+  "title": "Yolcular ve Cüzdan"
+ },
+ {
+  "baseSlug": "the-travelers-and-the-sea",
+  "seoSlug": "yolcular-ve-deniz",
+  "title": "Yolcular ve Deniz"
+ },
+ {
+  "baseSlug": "jonah-and-the-whale",
+  "seoSlug": "yunus-ve-balina",
+  "title": "Yunus ve Balina"
+ },
+ {
+  "baseSlug": "josephs-coat-of-many-colors",
+  "seoSlug": "yusufun-renkli-ceketi",
+  "title": "Yusuf'un Renkli Ceketi"
+ },
+ {
+  "baseSlug": "omusubi-kororin",
+  "seoSlug": "yuvarlanan-pirinc-topu",
+  "title": "Yuvarlanan Pirinç Topu"
+ },
+ {
+  "baseSlug": "the-gingerbread-man",
+  "seoSlug": "zencefilli-kurabiye-adam",
+  "title": "Zencefilli Kurabiye Adam"
+ },
+ {
+  "baseSlug": "the-birth-of-zeus",
+  "seoSlug": "zeusun-hikayesi-titanlari-yenen-cocuk",
+  "title": "Zeus'un Hikayesi: Titanları Yenen Çocuk"
+ }
+]
