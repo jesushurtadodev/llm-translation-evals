@@ -8,6 +8,10 @@ dependencies = []
 
 [project.optional-dependencies]
 dev = ["pytest>=8"]
+run = [
+    "anthropic>=2.20.0",
+    "openai>=3.66.0",
+]
 
 [build-system]
 requires = ["hatchling"]

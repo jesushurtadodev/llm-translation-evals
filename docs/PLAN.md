@@ -151,6 +151,35 @@ is **$10–30**. Before running: one story × one language per arm with real
 token counts, then a firm estimate. Labels and judge add a few dollars.
 Whole plan: **under $50**.
 
+### Pilot (11 Dec 2026): real token counts
+
+One story (`odysseus-and-the-sirens`, 4,652 characters, 16 scenes) through the
+production prompt, loaded by `scripts/prod_prompt.mjs` from the backend checkout
+(the prompt is not copied here). Spanish and Hindi, the cheapest and the
+costliest language. All four models returned 16/16 scenes at 1.0–1.07× the source
+length. Pilot cost: **$0.44**.
+
+| Arm | Model | $ es | $ hi | Full run, 60 cases (es → hi pace) |
+|---|---|---|---|---|
+| A | gpt-4o | 0.021 | 0.026 | $1.57 – 1.87 |
+| B | Claude Opus 5.5 | 0.125 | 0.180 | $9.20 – 13.22 |
+| C | Claude Sonnet 5.5 | 0.033 | 0.049 | $2.42 – 3.57 |
+| D | Claude Haiku 5.5 | 0.003 | 0.004 | $0.22 – 0.31 |
+
+Half the languages are Latin-script (es, fr, de) and half are not (ja, ar, hi),
+so the full run sits near the middle: **about $16 for all four arms**, and under
+**$20** with room for variance. Claude arms run with thinking (Opus 5.5 cannot turn
+it off), which is why their output tokens are 2–4× gpt-4o's: that is the real cost.
+
+Not held constant, and reported: temperature (0.3 on gpt-4o as in production;
+Claude models only accept the default) and production's retry when a translation
+comes back under 0.85× the source length (not triggered in the pilot; the full
+run reports how often each arm would have needed it).
+
+First signal, not a finding yet: the Spanish title. The catalog says «Ulises y las
+Sirenas»; B and D wrote «Odiseo y las sirenas», A and C «Ulises». The catalog-title
+check will count it.
+
 ## Risks and how the plan handles them
 
 | Risk | Handling |
