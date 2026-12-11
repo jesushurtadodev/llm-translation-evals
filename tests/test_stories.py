@@ -17,6 +17,8 @@ def test_dialogue_share_counts_speech_not_apostrophes():
     assert S.dialogue_share("“Run,” said the hare.") > 0.2
     # Positive control for the negative: apostrophes in words are not speech.
     assert S.dialogue_share("The dog's bone wasn't there, and the hare's nap didn't end.") == 0
+    # Scare quotes are not speech: the closing quote must follow punctuation.
+    assert S.dialogue_share("He missed the 'old days' and the 'good times' by the river.") == 0
 
 
 def test_listed_in_translations_is_not_published():
