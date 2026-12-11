@@ -30,6 +30,34 @@ data proves less than one decision on production data.
 Milestones 1 and 2 cost nothing and can start now. Nothing that spends API money
 runs without an estimate and an OK first.
 
+## Milestone 1 result (11 Dec 2026)
+
+The 72 outputs are frozen in `data/2026-11-23/` (public guides, catalog titles and
+model outputs; no prompts). `scripts/reproduce_2026_11_23.py` re-scores them and
+`tests/test_reproduce_nov23.py` pins the numbers.
+
+| Check | A · Opus 5.5 | B · gpt-4o old prompt | C · gpt-4o current | Published 23 Nov |
+|---|---|---|---|---|
+| Linked story, title not the catalog's | 0 | 6 | 7 | 0 / 6 / 7 ✓ |
+| Named-only story, title not the catalog's (own + 18 inherited) | 3 + 18 | 7 + 18 | 6 + 18 | 21 / 25 / 24 ✓ |
+| Broken structure | 0 | 2 | 0 | 0 / 2 / 0 ✓ |
+| metaTitle > 65 or description > 160 | 0 | 2 | 4 | 0 / 2 / 4 ✓ |
+| Cost | $3.08 | $0.69 | $0.70 | ✓ |
+| Extra quotes, own | 12 (11 ja) | 5 | 3 | 10 (all ja) / 0 / 2 ✗ |
+
+The quote row does not match, and the rule was left as it is rather than tuned to
+the old numbers. Opening the findings shows why:
+
+- B's 5 are **quoted invented titles** (お菓子の逃げたおじいさん). The 23 Nov manual
+  count filed them under titles, not quotes.
+- A's one non-Japanese finding is «das, was erzählt wird», a phrase mentioned as a
+  phrase: a false positive.
+- 4 quotes in fr and hi appear in all three arms, so the report sets them apart as
+  inherited from the master.
+
+A deterministic rule cannot tell a quoted invented title from invented speech.
+That distinction needs the labels (milestone 4) and the judge (milestone 5).
+
 ## Arms for milestone 3
 
 One variable per arm, everything else frozen (prompt, glossary, author style,
