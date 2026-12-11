@@ -19,7 +19,7 @@ data proves less than one decision on production data.
 |---|---|---|---|---|
 | 0 | Skeleton | types, cached runner, 4 checks, report, tests | done (8 tests, two checks broken on purpose to confirm they go red) | $0 |
 | 1 | **Reproduce 23 Nov** | loader for the 72 stored outputs, `catalog_titles` check, report | the harness reaches the same verdict: 0 linked-title misses in arm A vs 6–7 in B and C, all extra quotes in Japanese for A, 2 broken structures in B. If it doesn't, the harness is wrong, not the old eval | $0 |
-| 2 | **Story dataset** | 10 English masters frozen from the public API, chosen across age ranges, lengths and dialogue density; 6 target languages | cases committed with their source; selection criteria written down | $0 |
+| 2 | **Story dataset** | 10 English masters frozen from the public API, chosen across age ranges, lengths and dialogue density; 6 target languages, **Spanish among them** (the human-labelled language) | cases committed with their source; selection criteria written down | $0 |
 | 3 | **Story run** | 3 arms × 10 stories × 6 languages = 180 translations | report with findings per arm, inherited errors apart, cost per story | estimated before running, see Budget |
 | 4 | **Labels** | blind labels on a sample (see Who labels) | ≥ 40 labelled outputs, with the key stored apart | small |
 | 5 | **Judge** | one judged criterion: faithfulness of meaning | judge agreement with labels reported next to every judged number; the judge comes from a different provider than the arm it grades, or both are reported | small |
@@ -50,8 +50,9 @@ On 23 Nov the blind reviewers were agents. That is cheap and fast, but it is a
 model grading models, and a judge calibrated against it would be calibrated
 against another model. Options, best first:
 
-1. **Spanish as one of the target languages, labelled by Jesús** (native).
-   About 20 outputs, roughly an hour. That gives a human gold set for one language.
+1. **Spanish is one of the target languages, labelled by Jesús** (native,
+   decided 11 Dec 2026). About 20 outputs, roughly an hour. That gives a human
+   gold set for one language.
 2. **Native readers from AudioRel's network** for one or two more languages,
    if anyone agrees.
 3. **An agent panel** for the remaining languages, with its disagreement reported
