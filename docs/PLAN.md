@@ -176,9 +176,9 @@ Claude models only accept the default) and production's retry when a translation
 comes back under 0.85× the source length (not triggered in the pilot; the full
 run reports how often each arm would have needed it).
 
-First signal, not a finding yet: the Spanish title. The catalog says «Ulises y las
-Sirenas»; B and D wrote «Odiseo y las sirenas», A and C «Ulises». The catalog-title
-check will count it.
+First signal, not a finding yet: the Spanish title. The catalog says «Odiseo y las
+Sirenas»; B and D kept «Odiseo», A and C wrote «Ulises y las sirenas». The
+catalog-title check will count it.
 
 ## Risks and how the plan handles them
 
