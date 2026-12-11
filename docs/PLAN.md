@@ -1,0 +1,93 @@
+# Plan
+
+Two outcomes, in this order:
+
+1. **A real decision for AudioRel.** Story translation runs on `gpt-4o`, hard-coded,
+   and has never been compared with anything. The eval answers: keep it, or switch,
+   at what quality and cost per story across 20 languages.
+2. **A portfolio piece for AI Engineer roles.** It should show that I can do the
+   things job ads ask for: build an eval harness in Python, design arms that
+   isolate one variable, calibrate an LLM judge against labels, and wire a
+   regression eval into CI. A public repo, a short write-up and a result table.
+
+The second outcome only counts if the first one is real. A demo harness on toy
+data proves less than one decision on production data.
+
+## Milestones
+
+| # | Milestone | Deliverable | Done when | API cost |
+|---|---|---|---|---|
+| 0 | Skeleton | types, cached runner, 4 checks, report, tests | done (8 tests, two checks broken on purpose to confirm they go red) | $0 |
+| 1 | **Reproduce 23 Nov** | loader for the 72 stored outputs, `catalog_titles` check, report | the harness reaches the same verdict: 0 linked-title misses in arm A vs 6–7 in B and C, all extra quotes in Japanese for A, 2 broken structures in B. If it doesn't, the harness is wrong, not the old eval | $0 |
+| 2 | **Story dataset** | 10 English masters frozen from the public API, chosen across age ranges, lengths and dialogue density; 6 target languages | cases committed with their source; selection criteria written down | $0 |
+| 3 | **Story run** | 3 arms × 10 stories × 6 languages = 180 translations | report with findings per arm, inherited errors apart, cost per story | estimated before running, see Budget |
+| 4 | **Labels** | blind labels on a sample (see Who labels) | ≥ 40 labelled outputs, with the key stored apart | small |
+| 5 | **Judge** | one judged criterion: faithfulness of meaning | judge agreement with labels reported next to every judged number; the judge comes from a different provider than the arm it grades, or both are reported | small |
+| 6 | **Decision + write-up** | recommendation for AudioRel, cost at 20 languages, public report | Jesús decides; if the model changes, the PR that changes it links the report | $0 |
+| 7 | **Regression in CI** | GitHub Action: deterministic checks on every change to the translation prompt, on a fixed 1 story × 3 languages subset | a prompt change that breaks structure fails the PR (broken on purpose once to see it red) | cents per run |
+| 8 | **Audit the production validator** | the in-pipeline LLM that flags duplicates and hallucinations, measured against the same labels | precision and recall on the labelled set | small |
+
+Milestones 1 and 2 cost nothing and can start now. Nothing that spends API money
+runs without an estimate and an OK first.
+
+## Arms for milestone 3
+
+One variable per arm, everything else frozen (prompt, glossary, author style,
+temperature, input):
+
+| Arm | Model | Why |
+|---|---|---|
+| A | `gpt-4o` | production today: the baseline |
+| B | Claude Opus 5.5 | won the guide-translation eval; is it also better on literary stories, and at what cost? |
+| C | a cheaper model (Claude Sonnet 5.5 or Haiku 5.5) | is the quality gap worth the price at 20 languages? |
+
+If B or C wins, a fourth arm can test a prompt change on the winner, never on
+two variables at once.
+
+## Who labels
+
+On 23 Nov the blind reviewers were agents. That is cheap and fast, but it is a
+model grading models, and a judge calibrated against it would be calibrated
+against another model. Options, best first:
+
+1. **Spanish as one of the target languages, labelled by Jesús** (native).
+   About 20 outputs, roughly an hour. That gives a human gold set for one language.
+2. **Native readers from AudioRel's network** for one or two more languages,
+   if anyone agrees.
+3. **An agent panel** for the remaining languages, with its disagreement reported
+   and the human subset used to measure how far it can be trusted.
+
+The report states which labels came from whom.
+
+## Budget
+
+Measured story sizes: 3.6k–5.1k characters of English (6–15 scenes). From the
+23-Nov run, one guide translation cost about $0.03 on `gpt-4o` and $0.13 on Opus
+5.5. Stories are a similar size, so a rough order of magnitude for milestone 3
+is **$10–30**. Before running: one story × one language per arm with real
+token counts, then a firm estimate. Labels and judge add a few dollars.
+Whole plan: **under $50**.
+
+## Risks and how the plan handles them
+
+| Risk | Handling |
+|---|---|
+| The published translations were made by `gpt-4o`, the baseline | they are not used as a gold standard, only for structure, names and catalog titles |
+| A judge prefers outputs from its own family | judge from another provider than the graded arm, or both judges reported |
+| Small samples | counts with every finding readable, no claims of statistical significance |
+| Production prompts are private | arms read them from a local path that is not committed; public reports show results, not prompts |
+| Inherited errors blamed on a model | findings present in every arm are reported apart |
+
+## What gets published
+
+- Public repo, once the name is chosen. Code, design, plan, cases made from
+  public content and reports. No prompts, no keys, no user data.
+- A write-up when milestone 6 lands, linked from jesushurtado.dev/how-i-build/
+  (it is announced there as "Next: evals in Python").
+- A LinkedIn post with the result table.
+
+## Order
+
+Milestone 1 → 2 can run now at no cost. Milestone 3 waits for the budget OK.
+Milestone 4 needs about an hour from Jesús. Milestones 7 and 8 can go after the
+decision.

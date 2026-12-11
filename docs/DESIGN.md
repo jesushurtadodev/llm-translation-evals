@@ -29,11 +29,13 @@ published translations, which were reviewed).
    source doesn't have, titles that don't match the catalog. They are cheap,
    exact and explainable, and they caught most of what mattered.
 4. **A judge is a model, so it gets evaluated too.** An LLM judge is only trusted
-   on a criterion after it agrees with blind human labels on a held-out set, and
-   that agreement is reported next to every score it produces.
-5. **Blind human review on a sample.** Labels shuffled, key stored apart. On
-   23 Nov this found 38 meaning errors in one arm and 5 in another, which no
-   automatic check measured.
+   on a criterion after it agrees with reference labels on a held-out set, and
+   that agreement is reported next to every score it produces. Where the labels
+   come from matters: see PLAN.md, "Who labels".
+5. **Blind review on a sample.** Labels shuffled, key stored apart. On 23 Nov
+   the reviewers were agents, and they found 38 meaning errors in one arm and 5
+   in another, which no automatic check measured. A model reviewing models is a
+   known weakness: a human-labelled subset is planned (PLAN.md).
 6. **Separate inherited errors from new ones.** An error present in all arms
    usually comes from the source. It is reported apart, because changing the
    model won't fix it.
@@ -94,7 +96,7 @@ a native reader, age-appropriateness.
    harness reaches the same verdict. If it doesn't, the harness is wrong.
 3. **Story translation**: 10 stories × 6 languages × arms
    (`gpt-4o` as today, two candidates), plus a cost estimate before running.
-4. **Judge**: one criterion (faithfulness), calibrated on blind labels from
+4. **Judge**: one criterion (faithfulness), calibrated on labels from
    milestone 3, agreement reported.
 5. **Validator audit**: measure the in-production translation validator
    against the same labels.

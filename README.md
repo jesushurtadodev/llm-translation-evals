@@ -12,8 +12,8 @@ model gets.
 On 23 Nov 2026, reviews of AudioRel's guide translations kept finding invented
 quotes and wrong story titles. The working hypothesis was "the new model lies,
 the old one didn't". We measured it with 72 translations (4 guides × 6 languages × 3
-arms), automatic checks against the production catalog, and a blind review with
-shuffled labels. Cost: $4.47.
+arms), automatic checks against the production catalog, and a blind review (reviewer
+agents, labels shuffled, key stored apart). Cost: $4.47.
 
 **The hypothesis was wrong.** The new model made fewer errors on every measure.
 Most failures came from **context the script never gave the model** (catalog
@@ -46,7 +46,7 @@ Read [docs/DESIGN.md](docs/DESIGN.md) for the decisions behind each box.
 | Core types, runner, report | skeleton, tested |
 | Checks ported from the 23-Nov eval | structure, extra quotes, added numbers, length ratio |
 | First real run: story translation (`gpt-4o`, never measured) | next |
-| LLM judge + calibration against blind human labels | after that |
+| LLM judge + calibration against labels | after that |
 
 ## Run
 
