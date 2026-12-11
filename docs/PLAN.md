@@ -180,6 +180,30 @@ First signal, not a finding yet: the Spanish title. The catalog says «Odiseo y 
 Sirenas»; B and D kept «Odiseo», A and C wrote «Ulises y las sirenas». The
 catalog-title check will count it.
 
+### Full run (11 Dec 2026): 240 translations, $13.21
+
+`scripts/run_stories.py`, 4 arms x 60 cases, 3 calls at a time per arm, hard ceiling $20
+(never reached). Every call is in `runs/stories/calls.jsonl` (git-ignored) with wall-clock
+times; the charts for the write-up are drawn from that file.
+
+| arm | model | $ (60) | median s | p90 s | errors | scene count off | ratio < 0.85 |
+|---|---|---|---|---|---|---|---|
+| A | gpt-4o | 1.56 | 17.7 | 23.4 | 0 | 0 | 20 |
+| B | claude-opus-5-5 | 8.62 | 48.3 | 77.4 | 0 | 0 | 13 |
+| C | claude-sonnet-5-5 | 2.78 | 25.2 | 37.8 | 0 | 0 | 17 |
+| D | claude-haiku-5-5 | 0.25 | 26.7 | 39.0 | 0 | 0 | 20 |
+
+Wall clock 17 min. Total under the $16 estimate (Opus wrote less than in the pilot).
+
+**Finding about production, not about the arms.** The length retry in
+`literary-translation-flow.js` compares raw character counts with a flat 0.85. All the
+"ratio < 0.85" above are Japanese (all 10 cases, every arm: 0.41-0.70) and Arabic
+(3-10 per arm: 0.74-0.95). es/fr/de/hi never go below 0.93. Japanese and Arabic script
+use fewer characters for the same text, so with gpt-4o production would retry **every**
+Japanese translation and nearly every Arabic one: paying twice and telling the model its
+translation was "TOO SHORT". Not checked against production logs; the next step is to
+read them before proposing a per-language threshold.
+
 ## Risks and how the plan handles them
 
 | Risk | Handling |
