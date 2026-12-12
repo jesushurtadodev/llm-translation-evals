@@ -29,7 +29,7 @@ from pilot_story import load_keys  # noqa: E402
 
 OUT = ROOT / "runs" / "stories"
 # Per-call reservation, about 1.5x the dearest pilot call (Hindi) of each arm.
-RESERVE = {"A": 0.04, "B": 0.30, "C": 0.08, "D": 0.01}
+RESERVE = {"A": 0.04, "B": 0.30, "C": 0.08, "D": 0.01, "E": 0.04}
 PER_ARM = 3  # concurrent calls per arm
 
 
@@ -40,10 +40,11 @@ def now() -> str:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--ceiling", type=float, default=20.0)
+    ap.add_argument("--arms", default=",".join(story_arms.MODELS), help="e.g. A,E")
     args = ap.parse_args()
     load_keys()
     cases = stories.load_cases()
-    arms = {n: story_arms.make_arm(n) for n in story_arms.MODELS}
+    arms = {n: story_arms.make_arm(n) for n in args.arms.split(",")}
     src_len = {c.id: sum(len(s["text"]) for s in c.source["scenes"]) for c in cases}
     OUT.mkdir(parents=True, exist_ok=True)
     log = OUT / "calls.jsonl"
@@ -112,7 +113,8 @@ def main() -> None:
             "would_retry_lt_0_85": sum(1 for x in ok if x["ratio"] is not None and x["ratio"] < 0.85),
             "scene_mismatch": sum(1 for x in ok if x["scenes"].split("/")[0] != x["scenes"].split("/")[1]),
         }
-    (OUT / "summary.json").write_text(json.dumps(summary, indent=2))
+    name = "summary.json" if set(arms) == set(story_arms.MODELS) - {"E"} else f"summary-{''.join(arms)}.json"
+    (OUT / name).write_text(json.dumps(summary, indent=2))
     print(json.dumps(summary, indent=2))
 
 

@@ -32,7 +32,22 @@ MODELS = {
     "B": {"provider": "anthropic", "model": "claude-opus-5-5", "price": [4.0, 20.0], "effort": "medium"},
     "C": {"provider": "anthropic", "model": "claude-sonnet-5-5", "price": [2.0, 10.0], "effort": "medium"},
     "D": {"provider": "anthropic", "model": "claude-haiku-5-5", "price": [0.1, 0.5], "effort": "medium"},
+    # #3434: arm A minus the flat character-ratio lines of the first prompt. The
+    # "do not summarize" lines stay, so the only change is the 0.95x-1.15x target.
+    "E": {"provider": "openai", "model": "gpt-4o", "price": [2.5, 10.0], "temperature": 0.3,
+          "drop": ["- Output text MUST be between 0.95x and 1.15x the length of source text\n",
+                   "- If source scene has 100 words, target should have 95-115 words\n"]},
 }
+
+
+def apply_drops(prompt: str, drops: list[str]) -> str:
+    """Remove each line exactly once; a line that is missing or repeated is an error."""
+    for line in drops:
+        n = prompt.count(line)
+        if n != 1:
+            raise RuntimeError(f"drop: expected 1 match, got {n}: {line!r}")
+        prompt = prompt.replace(line, "")
+    return prompt
 
 
 def _node(mode: str, stdin: str) -> dict:
@@ -96,7 +111,8 @@ def make_arm(name: str) -> Arm:
         p = build_prompt(case)
         t0 = time.monotonic()
         call = _call_openai if cfg["provider"] == "openai" else _call_anthropic
-        text, tin, tout = call(cfg, p["prompt"], p["maxOutputTokens"])
+        prompt = apply_drops(p["prompt"], cfg.get("drop", []))
+        text, tin, tout = call(cfg, prompt, p["maxOutputTokens"])
         secs = round(time.monotonic() - t0, 2)
         parsed = parse_reply(text)
         pin, pout = cfg["price"]
