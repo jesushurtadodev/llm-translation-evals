@@ -204,6 +204,25 @@ Japanese translation and nearly every Arabic one: paying twice and telling the m
 translation was "TOO SHORT". Not checked against production logs; the next step is to
 read them before proposing a per-language threshold.
 
+### Arm E (12 Dec 2026, #3434): the flat length line does nothing to length, $1.56
+
+Arm A minus the two first-prompt lines that ask for 0.95x-1.15x the source length
+(the "do not summarize" lines stay). Same 60 cases, same flow commit (a5d814d0).
+
+| | A (with line) | E (without) |
+|---|---|---|
+| Median length ratio, ja | 0.45 | 0.46 |
+| Median length ratio, ar | 0.79 | 0.79 |
+| Median length ratio, es/fr/de/hi | 0.99-1.12 | 0.99-1.12 |
+| Median paired difference E-A | | +0.002 (E shorter in 23/60) |
+| Below the new per-language minimum (#3433) | 0 | 0 |
+| Scene mismatches / errors | 0 / 0 | 0 / 0 |
+
+gpt-4o ignores the line: Japanese comes out at 0.45 with or without being asked
+for 0.95. Latency differed (p50 17.7 s vs 9.6 s) but A ran beside three other arms
+on another day, so that is not attributed to the prompt. Quality is not judged yet
+(milestone 4).
+
 ## Risks and how the plan handles them
 
 | Risk | Handling |
