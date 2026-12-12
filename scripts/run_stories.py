@@ -1,6 +1,6 @@
 """Milestone 3: every arm x the 60 frozen cases, with a hard spending ceiling.
 
-    AUDIOREL_BACKEND=~/Developer/cuentautor-full-stack/cuentautor-backend-unified \\
+    AUDIOREL_BACKEND=/path/to/backend \\
       uv run --extra run python scripts/run_stories.py [--ceiling 20]
 
 Each (arm, case) is cached by runner.run, so a rerun resumes and never pays twice.

@@ -1,7 +1,7 @@
 // Build the production story-translation prompt, or parse a model reply the way
 // production does, WITHOUT copying either into this repo.
 //
-//   AUDIOREL_BACKEND=~/Developer/cuentautor-full-stack/cuentautor-backend-unified \
+//   AUDIOREL_BACKEND=/path/to/backend \
 //     node scripts/prod_prompt.mjs prompt < input.json   → {prompt, maxOutputTokens, sha}
 //     node scripts/prod_prompt.mjs parse  < reply.txt    → parsed JSON, or {error}
 //

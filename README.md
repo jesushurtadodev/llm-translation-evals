@@ -1,4 +1,4 @@
-# audiorel-evals
+# llm-translation-evals
 
 An evaluation harness for the LLM pipelines behind [AudioRel](https://www.audiorel.com),
 a children's audio-story app in 20 languages.
@@ -42,13 +42,15 @@ Read [docs/DESIGN.md](docs/DESIGN.md) for the decisions behind each box.
 
 | Piece | State |
 |---|---|
-| Design | written |
-| Core types, runner, report | skeleton, tested |
-| Checks ported from the 23-Nov eval | structure, extra quotes, added numbers, length ratio |
-| Reproduce 23 Nov (milestone 1) | done: the 72 frozen outputs re-scored, verdict reproduced; see `docs/PLAN.md` |
-| Story dataset (milestone 2) | done: 10 English stories × 6 languages (Spanish included), chosen by a rule in code; see `docs/PLAN.md` |
-| First real run: story translation (`gpt-4o`, never measured) | next, after a cost estimate and an OK |
-| LLM judge + calibration against labels | after that |
+| Design | written ([docs/DESIGN.md](docs/DESIGN.md)) |
+| Core types, runner, report | done, tested; two checks broken on purpose to see them go red |
+| Reproduce 23 Nov (milestone 1) | done: the 72 frozen outputs re-scored, verdict reproduced |
+| Story dataset (milestone 2) | done: 10 English stories × 6 languages (Spanish included), chosen by a rule in code |
+| Story run (milestone 3) | done: 4 models × 60 cases = 240 translations, $13.21; found a production retry bug |
+| Prompt A/B (arm E) | done: removing a length instruction changed nothing; the line was removed in production |
+| Human labels, LLM judge | next |
+
+Results and the reasoning behind each step: [docs/PLAN.md](docs/PLAN.md).
 
 ## Run
 
@@ -57,3 +59,14 @@ uv run --extra dev pytest
 uv run python scripts/reproduce_2026_11_23.py   # the 23 Nov report, from data/2026-11-23
 uv run python scripts/freeze_stories.py         # re-freeze the story dataset (public API, ~1 min)
 ```
+
+New model runs (`run_stories.py`, `pilot_story.py`) need a checkout of AudioRel's
+private backend: the production prompt is read from it at run time through
+`scripts/prod_prompt.mjs` and is never copied into this repo. Everything else
+(checks, reports, the frozen data) runs from this repo alone.
+
+## Licence
+
+Code: MIT, see [LICENSE](LICENSE). The story texts and translations under `data/`
+are AudioRel content and are **not** covered by the MIT licence: see
+[data/NOTICE.md](data/NOTICE.md).

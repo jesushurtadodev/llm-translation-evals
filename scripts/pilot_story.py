@@ -1,6 +1,6 @@
 """Milestone 3, step 1: one story x one language per arm, real token counts.
 
-    AUDIOREL_BACKEND=~/Developer/cuentautor-full-stack/cuentautor-backend-unified \\
+    AUDIOREL_BACKEND=/path/to/backend \\
       uv run --extra run python scripts/pilot_story.py
 
 Keys come from the backend's .env (OPENAI_API_KEY, ANTHROPIC_API_KEY) and are
